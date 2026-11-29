@@ -1,45 +1,45 @@
 {
-  "updated_at": "2026-11-28 12:25",
-  "updated_at_iso": "2026-11-28T12:25:01+08:00",
+  "updated_at": "2026-11-29 11:24",
+  "updated_at_iso": "2026-11-29T11:24:03+08:00",
   "timezone": "Asia/Shanghai",
   "weather": [
     {
       "name": "南宁",
-      "temperature": 23.0,
-      "feels_like": 24.2,
-      "code": 3,
-      "max": 25.0,
-      "min": 12.1,
+      "temperature": 21.8,
+      "feels_like": 22.8,
+      "code": 0,
+      "max": 24.6,
+      "min": 11.9,
       "rain_probability": 0,
       "stale": false
     },
     {
       "name": "桂林",
-      "temperature": 23.0,
-      "feels_like": 22.4,
+      "temperature": 19.0,
+      "feels_like": 19.4,
       "code": 0,
-      "max": 24.7,
-      "min": 11.1,
+      "max": 23.7,
+      "min": 8.2,
       "rain_probability": 0,
       "stale": false
     },
     {
       "name": "广州",
-      "temperature": 23.3,
-      "feels_like": 23.2,
-      "code": 2,
-      "max": 25.3,
-      "min": 15.7,
+      "temperature": 22.1,
+      "feels_like": 21.8,
+      "code": 0,
+      "max": 24.6,
+      "min": 13.3,
       "rain_probability": 0,
       "stale": false
     },
     {
       "name": "深圳",
-      "temperature": 24.5,
-      "feels_like": 22.9,
-      "code": 3,
-      "max": 25.8,
-      "min": 16.7,
+      "temperature": 22.8,
+      "feels_like": 20.5,
+      "code": 1,
+      "max": 23.4,
+      "min": 14.4,
       "rain_probability": 0,
       "stale": false
     }
@@ -70,76 +70,76 @@
   ],
   "news": [
     {
-      "title": "菲律宾气象局：超强厄尔尼诺影响滞后 2027年初或达高峰",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739149.shtml",
-      "published": "Sat, 28 Nov 2026 11:04:28 +0800",
+      "title": "俄媒：俄罗斯堪察加半岛发生6.2级地震",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739482.shtml",
+      "published": "Sun, 29 Nov 2026 09:06:22 +0800",
       "stale": false
     },
     {
-      "title": "日本发生野猪伤人事件致7伤 “野猪撞破玻璃闯入店内”",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739154.shtml",
-      "published": "Sat, 28 Nov 2026 10:50:11 +0800",
+      "title": "大熊猫“冉冉”抵达比利时开启旅外新生活",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739472.shtml",
+      "published": "Sun, 29 Nov 2026 08:16:43 +0800",
       "stale": false
     },
     {
-      "title": "墨西哥抗议美国在墨开通举报热线",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739125.shtml",
-      "published": "Sat, 28 Nov 2026 09:59:00 +0800",
+      "title": "埃森科特回应“轮值总理”提议 邀内塔尼亚胡面谈",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739470.shtml",
+      "published": "Sun, 29 Nov 2026 06:38:28 +0800",
       "stale": false
     },
     {
-      "title": "欧盟向巴勒斯坦提供2740万欧元医疗援助",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739109.shtml",
-      "published": "Sat, 28 Nov 2026 09:58:50 +0800",
+      "title": "纽约举行感恩节大游行 100个大型充气装置创纪录",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739469.shtml",
+      "published": "Sun, 29 Nov 2026 06:38:04 +0800",
       "stale": false
     },
     {
-      "title": "非洲首个本迪布焦型埃博拉mRNA疫苗临床试验在乌干达启动",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739108.shtml",
-      "published": "Sat, 28 Nov 2026 09:57:42 +0800",
+      "title": "美方被曝正施压以色列落实加沙停火协议",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739466.shtml",
+      "published": "Sun, 29 Nov 2026 00:28:16 +0800",
       "stale": false
     },
     {
-      "title": "法国第三季度经济环比下降0.2%",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739107.shtml",
-      "published": "Sat, 28 Nov 2026 09:57:12 +0800",
+      "title": "英国海上贸易行动办公室：武装人员已离开也门近海被劫持货船",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739465.shtml",
+      "published": "Sat, 28 Nov 2026 23:58:22 +0800",
       "stale": false
     }
   ],
   "truth_posts": [
     {
-      "original": "View image",
-      "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/43761",
-      "published": "Fri, 27 Nov 2026 21:56:39 +0000",
+      "original": "Shannon Bream is having a show on what she calls Artificial Intelligence (AI) — She says, “Artificial,” over and over again. Can someone please explain to her that it’s Super Intelligence, not Artificial Intelligence, and our Great Chairman of the SEC, Paul Atkins, will soon be making that term mandatory. Like me, he likes ACCURACY in language! Thank you for your attention to this matter. President DONALD J. TRUMP",
+      "translated": "香农·布里姆正在主持一档关于她所称的人工智能（AI）的节目——她一遍又一遍地说“人工”。能不能有人跟她解释一下，这叫超智能，而不是人工智能，我们伟大的美国证监会主席保罗·阿特金斯很快就会将这个术语定为强制使用。他和我一样，喜欢语言的准确性！感谢您对该事项的关注。唐纳德·J·特朗普总统",
+      "link": "https://www.trumpstruth.org/statuses/43771",
+      "published": "Sat, 28 Nov 2026 19:03:00 +0000",
+      "stale": false
+    },
+    {
+      "original": "FoxNews and The Wall Street Journal never use Super Intelligence (SI). They go out of their way to use Artificial Intelligence (AI), but that’s OK, because Super Intelligence will always win out over Artificial Intelligence. It is a far more accurate name — It’s SUPER, not Artificial! President DONALD J. TRUMP",
+      "translated": "福克斯新闻和《华尔街日报》从不使用“超智能”（SI）。他们竭尽全力使用人工智能（AI），但这没关系，因为超级智能始终会胜过人工智能。这是一个更加准确的名称——是“超级”，而不是“人工”！唐纳德·J·特朗普总统",
+      "link": "https://www.trumpstruth.org/statuses/43772",
+      "published": "Sat, 28 Nov 2026 19:02:41 +0000",
+      "stale": false
+    },
+    {
+      "original": "View video",
+      "translated": "查看视频",
+      "link": "https://www.trumpstruth.org/statuses/43770",
+      "published": "Sat, 28 Nov 2026 16:10:57 +0000",
+      "stale": false
+    },
+    {
+      "original": "Trash Island has been completely destroyed by the Storm! It is totally WIPED OUT, including the already eroding seawalls, which have collapsed along the Potomac, and the road, which has largely followed this wall — Almost everything is submerged and obliterated by the tides. God must have been watching the problems we’ve been having with a judge who did everything politically possible to stop a Great Golf Course from being built. Therefore, this was an Act of God! As we have been stating, the seawall has to be substantially lifted in order to protect the land and trees from floods. The Course is now dangerous and uninhabitable, and has been closed by the Department of the Interior, which is asking Judge Reyes to immediately allow this wonderful Project to proceed, without further delay. In the end, she will be very proud of the final product. It would be a shame to have to use the Appellate Courts on such a ridiculous and frivolous case — “A Golf Course for a Golf Course.” Thank you for your attention to this matter. GOD BLESS AMERICA! President DONALD J. TRUMP View image",
+      "translated": "垃圾岛被暴风雨彻底摧毁了！它被彻底摧毁，包括已经受到侵蚀的海堤，这些海堤已沿波托马克河坍塌，还有大体上沿着海堤修建的道路——几乎所有东西都被淹没，被潮汐抹去。上帝一定一直在关注我们与一位法官之间的问题，这位法官竭尽政治所能阻止一座伟大的高尔夫球场的建设。因此，这",
+      "link": "https://www.trumpstruth.org/statuses/43769",
+      "published": "Sat, 28 Nov 2026 14:23:18 +0000",
       "stale": false
     },
     {
       "original": "View image",
       "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/43762",
-      "published": "Fri, 27 Nov 2026 21:56:19 +0000",
-      "stale": false
-    },
-    {
-      "original": "View image",
-      "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/43757",
-      "published": "Fri, 27 Nov 2026 19:58:14 +0000",
-      "stale": false
-    },
-    {
-      "original": "View image",
-      "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/43758",
-      "published": "Fri, 27 Nov 2026 19:56:36 +0000",
-      "stale": false
-    },
-    {
-      "original": "View image",
-      "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/43759",
-      "published": "Fri, 27 Nov 2026 19:54:23 +0000",
+      "link": "https://www.trumpstruth.org/statuses/43763",
+      "published": "Sat, 28 Nov 2026 14:22:34 +0000",
       "stale": false
     }
   ],
