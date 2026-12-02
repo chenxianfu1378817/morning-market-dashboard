@@ -1,45 +1,45 @@
 {
-  "updated_at": "2026-12-01 19:22",
-  "updated_at_iso": "2026-12-01T19:22:49+08:00",
+  "updated_at": "2026-12-03 01:56",
+  "updated_at_iso": "2026-12-03T01:56:31+08:00",
   "timezone": "Asia/Shanghai",
   "weather": [
     {
       "name": "南宁",
-      "temperature": 22.4,
-      "feels_like": 25.5,
-      "code": 3,
-      "max": 26.2,
-      "min": 18.6,
-      "rain_probability": 92,
+      "temperature": 20.4,
+      "feels_like": 23.5,
+      "code": 2,
+      "max": 27.2,
+      "min": 19.5,
+      "rain_probability": 9,
       "stale": false
     },
     {
       "name": "桂林",
-      "temperature": 21.9,
-      "feels_like": 25.1,
-      "code": 3,
-      "max": 25.5,
-      "min": 16.8,
-      "rain_probability": 84,
+      "temperature": 19.2,
+      "feels_like": 22.1,
+      "code": 53,
+      "max": 26.8,
+      "min": 17.9,
+      "rain_probability": 78,
       "stale": false
     },
     {
       "name": "广州",
-      "temperature": 22.3,
-      "feels_like": 24.6,
-      "code": 0,
-      "max": 25.8,
-      "min": 17.6,
-      "rain_probability": 6,
+      "temperature": 21.1,
+      "feels_like": 23.9,
+      "code": 2,
+      "max": 28.9,
+      "min": 19.1,
+      "rain_probability": 0,
       "stale": false
     },
     {
       "name": "深圳",
-      "temperature": 21.1,
-      "feels_like": 22.0,
+      "temperature": 20.5,
+      "feels_like": 22.9,
       "code": 0,
-      "max": 26.3,
-      "min": 18.6,
+      "max": 30.3,
+      "min": 19.3,
       "rain_probability": 2,
       "stale": false
     }
@@ -48,98 +48,98 @@
     {
       "name": "WTI 原油",
       "symbol": "CL=F",
-      "price": 83.22,
-      "current_price": 83.22,
-      "previous_close": 82.4,
-      "change": 0.8199999999999932,
-      "change_pct": 0.9951456310679528,
-      "market_time": "12-01 19:12",
+      "price": 86.81,
+      "current_price": 86.81,
+      "previous_close": 86.41,
+      "change": 0.4000000000000057,
+      "change_pct": 0.46290938548779736,
+      "market_time": "12-03 01:46",
       "stale": false
     },
     {
       "name": "Brent 原油",
       "symbol": "BZ=F",
-      "price": 89.13,
-      "current_price": 89.13,
-      "previous_close": 87.96,
-      "change": 1.1700000000000017,
-      "change_pct": 1.330150068212826,
-      "market_time": "12-01 19:12",
+      "price": 92.41,
+      "current_price": 92.41,
+      "previous_close": 92.18,
+      "change": 0.22999999999998977,
+      "change_pct": 0.24951182469081118,
+      "market_time": "12-03 01:46",
       "stale": false
     }
   ],
   "news": [
     {
-      "title": "德中分子医学与分子药学学会举办2026年第二期德中学术交流会",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740781.shtml",
-      "published": "Tue, 1 Dec 2026 19:12:56 +0800",
+      "title": "柬埔寨“高棉传统婚礼”申遗成功",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741736.shtml",
+      "published": "Wed, 2 Dec 2026 23:57:16 +0800",
       "stale": false
     },
     {
-      "title": "印尼前10个月接待外国游客逾1333万人次　创2020年以来同期新高",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740789.shtml",
-      "published": "Tue, 1 Dec 2026 19:10:00 +0800",
+      "title": "巴西第三季度经济环比下降0.4%",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741735.shtml",
+      "published": "Wed, 2 Dec 2026 23:45:07 +0800",
       "stale": false
     },
     {
-      "title": "尼泊尔推出25项措施提振经济",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740777.shtml",
-      "published": "Tue, 1 Dec 2026 19:09:04 +0800",
+      "title": "南非警方调查殡葬行业欺诈案 涉及120余具遗体",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741713.shtml",
+      "published": "Wed, 2 Dec 2026 22:34:13 +0800",
       "stale": false
     },
     {
-      "title": "马克龙呼吁特朗普不要干预法国总统选举",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740757.shtml",
-      "published": "Tue, 1 Dec 2026 19:08:26 +0800",
+      "title": "马来西亚交通部长人事风波落幕  陆兆福继续担任部长",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741695.shtml",
+      "published": "Wed, 2 Dec 2026 21:58:36 +0800",
       "stale": false
     },
     {
-      "title": "全球媒体聚焦 | 巴基斯坦航天员历史性太空之旅“成果丰硕”",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740730.shtml",
-      "published": "Tue, 1 Dec 2026 16:54:20 +0800",
+      "title": "泰国商会大学预计2026年泰国经济增长2.5%至3%",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741670.shtml",
+      "published": "Wed, 2 Dec 2026 21:35:10 +0800",
       "stale": false
     },
     {
-      "title": "“美丽浩瀚的宇宙见证了巴中友好”",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740721.shtml",
-      "published": "Tue, 1 Dec 2026 16:45:52 +0800",
+      "title": "阿联酋宣布退出苏丹问题“四方安全对话”机制",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741669.shtml",
+      "published": "Wed, 2 Dec 2026 21:33:32 +0800",
       "stale": false
     }
   ],
   "truth_posts": [
     {
-      "original": "View image",
-      "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/43786",
-      "published": "Mon, 30 Nov 2026 21:47:59 +0000",
+      "original": "By a vote of 3 to 2, Orange County, California, has unfairly decided to strip the name of the Great John Wayne from its airport. The Federal Government is 100% against this move, and will act accordingly. Thank you for your attention to this matter! President DONALD J. TRUMP",
+      "translated": "加利福尼亚州橙县以3票对2票的不公正表决，决定将伟大的约翰·韦恩的名字从该县机场中移除。联邦政府100%反对这一举措，并将采取相应行动。感谢您对该事的关注！总统唐纳德·J·特朗普",
+      "link": "https://www.trumpstruth.org/statuses/43793",
+      "published": "Wed, 02 Dec 2026 15:30:27 +0000",
       "stale": false
     },
     {
-      "original": "A ‘Silent War’ Grips Iran as Its Economy Strains Under U.S. Blockade: https://www. wsj.com/world/middle-east/a-si lent-war-grips-iran-as-its-economy-strains-under-u-s-blockade-36bfa5d4",
-      "translated": "在经济因美国封锁而陷入困境之际，一场“无声的战争”席卷伊朗：https://www. wsj.com/world/middle-east/a-si lent-war-grips-iran-as-its-economy-strains-under-u-s-blockade-36bfa5d4",
-      "link": "https://www.trumpstruth.org/statuses/43785",
-      "published": "Mon, 30 Nov 2026 15:15:22 +0000",
+      "original": "Because of Tariffs, more money is flowing into the U.S.A. than at any time in history. Factories , Industrial Plants, and Businesses are opening up at record numbers and speed because these foreign companies and countries don’t want to pay the Tariffs that I imposed on them. They are instead spending TRILLIONS OF DOLLARS in our Country in order to make their product here so that they don’t have to pay Tariffs at the gate. Once their plant opens, THERE WILL BE NO TARIFF ON THEM. They won’t be stealing our jobs and companies anymore, like has gone on for the past 40 years. Every country was ripping us off, and charging Tariffs at very high, even unsustainable, levels. For years the U.S.A. was said to be run by “STUPID” people. The whole World was “killing” us with Tariffs, and worse. There was a FLIGHT OF JOBS out of the U.SA. Entire industries were being depleted and destroyed - BUT NOT ANYMORE, the exact opposite is happening! Jobs and businesses are coming back, IN RECORD NUMBERS. OUR COUNTRIES FINANCIAL AND JOBS NUMBERS ARE THE BEST EVER, ALL BECAUSE OF TARIFFS, AND ME. Once these leaders’ businesses open, immediately after the facilities are built, there will be no Tariffs on those products made in the U.S.A. They willcompletely disappear. Also, the mere threat of Tariffs are vital for negotiating with foreign countries on subjects unrelated to trade - LIKE WAR AND PEACE. I have settled 8 Wars, 5 of which were due to the mere mention of Tariffs. Don’t let the dummies fool you with their ridiculous anti-Tariff talk. It’s just the way it is and, OUR COUNTRY IS RESPECTED AGAIN, RESPECTED LIKE NEVER BEFORE! President DONALD J. TRUMP",
+      "translated": "由于关税，流入美国的资金比历史上任何时候都多。工厂、工业厂房和企业正以创纪录的数量和速度开业，因为这些外国公司和国家不想支付我对其征收的关税。相反，它们正在我国投入数万亿美元，以便在这里生产产品，从而不必在关口缴纳关税。一旦他们的工厂开业，",
+      "link": "https://www.trumpstruth.org/statuses/43792",
+      "published": "Wed, 02 Dec 2026 04:51:07 +0000",
       "stale": false
     },
     {
-      "original": "Spain has a chance to be great again. Liberal “leadership” under Sanchez, a DISASTER, has been soundly defeated. Congratulations to Alberto Núñez Feijoo, a strong Conservative, on this very big and important win! President DONALD J. TRUMP",
-      "translated": "西班牙有机会再次变得强大。桑切斯领导下的自由派“领导层”是一场灾难，如今已彻底败北。祝贺强有力的保守派人士阿尔韦托·努涅斯·费霍取得这场非常重大而重要的胜利！唐纳德·J·特朗普总统",
-      "link": "https://www.trumpstruth.org/statuses/43784",
-      "published": "Mon, 30 Nov 2026 03:19:39 +0000",
+      "original": "Congratulations to both Republicans and Democrats for your Great Wisdom in passing the very Bipartisan American Affordability and Jobs Act of 2026. “Permitting Reform” is a Big Deal, and so good for our Country. Investment will pour in and, literally, millions of High Level Jobs will be created. Many are saying that this is the Most Significant Bipartisan Victory in decades! President DONALD J. TRUMP",
+      "translated": "祝贺共和党和民主党双方表现出非凡的智慧，通过了具有真正跨党派意义的《2026年美国可负担性与就业法案》。“许可审批改革”是一项重大举措，对我国大有裨益。投资将源源不断涌入，数百万个高水平工作岗位将应运而生。许多人认为，这是数十年来最重大的两党胜利！唐纳德·J·特朗普总统",
+      "link": "https://www.trumpstruth.org/statuses/43791",
+      "published": "Tue, 01 Dec 2026 23:17:07 +0000",
       "stale": false
     },
     {
-      "original": "Working hard on legislation to bring back Motion Picture, Television, and Entertainment PRODUCTION to the United States, where it belongs. Moving along quickly! President DJT",
-      "translated": "正在努力推动立法，以期将电影、电视和娱乐制作带回其归属地——美国。进展神速！DJT总统",
-      "link": "https://www.trumpstruth.org/statuses/43783",
-      "published": "Mon, 30 Nov 2026 03:07:01 +0000",
+      "original": "We support Iraqi Prime Minister Ali al-Zaidi’s efforts to assert state authority throughout Iraq, stop the smuggling of Iraqi oil, end corruption, and bring all weapons under the exclusive control of the state. We support Prime Minister al-Zaidi’s efforts to build a united, prosperous, and strong Iraq that makes its own political decisions. The Prime Minister is working hard to, MAKE IRAQ GREAT AGAIN! President DONALD J. TRUMP",
+      "translated": "我们支持伊拉克总理阿里·扎伊迪（Ali al-Zaidi）为在伊拉克全境确立国家权威、制止伊拉克石油走私、杜绝腐败以及将所有武器置于国家独家控制之下所作的努力。我们支持扎伊迪总理为建设一个统一、繁荣、强大、能够自行作出政治决策的伊拉克所作的努力。总理正努力让伊拉克再次伟大！唐纳德·J·特朗普总统",
+      "link": "https://www.trumpstruth.org/statuses/43790",
+      "published": "Tue, 01 Dec 2026 21:12:25 +0000",
       "stale": false
     },
     {
-      "original": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117702573890047408 View image Quoted Donald J. Trump View video",
-      "translated": "转发： https://truthsocial.com/users/realDonaldTrump/statuses/117702573890047408 查看图片 引用唐纳德·J·特朗普 查看视频",
-      "link": "https://www.trumpstruth.org/statuses/43781",
-      "published": "Mon, 30 Nov 2026 00:32:46 +0000",
+      "original": "View video",
+      "translated": "查看视频",
+      "link": "https://www.trumpstruth.org/statuses/43787",
+      "published": "Tue, 01 Dec 2026 18:09:32 +0000",
       "stale": false
     }
   ],
