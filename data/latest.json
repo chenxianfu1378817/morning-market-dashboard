@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-04 05:55",
-  "updated_at_iso": "2026-12-04T05:55:04+08:00",
+  "updated_at": "2026-12-04 19:22",
+  "updated_at_iso": "2026-12-04T19:22:05+08:00",
   "timezone": "Asia/Shanghai",
   "weather": [
     {
       "name": "南宁",
-      "temperature": 20.0,
-      "feels_like": 23.1,
-      "code": 3,
-      "max": 27.1,
-      "min": 19.9,
-      "rain_probability": 10,
+      "temperature": 23.6,
+      "feels_like": 25.9,
+      "code": 2,
+      "max": 27.8,
+      "min": 20.1,
+      "rain_probability": 22,
       "stale": false
     },
     {
       "name": "桂林",
-      "temperature": 17.6,
-      "feels_like": 19.9,
-      "code": 1,
+      "temperature": 23.2,
+      "feels_like": 24.5,
+      "code": 53,
       "max": 27.3,
-      "min": 17.4,
-      "rain_probability": 92,
+      "min": 17.5,
+      "rain_probability": 100,
       "stale": false
     },
     {
       "name": "广州",
-      "temperature": 22.3,
-      "feels_like": 25.2,
-      "code": 1,
-      "max": 28.8,
-      "min": 21.7,
-      "rain_probability": 25,
+      "temperature": 24.8,
+      "feels_like": 26.9,
+      "code": 2,
+      "max": 28.0,
+      "min": 21.8,
+      "rain_probability": 12,
       "stale": false
     },
     {
       "name": "深圳",
-      "temperature": 22.2,
-      "feels_like": 22.4,
-      "code": 3,
-      "max": 25.9,
-      "min": 21.8,
-      "rain_probability": 6,
+      "temperature": 22.9,
+      "feels_like": 24.1,
+      "code": 2,
+      "max": 26.5,
+      "min": 21.7,
+      "rain_probability": 12,
       "stale": false
     }
   ],
@@ -48,98 +48,98 @@
     {
       "name": "WTI 原油",
       "symbol": "CL=F",
-      "price": 84.36,
-      "current_price": 84.36,
-      "previous_close": 86.99,
-      "change": -2.6299999999999955,
-      "change_pct": -3.023336015633976,
-      "market_time": "12-04 05:45",
+      "price": 82.75,
+      "current_price": 82.75,
+      "previous_close": 84.36,
+      "change": -1.6099999999999994,
+      "change_pct": -1.9084874348032237,
+      "market_time": "12-04 19:12",
       "stale": false
     },
     {
       "name": "Brent 原油",
       "symbol": "BZ=F",
-      "price": 90.17,
-      "current_price": 90.17,
-      "previous_close": 92.66,
-      "change": -2.489999999999995,
-      "change_pct": -2.6872436865961524,
-      "market_time": "12-04 05:43",
+      "price": 91.07,
+      "current_price": 91.07,
+      "previous_close": 92.94,
+      "change": -1.8700000000000045,
+      "change_pct": -2.012050785452985,
+      "market_time": "12-04 19:12",
       "stale": false
     }
   ],
   "news": [
     {
-      "title": "视频丨“不希望宫古岛成为战场” 冲绳居民反对日政府军事部署",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742403.shtml",
-      "published": "Fri, 4 Dec 2026 00:47:46 +0800",
+      "title": "第22批中国援圭医疗队专业救助骨折同胞",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742934.shtml",
+      "published": "Fri, 4 Dec 2026 19:14:50 +0800",
       "stale": false
     },
     {
-      "title": "特朗普否认考虑撤换美防长赫格塞思",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742401.shtml",
-      "published": "Fri, 4 Dec 2026 00:33:03 +0800",
+      "title": "哈萨克斯坦央行暂停降息 基准利率维持在15.75%",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742922.shtml",
+      "published": "Fri, 4 Dec 2026 19:13:36 +0800",
       "stale": false
     },
     {
-      "title": "英国提前迎来季节性流感潮 住院患者升至近年同期高位",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-03/10742395.shtml",
-      "published": "Thu, 3 Dec 2026 23:55:50 +0800",
+      "title": "俄罗斯一处核研究中心发生“意外情况”已致5人死亡",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742921.shtml",
+      "published": "Fri, 4 Dec 2026 19:12:48 +0800",
       "stale": false
     },
     {
-      "title": "日本民众集会反对政府“再军事化”动向",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-03/10742359.shtml",
-      "published": "Thu, 3 Dec 2026 22:16:57 +0800",
+      "title": "韩国前总统尹锡悦涉“无人机事件”一案二审改判23年",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742910.shtml",
+      "published": "Fri, 4 Dec 2026 19:12:16 +0800",
       "stale": false
     },
     {
-      "title": "日媒：日本即将在北海道部署远程导弹",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-03/10742343.shtml",
-      "published": "Thu, 3 Dec 2026 22:14:11 +0800",
+      "title": "印尼巴布亚地区骚乱造成至少62人死亡 逾万人流离失所",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742909.shtml",
+      "published": "Fri, 4 Dec 2026 19:11:26 +0800",
       "stale": false
     },
     {
-      "title": "印尼总统普拉博沃再提打造“印尼的深圳”",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-03/10742335.shtml",
-      "published": "Thu, 3 Dec 2026 22:13:31 +0800",
+      "title": "特朗普对比中美基建速度：中国在过去4年里建成了11座核电站，而美国在过去40年里才建成了一座",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742942.shtml",
+      "published": "Fri, 4 Dec 2026 18:54:53 +0800",
       "stale": false
     }
   ],
   "truth_posts": [
     {
-      "original": "The man who tried to run over his then wife with his car, almost succeeding, Raphael Warnock, the Senator from Georgia, a State I won BIG, is making all forms of false and libelous statements before the Senate Banking Committee. It’s amazing how these people can say anything they want, despite a horrible past! President DONALD J. TRUMP",
-      "translated": "曾试图驾车碾压当时妻子并几近得手的拉斐尔·沃诺克，这位来自佐治亚州的参议员（我在该州大获全胜），正在参议院银行委员会面前发表各种虚假和诽谤性言论。真令人惊讶，这些人尽管有着不堪回首的过去，却能信口雌黄！唐纳德·J·特朗普总统",
-      "link": "https://www.trumpstruth.org/statuses/43800",
-      "published": "Thu, 03 Dec 2026 18:34:39 +0000",
+      "original": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117725439579463025 View image Quoted Donald J. Trump View video",
+      "translated": "转发：https://truthsocial.com/users/realDonaldTrump/statuses/117725439579463025 查看图片 引用唐纳德·J·特朗普 查看视频",
+      "link": "https://www.trumpstruth.org/statuses/43808",
+      "published": "Fri, 04 Dec 2026 01:27:40 +0000",
       "stale": false
     },
     {
-      "original": "Elizabeth “Pocahontas” Warren, who spent her life defrauding Educational Institutions and the Federal Government by saying that she was of Indian Heritage (A NOW PROVEN LIE!), and getting Education and Jobs that she was in no way entitled to have, is really “grilling” Jensen Huang at a Senate Banking Committee Hearing. Between her and Richard “Da Nang Dick” Blumenthal, who spent his entire political career falsely saying and certifying that he fought bravely in Vietnam, for years, and was a great “War Hero” when, in fact, he was never even there — We have to all remember these sources of anger and vitriol being spewed out at Committee Meetings, and beyond! The investigation of NVIDIA and its leadership should be strong, tough, and concise, but then, if nothing important is found, Mr. Huang, the “Babe Ruth” of the very important Chip Industry, and through Chips, Super Intelligence, must be allowed to go and continue to develop what he does better than anyone in the World has ever done, and that’s not even close! Chips far superior to the vaunted “Blackwell” are in the making, and he is well along on a path to completing this unthinkable innovation. There is no one close to comparable with Mr. Huang in that very different, complex, and competitive World and, whoever wins the SI Race, WINS! We are, right now, the Envy of the World but, just a few weeks ago, almost had a complete Market Collapse, not merely a NVIDIA “fall” which, by and of itself, would have been a disaster for our Country. I don’t want to be presiding over a Financial Collapse of what is now, again, The Greatest Country anywhere in the World, and doing far better than any other Nation. I refuse to be the Late, Great, President Herbert Hoover! Tens of Trillions of Dollars are being invested in the U.S.A., A RECORD — Let’s keep it that way! Congress should do its work, thoughtfully and tough, but if nothing is found, it should be ended, Jensen should be allowed to focus on growing NVIDIA, and they should continue to dominate China, and everyone else, in what has become the single most important weapon in the World today, A CHIP. Let’s go back to my longtime Political Philosophy of, AMERICA FIRST and, importantly, MAKE AMERICA GREAT AGAIN! President DONALD J. TRUMP",
-      "translated": "伊丽莎白·“波卡洪塔斯”·沃伦一生都在欺骗教育机构和联邦政府，声称自己有印第安血统（现在已被证明是谎言！），并获得了她绝无资格获得的教育和工作机会，而现在她竟然在参议院银行委员会听证会上“拷问”黄仁勋。她和理查德·“岘港迪克”·布卢门撒尔（Richard “Da Nang Dick” Blumenthal）之间，后者在整个政治生涯中都虚假地宣称并证明他",
-      "link": "https://www.trumpstruth.org/statuses/43799",
-      "published": "Thu, 03 Dec 2026 16:23:58 +0000",
+      "original": "View video",
+      "translated": "查看视频",
+      "link": "https://www.trumpstruth.org/statuses/43809",
+      "published": "Fri, 04 Dec 2026 01:27:29 +0000",
       "stale": false
     },
     {
-      "original": "The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT. They never even asked me for a comment! I agree that Pete is a “Bad Ass,” but actually, for the position of Secretary of War, that is exactly what I want. Pete is smart (A great student at Princeton & Harvard!), tough, and truly loves the USA. We won the war in Venezuela in one day, and are kicking the hell out of Iran, with the best Blockade in Naval history, and without even using major force - We could end it very quickly. I AM VERY HAPPY WITH THE JOB THAT PETE HEGSETH IS DOING! President DJT",
-      "translated": "假新闻《华盛顿邮报》声称我正打算撤换皮特·赫格塞斯，这纯属虚构，毫无根据。他们甚至从未向我征求过意见！我同意皮特是个“狠角色”，但实际上，对于国防部长这个职位来说，这正是我想要的。皮特很聪明（普林斯顿大学和哈佛大学的优秀学生！），很坚韧，并且真心热爱美国。我们在一天之内就赢得了委内瑞拉的战争，正在狠狠打击……",
-      "link": "https://www.trumpstruth.org/statuses/43798",
-      "published": "Thu, 03 Dec 2026 13:08:43 +0000",
+      "original": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117725309521373392 View image Quoted Donald J. Trump View video",
+      "translated": "转发： https://truthsocial.com/users/realDonaldTrump/statuses/117725309521373392 查看图片 引用唐纳德·J·特朗普 查看视频",
+      "link": "https://www.trumpstruth.org/statuses/43806",
+      "published": "Fri, 04 Dec 2026 00:54:40 +0000",
       "stale": false
     },
     {
-      "original": "The Nobel Prize “Head” Has Just Been Ousted by Norway’s Lawmakers & Politicians, proving conclusively that, despite long-time statements to the contrary, the Nobel Committee is highly political and politically controlled. Sources say that this is the reason your favorite President, ME(!), did not receive the Nobel Peace Prize, despite ending and/or stopping the start of 8 WARS (with more to come!). I have, fortunately for the World, proven to be very adept at doing so! Members of the Committee felt strongly that the award should easily go to “TRUMP” but, the Norway Political Establishment stopped it, COLD, while at the same time claiming that they have absolutely No Power over who gets the “Prize,” a statement that has now proven to be false and completely incorrect! The last “winner” was a person that was known only for her total hatred of Israel. The previous winner, a fine woman, immediately gave her Nobel Prize to me, presented at the Oval Office, stating that, with all of the wars that I have ended, “nobody in history has ever deserved the Nobel Peace Prize more than President Donald J. Trump. My record proves her correct, and so it goes. This has proven to be a massive embarrassment to the country of Norway. They should have done the right thing, but didn’t. I’m just happy that I’ve saved millions of lives in many countries (See the recent statement made by the President of Azerbaijan while at the White House). God Bless the People of Norway! President DONALD J. TRUMP",
-      "translated": "诺贝尔奖“掌门人”刚刚被挪威的议员和政客罢免，这确凿地证明，尽管长期以来一直有相反的说法，但诺贝尔委员会具有高度政治性，并受到政治控制。有消息称，这就是你们最喜爱的总统——我（！）没有获得诺贝尔和平奖的原因，尽管我结束和/或阻止了8场战争的爆发（还有更多战争即将结束！）。幸运的是，为了世界，我已经证明自己",
-      "link": "https://www.trumpstruth.org/statuses/43797",
-      "published": "Thu, 03 Dec 2026 12:46:53 +0000",
+      "original": "View video",
+      "translated": "查看视频",
+      "link": "https://www.trumpstruth.org/statuses/43807",
+      "published": "Fri, 04 Dec 2026 00:54:25 +0000",
       "stale": false
     },
     {
-      "original": "It is my Honor today to give a Full and Complete Pardon to the Late, Great, Joe Louis, one of the Greatest Boxing Champions of All Time! Joe was a Heavyweight who defended his title 25 times, a Record that stands to this day. During his life, he spent much of his time going all over the World with the fantastic Bob Hope, entertaining our Troops abroad. See attached Proclamation. Thank you for your attention to this matter! President DONALD J. TRUMP View image View image",
-      "translated": "今天，我很荣幸地对已故的伟大拳手乔·路易斯（Joe Louis）给予全面彻底的赦免，他是史上最伟大的拳击冠军之一！乔是重量级拳手，曾25次卫冕冠军头衔，这一纪录至今仍未被打破。在他的一生中，他曾与出色的鲍勃·霍普（Bob Hope）一起周游世界，为驻外美军表演，度过了大把时光。请参阅所附公告。感谢您对该事项的关注！唐纳德·J·特朗普总统",
-      "link": "https://www.trumpstruth.org/statuses/43796",
-      "published": "Thu, 03 Dec 2026 00:20:13 +0000",
+      "original": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117725122468763981 Wow! View image Quoted Donald J. Trump View video",
+      "translated": "转发：https://truthsocial.com/users/realDonaldTrump/statuses/117725122468763981 哇！查看图片引用唐纳德·J·特朗普查看视频",
+      "link": "https://www.trumpstruth.org/statuses/43803",
+      "published": "Fri, 04 Dec 2026 00:07:05 +0000",
       "stale": false
     }
   ],
