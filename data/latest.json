@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-05 11:59",
-  "updated_at_iso": "2026-12-05T11:59:24+08:00",
+  "updated_at": "2026-12-06 11:37",
+  "updated_at_iso": "2026-12-06T11:37:29+08:00",
   "timezone": "Asia/Shanghai",
   "weather": [
     {
       "name": "南宁",
-      "temperature": 26.6,
-      "feels_like": 28.3,
-      "code": 3,
-      "max": 28.7,
-      "min": 21.7,
+      "temperature": 28.2,
+      "feels_like": 29.9,
+      "code": 1,
+      "max": 30.1,
+      "min": 20.9,
       "rain_probability": 0,
       "stale": false
     },
     {
       "name": "桂林",
-      "temperature": 25.6,
-      "feels_like": 26.4,
+      "temperature": 25.9,
+      "feels_like": 27.2,
       "code": 51,
-      "max": 28.2,
-      "min": 19.9,
-      "rain_probability": 73,
+      "max": 29.0,
+      "min": 20.5,
+      "rain_probability": 53,
       "stale": false
     },
     {
       "name": "广州",
-      "temperature": 27.2,
-      "feels_like": 29.9,
-      "code": 51,
-      "max": 28.9,
-      "min": 22.5,
-      "rain_probability": 88,
+      "temperature": 28.5,
+      "feels_like": 30.2,
+      "code": 1,
+      "max": 29.9,
+      "min": 23.2,
+      "rain_probability": 4,
       "stale": false
     },
     {
       "name": "深圳",
-      "temperature": 26.9,
-      "feels_like": 29.8,
-      "code": 51,
-      "max": 28.7,
-      "min": 22.6,
-      "rain_probability": 35,
+      "temperature": 29.4,
+      "feels_like": 32.1,
+      "code": 1,
+      "max": 30.2,
+      "min": 23.2,
+      "rain_probability": 0,
       "stale": false
     }
   ],
@@ -48,11 +48,11 @@
     {
       "name": "WTI 原油",
       "symbol": "CL=F",
-      "price": 83.07,
-      "current_price": 83.07,
+      "price": 83.15,
+      "current_price": 83.15,
       "previous_close": 84.36,
-      "change": -1.2900000000000063,
-      "change_pct": -1.5291607396870628,
+      "change": -1.2099999999999937,
+      "change_pct": -1.434329065908006,
       "market_time": "12-05 05:59",
       "stale": false
     },
@@ -70,76 +70,76 @@
   ],
   "news": [
     {
-      "title": "日本民众发声反战反扩军 高市政府防卫费计划引争议",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743213.shtml",
-      "published": "Sat, 5 Dec 2026 11:30:43 +0800",
+      "title": "美国费城发生枪击致10岁儿童身亡 疑似死者15岁哥哥开枪",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743607.shtml",
+      "published": "Sun, 6 Dec 2026 10:13:19 +0800",
       "stale": false
     },
     {
-      "title": "美国前总统国家安全事务助理博尔顿获刑6个月 特朗普回应",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743209.shtml",
-      "published": "Sat, 5 Dec 2026 11:24:30 +0800",
+      "title": "日本民众举行抗议活动 反对政府部署远程导弹",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743591.shtml",
+      "published": "Sun, 6 Dec 2026 09:26:02 +0800",
       "stale": false
     },
     {
-      "title": "乌克兰首都遇袭已致2死 多方促俄确定和谈日期",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743203.shtml",
-      "published": "Sat, 5 Dec 2026 11:03:17 +0800",
+      "title": "美国胡德堡军事基地枪击案凶手被执行死刑",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743583.shtml",
+      "published": "Sun, 6 Dec 2026 09:00:35 +0800",
       "stale": false
     },
     {
-      "title": "美军一架F-16战机在霍尔木兹海峡附近坠毁",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743201.shtml",
-      "published": "Sat, 5 Dec 2026 11:02:23 +0800",
+      "title": "柬埔寨推出夜游吴哥活动吸引游客",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743563.shtml",
+      "published": "Sun, 6 Dec 2026 07:21:18 +0800",
       "stale": false
     },
     {
-      "title": "秦腔剧目《昭君行》亮相第十届巴黎中国戏曲节",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743189.shtml",
-      "published": "Sat, 5 Dec 2026 11:01:47 +0800",
+      "title": "法国巴黎奥赛博物馆庆祝建馆40周年",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743562.shtml",
+      "published": "Sun, 6 Dec 2026 07:19:26 +0800",
       "stale": false
     },
     {
-      "title": "“雄奇长城看河北”主题影像展在布鲁塞尔开展",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743179.shtml",
-      "published": "Sat, 5 Dec 2026 10:09:30 +0800",
+      "title": "英国扶持量子科技企业 助推新一轮再工业化",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743559.shtml",
+      "published": "Sun, 6 Dec 2026 07:17:30 +0800",
       "stale": false
     }
   ],
   "truth_posts": [
     {
-      "original": "James Carville, one of the dumbest and most unhinged Lunatics in Politics, and a total embarrassment to the Democrat Party and, indeed, the U.S.A., itself, should be called out for his consistently dangerous and abusive language. It is Morons like him that cause people to act irrationally, and do things that should never be done – and everyone knows what I mean. I’ve known James Carville, indirectly, and his wife, Mary (Are they still actually married?). I always liked Mary Matalin, who has a tough, but highly respectful style, and I admired the fact that she could remain married to this complete LOSER of a husband, someone who is maximally unattractive, both inside and out. Mary has “praised Trump's strategic boldness, economic focus, and action-oriented style,” and predicted, in February 2019 that, “We have the best candidate, and he’s going to win in 2020. MAGA!” — and she was right, I did win, but just wasn’t given credit for it, but I also won in 2024, obtaining seven out of seven Swing States, 86% of American Counties, 2700 to 525, the first Republican in decades to win the Popular Vote, by a lot, the Electoral College, 312 to 226, and every County in America shifting to the right, the first time that has ever happened. The 2024 Election, despite Carville’s predictions to the contrary, was TOO BIG TO RIG, and I would have won the recent Midterms, also, but wasn’t on the Ballot! Years ago, Carville would go to Mar-a-Lago, in Palm Beach, Florida, and sit around making a total fool of himself. Members thought there was something wrong with him. Some called him a freak, I just called him a “LOSER!” I didn’t want him there anymore, would have loved Mary to stay, but they probably go together, who knows? He was loud, boisterous, obnoxious, really dumb, and a physically ugly man. He is terrible at Politics, picking losers at every bend. The guests couldn’t stand him, neither could I. I told him never to come back, and he’s just taking out his pent up anger on his favorite President, ME! Thank you for your attention to this matter. President DONALD J. TRUMP",
-      "translated": "James Carville, one of the dumbest and most unhinged Lunatics in Politics, and a total embarrassment to the Democrat Party and, indeed, the U.S.A., itself, should be called out for his consistently dangerous and abusive language. It is Morons like him that cause people to act irrationally, and do things that should never be done – and everyone knows what I mean. I’ve known James Carville, indirectly, and his wife, Mary (Are they still actually married?). I always liked Mary Matalin, who has a tough, but highly respectful style, and I admired the fact that she could remain married to this complete LOSER of a husband, someone who is maximally unattractive, both inside and out. Mary has “praised Trump's strategic boldness, economic focus, and action-oriented style,” and predicted, in February 2019 that, “We have the best candidate, and he’s going to win in 2020. MAGA!” — and she was right, I did win, but just wasn’t given credit for it, but I also won in 2024, obtaining seven out of seven Swing States, 86% of American Counties, 2700 to 525, the first Republican in decades to win the Popular Vote, by a lot, the Electoral College, 312 to 226, and every County in America shifting to the right, the first time that has ever happened. The 2024 Election, despite Carville’s predictions to the contrary, was TOO BIG TO RIG, and I would have won the recent Midterms, also, but wasn’t on the Ballot! Years ago, Carville would go to Mar-a-Lago, in Palm Beach, Florida, and sit around making a total fool of himself. Members thought there was something wrong with him. Some called him a freak, I just called him a “LOSER!” I didn’t want him there anymore, would have loved Mary to stay, but they probably go together, who knows? He was loud, boisterous, obnoxious, really dumb, and a physically ugly man. He is terrible at Politics, picking losers at every bend. The guests couldn’t stand him, neither could I. I told him never to come back, and he’s just taking out his pent up anger on his favorite President, ME! Thank you for your attention to this matter. President DONALD J. TRUMP",
-      "link": "https://www.trumpstruth.org/statuses/43824",
-      "published": "Sat, 05 Dec 2026 03:46:36 +0000",
-      "stale": false
-    },
-    {
-      "original": "Thank you to Judge Christopher Cooper for allowing construction and renovation of The Kennedy Center to proceed. Very honorable! When completed, you will be extremely proud of your decision. President DONALD J. TRUMP",
-      "translated": "Thank you to Judge Christopher Cooper for allowing construction and renovation of The Kennedy Center to proceed. Very honorable! When completed, you will be extremely proud of your decision. President DONALD J. TRUMP",
-      "link": "https://www.trumpstruth.org/statuses/43823",
-      "published": "Sat, 05 Dec 2026 02:38:23 +0000",
-      "stale": false
-    },
-    {
-      "original": "265 Billion Dollars worth of Construction! President DONALD J. TRUMP View image",
-      "translated": "265 Billion Dollars worth of Construction! President DONALD J. TRUMP View image",
-      "link": "https://www.trumpstruth.org/statuses/43821",
-      "published": "Fri, 04 Dec 2026 19:37:35 +0000",
+      "original": "View image",
+      "translated": "查看图像",
+      "link": "https://www.trumpstruth.org/statuses/43840",
+      "published": "Sat, 05 Dec 2026 22:51:45 +0000",
       "stale": false
     },
     {
       "original": "View image",
-      "translated": "View image",
-      "link": "https://www.trumpstruth.org/statuses/43822",
-      "published": "Fri, 04 Dec 2026 19:37:07 +0000",
+      "translated": "查看图像",
+      "link": "https://www.trumpstruth.org/statuses/43839",
+      "published": "Sat, 05 Dec 2026 22:05:15 +0000",
       "stale": false
     },
     {
-      "original": "John Bolton, a total sleazebag, has been sentenced to 6 months in prison for his numerous improprieties, and is remanded to pay a 2.25 Million Dollar fine, plus the forfeiture of all Retirement Benefits. He did not serve our Country well and, when you don’t, this is what should happen! President DONALD J. TRUMP",
-      "translated": "John Bolton, a total sleazebag, has been sentenced to 6 months in prison for his numerous improprieties, and is remanded to pay a 2.25 Million Dollar fine, plus the forfeiture of all Retirement Benefits. He did not serve our Country well and, when you don’t, this is what should happen! President DONALD J. TRUMP",
-      "link": "https://www.trumpstruth.org/statuses/43820",
-      "published": "Fri, 04 Dec 2026 18:41:19 +0000",
+      "original": "View image",
+      "translated": "查看图像",
+      "link": "https://www.trumpstruth.org/statuses/43838",
+      "published": "Sat, 05 Dec 2026 21:47:05 +0000",
+      "stale": false
+    },
+    {
+      "original": "View image",
+      "translated": "查看图像",
+      "link": "https://www.trumpstruth.org/statuses/43837",
+      "published": "Sat, 05 Dec 2026 21:28:01 +0000",
+      "stale": false
+    },
+    {
+      "original": "View image",
+      "translated": "查看图像",
+      "link": "https://www.trumpstruth.org/statuses/43836",
+      "published": "Sat, 05 Dec 2026 21:22:42 +0000",
       "stale": false
     }
   ],
