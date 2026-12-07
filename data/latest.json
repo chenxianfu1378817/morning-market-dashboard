@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-06 11:37",
-  "updated_at_iso": "2026-12-06T11:37:29+08:00",
+  "updated_at": "2026-12-07 11:53",
+  "updated_at_iso": "2026-12-07T11:53:50+08:00",
   "timezone": "Asia/Shanghai",
   "weather": [
     {
       "name": "南宁",
-      "temperature": 28.2,
-      "feels_like": 29.9,
-      "code": 1,
-      "max": 30.1,
-      "min": 20.9,
-      "rain_probability": 0,
+      "temperature": 28.4,
+      "feels_like": 31.3,
+      "code": 3,
+      "max": 30.5,
+      "min": 21.7,
+      "rain_probability": 8,
       "stale": false
     },
     {
       "name": "桂林",
-      "temperature": 25.9,
-      "feels_like": 27.2,
+      "temperature": 27.4,
+      "feels_like": 29.4,
       "code": 51,
-      "max": 29.0,
-      "min": 20.5,
-      "rain_probability": 53,
+      "max": 29.7,
+      "min": 15.2,
+      "rain_probability": 69,
       "stale": false
     },
     {
       "name": "广州",
-      "temperature": 28.5,
-      "feels_like": 30.2,
-      "code": 1,
-      "max": 29.9,
-      "min": 23.2,
-      "rain_probability": 4,
+      "temperature": 28.3,
+      "feels_like": 31.5,
+      "code": 53,
+      "max": 29.4,
+      "min": 23.5,
+      "rain_probability": 96,
       "stale": false
     },
     {
       "name": "深圳",
-      "temperature": 29.4,
-      "feels_like": 32.1,
-      "code": 1,
-      "max": 30.2,
-      "min": 23.2,
-      "rain_probability": 0,
+      "temperature": 28.9,
+      "feels_like": 31.0,
+      "code": 3,
+      "max": 29.8,
+      "min": 24.0,
+      "rain_probability": 37,
       "stale": false
     }
   ],
@@ -48,98 +48,98 @@
     {
       "name": "WTI 原油",
       "symbol": "CL=F",
-      "price": 83.15,
-      "current_price": 83.15,
-      "previous_close": 84.36,
-      "change": -1.2099999999999937,
-      "change_pct": -1.434329065908006,
-      "market_time": "12-05 05:59",
+      "price": 84.28,
+      "current_price": 84.28,
+      "previous_close": 83.15,
+      "change": 1.1299999999999955,
+      "change_pct": 1.3589897775105175,
+      "market_time": "12-07 11:43",
       "stale": false
     },
     {
       "name": "Brent 原油",
       "symbol": "BZ=F",
-      "price": 91.63,
-      "current_price": 91.63,
-      "previous_close": 92.94,
-      "change": -1.3100000000000023,
-      "change_pct": -1.4095115128039621,
-      "market_time": "12-05 05:59",
+      "price": 92.92,
+      "current_price": 92.92,
+      "previous_close": 91.63,
+      "change": 1.2900000000000063,
+      "change_pct": 1.4078358616173812,
+      "market_time": "12-07 11:42",
       "stale": false
     }
   ],
   "news": [
     {
-      "title": "美国费城发生枪击致10岁儿童身亡 疑似死者15岁哥哥开枪",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743607.shtml",
-      "published": "Sun, 6 Dec 2026 10:13:19 +0800",
+      "title": "“绝不能动摇！”日本多个地方议会要求坚持“无核三原则” ",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744097.shtml",
+      "published": "Mon, 7 Dec 2026 11:23:27 +0800",
       "stale": false
     },
     {
-      "title": "日本民众举行抗议活动 反对政府部署远程导弹",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743591.shtml",
-      "published": "Sun, 6 Dec 2026 09:26:02 +0800",
+      "title": "美国参议院民主党领袖舒默宣布不再寻求2028年连任",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744066.shtml",
+      "published": "Mon, 7 Dec 2026 11:16:19 +0800",
       "stale": false
     },
     {
-      "title": "美国胡德堡军事基地枪击案凶手被执行死刑",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743583.shtml",
-      "published": "Sun, 6 Dec 2026 09:00:35 +0800",
+      "title": "梅德韦杰夫，再次当选统俄党主席",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744042.shtml",
+      "published": "Mon, 7 Dec 2026 10:36:11 +0800",
       "stale": false
     },
     {
-      "title": "柬埔寨推出夜游吴哥活动吸引游客",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743563.shtml",
-      "published": "Sun, 6 Dec 2026 07:21:18 +0800",
+      "title": "以色列正直党领导人宣布成功组建政府并将提交议会批准",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744017.shtml",
+      "published": "Mon, 7 Dec 2026 10:32:02 +0800",
       "stale": false
     },
     {
-      "title": "法国巴黎奥赛博物馆庆祝建馆40周年",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743562.shtml",
-      "published": "Sun, 6 Dec 2026 07:19:26 +0800",
+      "title": "美军称霍尔木兹海峡坠毁F-16战机系遭误击",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744016.shtml",
+      "published": "Mon, 7 Dec 2026 10:31:30 +0800",
       "stale": false
     },
     {
-      "title": "英国扶持量子科技企业 助推新一轮再工业化",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743559.shtml",
-      "published": "Sun, 6 Dec 2026 07:17:30 +0800",
+      "title": "华人厨师于纽约地铁遇袭身亡，特朗普发声",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744031.shtml",
+      "published": "Mon, 7 Dec 2026 10:24:30 +0800",
       "stale": false
     }
   ],
   "truth_posts": [
     {
-      "original": "View image",
-      "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/43840",
-      "published": "Sat, 05 Dec 2026 22:51:45 +0000",
+      "original": "Europe copies Trump's baby-investor playbook, seeing babies as future investors, not just taxpayers: https:// justthenews.com/government/whi te-house/trump-accounts-go-global-europe-copies-trumps-baby-investor-playbook",
+      "translated": "欧洲效仿特朗普的“婴儿投资者”策略，将婴儿视为未来的投资者，而不仅仅是纳税人：https:// justthenews.com/government/whi te-house/trump-accounts-go-global-europe-copies-trumps-baby-investor-playbook",
+      "link": "https://www.trumpstruth.org/statuses/43876",
+      "published": "Mon, 07 Dec 2026 03:38:27 +0000",
       "stale": false
     },
     {
-      "original": "View image",
-      "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/43839",
-      "published": "Sat, 05 Dec 2026 22:05:15 +0000",
+      "original": "Wow! The Turning Point Winter Gala raised over 81 Million Dollars last night at Mar-a-Lago - A Record. Congratulations to ALL! President DJT",
+      "translated": "哇！昨晚在海湖庄园举行的转折点冬季晚会筹集了超过8100万美元的善款——创下了纪录。向所有人表示祝贺！DJT总统",
+      "link": "https://www.trumpstruth.org/statuses/43875",
+      "published": "Mon, 07 Dec 2026 02:36:38 +0000",
       "stale": false
     },
     {
-      "original": "View image",
-      "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/43838",
-      "published": "Sat, 05 Dec 2026 21:47:05 +0000",
+      "original": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117742648528826842 Different views of The Promenade at The Lincoln Memorial, originally planned in 1902, in order to bridge the roadways, and bring the people down to the Potomac River waterfront, but sadly, was never built. This greatly opens the panoramic vistas, and makes “The Lincoln” even more prominent from the Potomac — The original vision! It is my Great Honor, together with the Department of the Interior, to get this long awaited Project completed! President DONALD J. TRUMP View image View image View image Quoted Donald J. Trump View image View image View image View image",
+      "translated": "转发：https://truthsocial.com/users/realDonaldTrump/statuses/117742648528826842林肯纪念堂步道的不同景观，最初于1902年规划，旨在连接道路，将人们带到波托马克河畔，但遗憾的是，该步道从未建成。这大大拓宽了全景视野，使“林肯纪念堂”从波托马克河畔望去更加醒目——这就是最初的构想！我非常荣幸能够与D",
+      "link": "https://www.trumpstruth.org/statuses/43873",
+      "published": "Mon, 07 Dec 2026 02:24:38 +0000",
       "stale": false
     },
     {
-      "original": "View image",
-      "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/43837",
-      "published": "Sat, 05 Dec 2026 21:28:01 +0000",
+      "original": "View image View image View image View image",
+      "translated": "查看图片 查看图片 查看图片 查看图片",
+      "link": "https://www.trumpstruth.org/statuses/43874",
+      "published": "Mon, 07 Dec 2026 02:23:57 +0000",
       "stale": false
     },
     {
-      "original": "View image",
-      "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/43836",
-      "published": "Sat, 05 Dec 2026 21:22:42 +0000",
+      "original": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117742511828851594 The columns are starting to rise on the Magnificent Ballroom/Military Complex at our beautiful, and now fully renovated, White House. It is the Number One picture being taken in all of Washington, D.C. Hope everybody likes it! President DONALD J. TRUMP View image View image View image Quoted Donald J. Trump View image View image View image View image",
+      "translated": "转发：https://truthsocial.com/users/realDonaldTrump/statuses/117742511828851594 在我们美丽且现已全面翻新的白宫，宏伟宴会厅/军事建筑群的柱子正在拔地而起。这是整个华盛顿特区最热门的拍照地点。希望大家喜欢！唐纳德·J·特朗普总统查看图片查看图片查看图片引用唐纳德·J·特朗普查看图片查看图片查看图片查看图片",
+      "link": "https://www.trumpstruth.org/statuses/43872",
+      "published": "Mon, 07 Dec 2026 01:50:49 +0000",
       "stale": false
     }
   ],
