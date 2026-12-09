@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-08 15:57",
-  "updated_at_iso": "2026-12-08T15:57:59+08:00",
+  "updated_at": "2026-12-09 15:22",
+  "updated_at_iso": "2026-12-09T15:22:35+08:00",
   "timezone": "Asia/Shanghai",
   "weather": [
     {
       "name": "南宁",
-      "temperature": 28.7,
-      "feels_like": 32.0,
-      "code": 0,
-      "max": 28.8,
-      "min": 21.4,
-      "rain_probability": 0,
+      "temperature": 17.0,
+      "feels_like": 15.3,
+      "code": 3,
+      "max": 22.8,
+      "min": 14.0,
+      "rain_probability": 4,
       "stale": false
     },
     {
       "name": "桂林",
-      "temperature": 14.8,
-      "feels_like": 12.6,
-      "code": 3,
-      "max": 15.1,
-      "min": 8.4,
-      "rain_probability": 100,
+      "temperature": 7.6,
+      "feels_like": 3.3,
+      "code": 51,
+      "max": 7.7,
+      "min": 4.6,
+      "rain_probability": 53,
       "stale": false
     },
     {
       "name": "广州",
-      "temperature": 27.0,
-      "feels_like": 31.8,
-      "code": 51,
-      "max": 28.8,
-      "min": 22.6,
+      "temperature": 19.4,
+      "feels_like": 18.5,
+      "code": 3,
+      "max": 24.1,
+      "min": 15.8,
       "rain_probability": 100,
       "stale": false
     },
     {
       "name": "深圳",
-      "temperature": 27.6,
-      "feels_like": 31.5,
-      "code": 51,
-      "max": 28.1,
-      "min": 23.4,
-      "rain_probability": 96,
+      "temperature": 22.2,
+      "feels_like": 24.1,
+      "code": 3,
+      "max": 25.9,
+      "min": 17.7,
+      "rain_probability": 100,
       "stale": false
     }
   ],
@@ -48,98 +48,98 @@
     {
       "name": "WTI 原油",
       "symbol": "CL=F",
-      "price": 81.85,
-      "current_price": 81.85,
-      "previous_close": 81.59,
-      "change": 0.2599999999999909,
-      "change_pct": 0.3186665032479359,
-      "market_time": "12-08 15:48",
+      "price": 82.37,
+      "current_price": 82.37,
+      "previous_close": 82.29,
+      "change": 0.0799999999999983,
+      "change_pct": 0.09721715882853116,
+      "market_time": "12-09 15:12",
       "stale": false
     },
     {
       "name": "Brent 原油",
       "symbol": "BZ=F",
-      "price": 90.18,
-      "current_price": 90.18,
-      "previous_close": 89.89,
-      "change": 0.29000000000000625,
-      "change_pct": 0.3226165313160599,
-      "market_time": "12-08 15:47",
+      "price": 88.41,
+      "current_price": 88.41,
+      "previous_close": 88.34,
+      "change": 0.06999999999999318,
+      "change_pct": 0.07923930269412856,
+      "market_time": "12-09 15:12",
       "stale": false
     }
   ],
   "news": [
     {
-      "title": "吉尔吉斯斯坦紧急情况部发布雪崩预警",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744852.shtml",
-      "published": "Tue, 8 Dec 2026 15:50:58 +0800",
+      "title": "东西问丨与特朗普相伴近10年，白宫通讯主任张振熙宣布将离职",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745441.shtml",
+      "published": "Wed, 9 Dec 2026 13:38:07 +0800",
       "stale": false
     },
     {
-      "title": "泰国驻华大使：泰中友谊将由新一代继续传承和发扬",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744838.shtml",
-      "published": "Tue, 8 Dec 2026 15:49:24 +0800",
+      "title": "梁杰财原定本月回国探母，前同事落泪讲述：“他是好人，什么都没做错，就这样被活活打死”",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745437.shtml",
+      "published": "Wed, 9 Dec 2026 13:19:06 +0800",
       "stale": false
     },
     {
-      "title": "高市政权再陷“敛财”争议 民众批自民党不知反省",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744877.shtml",
-      "published": "Tue, 8 Dec 2026 15:32:37 +0800",
+      "title": "白宫通讯主任张振熙宣布将离职",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745431.shtml",
+      "published": "Wed, 9 Dec 2026 13:14:36 +0800",
       "stale": false
     },
     {
-      "title": "中非媒体人士在南非探讨全球南方国际传播",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744790.shtml",
-      "published": "Tue, 8 Dec 2026 14:38:02 +0800",
+      "title": "美国“战争部”更名条款，删了",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745429.shtml",
+      "published": "Wed, 9 Dec 2026 13:01:41 +0800",
       "stale": false
     },
     {
-      "title": "尼日利亚宣布本轮埃博拉疫情结束",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744780.shtml",
-      "published": "Tue, 8 Dec 2026 14:21:35 +0800",
+      "title": "阿富汗称对巴基斯坦发动报复性空袭已致24人伤亡",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745425.shtml",
+      "published": "Wed, 9 Dec 2026 12:59:23 +0800",
       "stale": false
     },
     {
-      "title": "梁杰财遇袭身亡案12岁嫌疑人前科较多 特朗普：绝不能放任其恶行",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744781.shtml",
-      "published": "Tue, 8 Dec 2026 13:59:42 +0800",
+      "title": "沙特首都利雅得一大楼遭袭致13人受伤",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745395.shtml",
+      "published": "Wed, 9 Dec 2026 12:59:15 +0800",
       "stale": false
     }
   ],
   "truth_posts": [
     {
-      "original": "Isn’t it ironic that Congress is willing to give unlimited amounts of money, munitions, and the most sophisticated weapons anywhere in the World to Ukraine, but is unwilling to give the money and support necessary for the United States of America, and our Great Troops, for the design and building of our Best and Most Sophisticated Munitions and Military Equipment, and for the protection of our Country? Their priorities are totally misguided! President DONALD J. TRUMP",
-      "translated": "国会愿意向乌克兰提供无限的资金、弹药和世界上最先进的武器，却不愿意为美利坚合众国和我们伟大的军队提供必要的资金和支持，用于设计和制造我们最先进的弹药和军事装备，以及用于保卫我们的国家，这难道不讽刺吗？他们的优先事项完全搞错了！总统",
-      "link": "https://www.trumpstruth.org/statuses/43892",
-      "published": "Mon, 07 Dec 2026 18:42:19 +0000",
+      "original": "Steven Cheung, a man who has contributed so much Talent and Good to the Trump Administration, will be leaving Public Service at the end of the month in order to pursue what will be, without question, a very successful career in the Private Sector. Steven is highly talented, and will be greatly missed but, will always be nearby when the Trump Administration asks for advice on subjects big and small. Steven Cheung is, quite simply, outstanding! President DONALD J. TRUMP View image",
+      "translated": "史蒂文·张（Steven Cheung）为特朗普政府贡献了诸多才华和善举，他将于本月底离开公职部门，毫无疑问，他将在私营部门开启一段非常成功的职业生涯。史蒂文才华横溢，我们将非常想念他，但当特朗普政府就各种大小事务征求意见时，他将始终在身边。简而言之，史蒂文·张非常出色！",
+      "link": "https://www.trumpstruth.org/statuses/43915",
+      "published": "Wed, 09 Dec 2026 00:48:46 +0000",
       "stale": false
     },
     {
-      "original": "If the Democrats force a Shutdown, we will be forced to move our Troops from Asia, Europe (including Ukraine and NATO), Africa, and other parts of the World. In addition, we will not be in a position to give any further Foreign Aid, including to Ukraine. Likewise, no money will be available for Aid to people who have entered our Country illegally, including 100% of the Somalian population, 98% of whom are on Taxpayer funded Welfare. Thank you for your attention to this matter! President DONALD J. TRUMP",
-      "translated": "如果民主党人强行造成政府关门，我们将被迫从亚洲、欧洲（包括乌克兰和北约）、非洲以及世界其他地区撤出我们的军队。此外，我们将无法再提供任何对外援助，包括对乌克兰的援助。同样，我们将不再向非法入境我国的人提供任何援助资金，包括100%的索马里人，其中98%的人领取由纳税人供资的福利。感谢你们",
-      "link": "https://www.trumpstruth.org/statuses/43891",
-      "published": "Mon, 07 Dec 2026 18:23:03 +0000",
+      "original": "Matt Brasseaux, my White House Political Director, is one of the brightest political minds in the Country, and has done a tremendous job serving in my Administration. Matt was great for me in the 2024 Presidential Race when we won in record numbers, obtaining seven out of seven Swing States, 86% of American Counties, 2700 to 525, the first Republican in decades to win the Popular Vote, by a lot, the Electoral College, 312 to 226, and every County in America shifting to the right, the first time that has ever happened. Matt brought tremendous talent, loyalty, and dedication to the fight to, MAKE AMERICA GREAT AGAIN! He has worked tirelessly to advance our America First agenda, strengthen our Republican Party, and help deliver the historic results that the American People voted for. Matt is a true Political WARRIOR who never wavered, always delivered, and has represented our Administration with tremendous distinction. Matt: Thank you for your outstanding service to our Country! President DONALD J. TRUMP",
+      "translated": "我的白宫政治事务主任马特·布拉索是美国最聪明的政治人物之一，他在我的政府中表现出色。在2024年总统大选中，马特为我立下了汗马功劳。我们以创纪录的票数获胜，拿下所有七个摇摆州、美国86%的县，普选票数比为2700比525，我是几十年来第一位以大幅优势赢得普选票的共和党人，选举人票数为312比226，并在每个县都获胜。",
+      "link": "https://www.trumpstruth.org/statuses/43914",
+      "published": "Wed, 09 Dec 2026 00:47:09 +0000",
       "stale": false
     },
     {
-      "original": "Today marks 85 years since the vicious attack on Pearl Harbor. We honor all of those who lost their lives, and the families who have had to suffer for so many years. We will never forget! President DONALD J. TRUMP",
-      "translated": "今天是珍珠港惨遭袭击85周年。我们缅怀所有罹难者，以及那些多年来饱受苦难的家属。我们永远不会忘记！唐纳德·J·特朗普总统",
-      "link": "https://www.trumpstruth.org/statuses/43890",
-      "published": "Mon, 07 Dec 2026 18:03:15 +0000",
+      "original": "To Members of the Federal Reserve Board: These Numbers are not sustainable for the United States of America. We are the Country that grants and permits Success to all of those who pay a far lower Interest Rate than the U.S. It’s ridiculous, and very unfair! With the swipe of my pen, they would all be out of business. Their surpluses would disappear. The United States should pay the Lowest Interest Rate of any Country in the World, which used to be the case. Every time we announce good numbers, and create Wealth, that Wealth is immediately taken away with an increase in the Rate. It should be the opposite. When we do well, we become a better Credit, and the Rates should go down, not up. That alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt. Under present day Policy, our Success is immediately nullified. There is no Inflation and, even if there is, we shouldn’t stifle our Growth. GDP of 4.3% is good to many, but not to me. We should have a GDP of 20, and even 25%, and low Interest Rates will let us do that. We will be the Financial Wonder of the World, again, and that’s what we should be striving for. Every point of Interest costs 660 Billion Dollars, so 2, 3, or 4 points of Interest Rate cost is the difference between Liquidity and Disaster — and Disaster should not be an option. Thank you for your attention to this matter! President DONALD J. TRUMP View image",
+      "translated": "致美联储委员会成员：这些数字对美利坚合众国来说是不可持续的。我们是一个让所有支付利率远低于美国的国家取得成功的国家。这太荒谬了，也太不公平了！我只要一挥笔，他们就全都会关门大吉。他们的盈余将不复存在。美国应该支付世界上所有国家中最低的利率，过去确实如此。",
+      "link": "https://www.trumpstruth.org/statuses/43913",
+      "published": "Wed, 09 Dec 2026 00:26:15 +0000",
       "stale": false
     },
     {
-      "original": "RT: https://truthsocial.com/users/1776WeThePeople1776Q/statuses/117742109645214051 Great!!! Quoted 1776WeThePeople1776 ™ LOSER View image",
-      "translated": "转发：https://truthsocial.com/users/1776WeThePeople1776Q/statuses/117742109645214051 太棒了！！！引用1776WeThePeople1776 ™ LOSER 查看图片",
-      "link": "https://www.trumpstruth.org/statuses/43888",
-      "published": "Mon, 07 Dec 2026 04:40:02 +0000",
+      "original": "I am pleased to inform the loved ones of those killed by Nidal Hasan that, for numerous reasons, and at the request of many, I am hereby declaring his violent and vicious attack to be an Act of Terrorism, and that the number of people killed will be, from this point forth, 14, which includes the baby of Francheska Velez. Thank you for your attention to this matter. President DONALD J. TRUMP",
+      "translated": "我很高兴地通知被尼达尔·哈桑杀害者的亲属，出于诸多原因，并应许多人的请求，我特此宣布，他实施的暴力和恶毒袭击为恐怖主义行为，自此之后，遇难者人数将为14人，其中包括弗朗切斯卡·贝莱斯的婴儿。感谢您对该事项的关注。总统唐纳德·J·特朗普",
+      "link": "https://www.trumpstruth.org/statuses/43912",
+      "published": "Tue, 08 Dec 2026 20:07:33 +0000",
       "stale": false
     },
     {
-      "original": "RT @ 1776WeThePeople1776Q Reposted 1776WeThePeople1776 ™ View image",
-      "translated": "转发 @ 1776WeThePeople1776Q 转发 1776WeThePeople1776 ™ 查看图片",
-      "link": "https://www.trumpstruth.org/statuses/43886",
-      "published": "Mon, 07 Dec 2026 04:38:21 +0000",
+      "original": "View image",
+      "translated": "查看图像",
+      "link": "https://www.trumpstruth.org/statuses/43910",
+      "published": "Tue, 08 Dec 2026 18:45:00 +0000",
       "stale": false
     }
   ],
