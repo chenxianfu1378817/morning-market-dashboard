@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-09 15:22",
-  "updated_at_iso": "2026-12-09T15:22:35+08:00",
+  "updated_at": "2026-12-10 18:58",
+  "updated_at_iso": "2026-12-10T18:58:02+08:00",
   "timezone": "Asia/Shanghai",
   "weather": [
     {
       "name": "南宁",
-      "temperature": 17.0,
-      "feels_like": 15.3,
-      "code": 3,
-      "max": 22.8,
-      "min": 14.0,
-      "rain_probability": 4,
+      "temperature": 16.2,
+      "feels_like": 14.7,
+      "code": 2,
+      "max": 17.6,
+      "min": 11.6,
+      "rain_probability": 35,
       "stale": false
     },
     {
       "name": "桂林",
-      "temperature": 7.6,
-      "feels_like": 3.3,
-      "code": 51,
-      "max": 7.7,
-      "min": 4.6,
-      "rain_probability": 53,
+      "temperature": 8.8,
+      "feels_like": 4.8,
+      "code": 3,
+      "max": 10.1,
+      "min": 4.5,
+      "rain_probability": 31,
       "stale": false
     },
     {
       "name": "广州",
-      "temperature": 19.4,
-      "feels_like": 18.5,
-      "code": 3,
-      "max": 24.1,
-      "min": 15.8,
-      "rain_probability": 100,
+      "temperature": 17.4,
+      "feels_like": 16.7,
+      "code": 1,
+      "max": 19.8,
+      "min": 13.2,
+      "rain_probability": 56,
       "stale": false
     },
     {
       "name": "深圳",
-      "temperature": 22.2,
-      "feels_like": 24.1,
-      "code": 3,
-      "max": 25.9,
-      "min": 17.7,
-      "rain_probability": 100,
+      "temperature": 19.7,
+      "feels_like": 19.7,
+      "code": 1,
+      "max": 22.9,
+      "min": 14.8,
+      "rain_probability": 69,
       "stale": false
     }
   ],
@@ -48,98 +48,98 @@
     {
       "name": "WTI 原油",
       "symbol": "CL=F",
-      "price": 82.37,
-      "current_price": 82.37,
-      "previous_close": 82.29,
-      "change": 0.0799999999999983,
-      "change_pct": 0.09721715882853116,
-      "market_time": "12-09 15:12",
+      "price": 82.15,
+      "current_price": 82.15,
+      "previous_close": 82.01,
+      "change": 0.14000000000000057,
+      "change_pct": 0.17071088891598654,
+      "market_time": "12-10 18:48",
       "stale": false
     },
     {
       "name": "Brent 原油",
       "symbol": "BZ=F",
-      "price": 88.41,
-      "current_price": 88.41,
-      "previous_close": 88.34,
-      "change": 0.06999999999999318,
-      "change_pct": 0.07923930269412856,
-      "market_time": "12-09 15:12",
+      "price": 89.94,
+      "current_price": 89.94,
+      "previous_close": 89.7,
+      "change": 0.23999999999999488,
+      "change_pct": 0.26755852842808797,
+      "market_time": "12-10 18:47",
       "stale": false
     }
   ],
   "news": [
     {
-      "title": "东西问丨与特朗普相伴近10年，白宫通讯主任张振熙宣布将离职",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745441.shtml",
-      "published": "Wed, 9 Dec 2026 13:38:07 +0800",
+      "title": "梁杰财家属代理律师发声：家属盼正义得到伸张，希望有关讨论推动修法避免悲剧重演",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746322.shtml",
+      "published": "Thu, 10 Dec 2026 17:35:23 +0800",
       "stale": false
     },
     {
-      "title": "梁杰财原定本月回国探母，前同事落泪讲述：“他是好人，什么都没做错，就这样被活活打死”",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745437.shtml",
-      "published": "Wed, 9 Dec 2026 13:19:06 +0800",
+      "title": "韩国国会通过最高法院院长弹劾案",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746191.shtml",
+      "published": "Thu, 10 Dec 2026 17:31:48 +0800",
       "stale": false
     },
     {
-      "title": "白宫通讯主任张振熙宣布将离职",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745431.shtml",
-      "published": "Wed, 9 Dec 2026 13:14:36 +0800",
+      "title": "韩媒：韩国国会表决通过弹劾最高法院院长动议案",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746315.shtml",
+      "published": "Thu, 10 Dec 2026 17:23:34 +0800",
       "stale": false
     },
     {
-      "title": "美国“战争部”更名条款，删了",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745429.shtml",
-      "published": "Wed, 9 Dec 2026 13:01:41 +0800",
+      "title": "外媒关注中国经济稳健前行、动能向新",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746301.shtml",
+      "published": "Thu, 10 Dec 2026 17:13:49 +0800",
       "stale": false
     },
     {
-      "title": "阿富汗称对巴基斯坦发动报复性空袭已致24人伤亡",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745425.shtml",
-      "published": "Wed, 9 Dec 2026 12:59:23 +0800",
+      "title": "印度特伦甘纳邦尼帕病毒感染已致5人死亡",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746244.shtml",
+      "published": "Thu, 10 Dec 2026 17:08:15 +0800",
       "stale": false
     },
     {
-      "title": "沙特首都利雅得一大楼遭袭致13人受伤",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745395.shtml",
-      "published": "Wed, 9 Dec 2026 12:59:15 +0800",
+      "title": "哈萨克斯坦前11个月GDP增4.7% 制造业增速创16年新高",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746278.shtml",
+      "published": "Thu, 10 Dec 2026 17:07:25 +0800",
       "stale": false
     }
   ],
   "truth_posts": [
     {
-      "original": "Steven Cheung, a man who has contributed so much Talent and Good to the Trump Administration, will be leaving Public Service at the end of the month in order to pursue what will be, without question, a very successful career in the Private Sector. Steven is highly talented, and will be greatly missed but, will always be nearby when the Trump Administration asks for advice on subjects big and small. Steven Cheung is, quite simply, outstanding! President DONALD J. TRUMP View image",
-      "translated": "史蒂文·张（Steven Cheung）为特朗普政府贡献了诸多才华和善举，他将于本月底离开公职部门，毫无疑问，他将在私营部门开启一段非常成功的职业生涯。史蒂文才华横溢，我们将非常想念他，但当特朗普政府就各种大小事务征求意见时，他将始终在身边。简而言之，史蒂文·张非常出色！",
-      "link": "https://www.trumpstruth.org/statuses/43915",
-      "published": "Wed, 09 Dec 2026 00:48:46 +0000",
+      "original": "We’re in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit. But we can’t do that because Iran can never have a Nuclear Weapon, and they won’t! President DJT",
+      "translated": "我们正在赢得与伊朗的战争，而民主党却要求我们撤回军队，退出战争。但我们不能这样做，因为伊朗永远不能拥有核武器，他们也不会拥有！DJT总统",
+      "link": "https://www.trumpstruth.org/statuses/43920",
+      "published": "Wed, 09 Dec 2026 23:58:10 +0000",
       "stale": false
     },
     {
-      "original": "Matt Brasseaux, my White House Political Director, is one of the brightest political minds in the Country, and has done a tremendous job serving in my Administration. Matt was great for me in the 2024 Presidential Race when we won in record numbers, obtaining seven out of seven Swing States, 86% of American Counties, 2700 to 525, the first Republican in decades to win the Popular Vote, by a lot, the Electoral College, 312 to 226, and every County in America shifting to the right, the first time that has ever happened. Matt brought tremendous talent, loyalty, and dedication to the fight to, MAKE AMERICA GREAT AGAIN! He has worked tirelessly to advance our America First agenda, strengthen our Republican Party, and help deliver the historic results that the American People voted for. Matt is a true Political WARRIOR who never wavered, always delivered, and has represented our Administration with tremendous distinction. Matt: Thank you for your outstanding service to our Country! President DONALD J. TRUMP",
-      "translated": "我的白宫政治事务主任马特·布拉索是美国最聪明的政治人物之一，他在我的政府中表现出色。在2024年总统大选中，马特为我立下了汗马功劳。我们以创纪录的票数获胜，拿下所有七个摇摆州、美国86%的县，普选票数比为2700比525，我是几十年来第一位以大幅优势赢得普选票的共和党人，选举人票数为312比226，并在每个县都获胜。",
-      "link": "https://www.trumpstruth.org/statuses/43914",
-      "published": "Wed, 09 Dec 2026 00:47:09 +0000",
+      "original": "The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America. Rather than raising Rates, they should lower them, with all of that tremendous amount of monetary differential being used to pay down debt — Our Interest Costs would be lowered, and our Economy would soar. The amount of this differential is massive. Instead, the Fed says, “The Economy is really strong, let’s kill it.” They’ve got the Inflation “yips,” and don’t realize that SUCCESS does not cause Inflation, STUPIDITY does. LET OUR COUNTRY GROW LIKE NEVER BEFORE! We should pay the lowest Interest Rate in the World, because we keep most of these countries solvent, and even bring them to an elite status. With one swipe of my pen, ending their dependency on us, they would be elite no longer. LOWER INTEREST RATES! President DONALD J. TRUMP",
+      "translated": "美联储正在竭尽全力扼杀美国历史上可能最伟大的经济体。他们不应该加息，而是应该降息，将所有这些巨额货币差额用于偿还债务——我们的利息成本将降低，我们的经济将腾飞。这种差额的数额非常庞大。相反，美联储却说：“经济确实很强劲，我们来扼杀它吧。”他们已经……",
+      "link": "https://www.trumpstruth.org/statuses/43919",
+      "published": "Wed, 09 Dec 2026 21:21:28 +0000",
       "stale": false
     },
     {
-      "original": "To Members of the Federal Reserve Board: These Numbers are not sustainable for the United States of America. We are the Country that grants and permits Success to all of those who pay a far lower Interest Rate than the U.S. It’s ridiculous, and very unfair! With the swipe of my pen, they would all be out of business. Their surpluses would disappear. The United States should pay the Lowest Interest Rate of any Country in the World, which used to be the case. Every time we announce good numbers, and create Wealth, that Wealth is immediately taken away with an increase in the Rate. It should be the opposite. When we do well, we become a better Credit, and the Rates should go down, not up. That alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt. Under present day Policy, our Success is immediately nullified. There is no Inflation and, even if there is, we shouldn’t stifle our Growth. GDP of 4.3% is good to many, but not to me. We should have a GDP of 20, and even 25%, and low Interest Rates will let us do that. We will be the Financial Wonder of the World, again, and that’s what we should be striving for. Every point of Interest costs 660 Billion Dollars, so 2, 3, or 4 points of Interest Rate cost is the difference between Liquidity and Disaster — and Disaster should not be an option. Thank you for your attention to this matter! President DONALD J. TRUMP View image",
-      "translated": "致美联储委员会成员：这些数字对美利坚合众国来说是不可持续的。我们是一个让所有支付利率远低于美国的国家取得成功的国家。这太荒谬了，也太不公平了！我只要一挥笔，他们就全都会关门大吉。他们的盈余将不复存在。美国应该支付世界上所有国家中最低的利率，过去确实如此。",
-      "link": "https://www.trumpstruth.org/statuses/43913",
-      "published": "Wed, 09 Dec 2026 00:26:15 +0000",
+      "original": "“99% APPROVAL RATING IN THE REPUBLICAN PARTY!” Thank you. President DONALD J. TRUMP",
+      "translated": "“在共和党内获得99%的支持率！” 谢谢。唐纳德·J·特朗普总统",
+      "link": "https://www.trumpstruth.org/statuses/43918",
+      "published": "Wed, 09 Dec 2026 17:40:45 +0000",
       "stale": false
     },
     {
-      "original": "I am pleased to inform the loved ones of those killed by Nidal Hasan that, for numerous reasons, and at the request of many, I am hereby declaring his violent and vicious attack to be an Act of Terrorism, and that the number of people killed will be, from this point forth, 14, which includes the baby of Francheska Velez. Thank you for your attention to this matter. President DONALD J. TRUMP",
-      "translated": "我很高兴地通知被尼达尔·哈桑杀害者的亲属，出于诸多原因，并应许多人的请求，我特此宣布，他实施的暴力和恶毒袭击为恐怖主义行为，自此之后，遇难者人数将为14人，其中包括弗朗切斯卡·贝莱斯的婴儿。感谢您对该事项的关注。总统唐纳德·J·特朗普",
-      "link": "https://www.trumpstruth.org/statuses/43912",
-      "published": "Tue, 08 Dec 2026 20:07:33 +0000",
+      "original": "It is my Great Honor to endorse America First Patriot, Gabe Firment, who is running to represent the wonderful people of Louisiana's 5th Congressional District! A Highly Respected State Representative, Small Business Owner, and Civic Leader, prior to running for Congress, Gabe has dedicated his life to serving his Community. As your next Congressman, Gabe will fight tirelessly to Grow our Economy, Champion our Farmers and American Agriculture, Cut Taxes and Regulations, Unleash American Energy DOMINANCE, Promote MADE IN THE U.S.A., Keep our Border SECURE, Stop Migrant Crime, Strengthen our Military/Veterans, Advance Election Integrity, and Defend our always under siege Second Amendment. Gabe’s opponent, Pat Moore, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, the Transgender Mutilization of your Children, and wants to take away your guns. Pat Moore is Reckless, Radical, and Dangerous! Gabe Firment has my Complete and Total Endorsement to be the next Representative from Louisiana's 5th Congressional District. THIS SATURDAY, DECEMBER 12th, GET OUT AND VOTE FOR GABE FIRMENT — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP",
+      "translated": "我非常荣幸地为“美国优先”爱国者Gabe Firment背书，他正在竞选路易斯安那州第5国会选区的代表，为那里优秀的选民服务！Gabe是一位备受尊崇的州众议员、小企业主和社区领袖，在竞选国会议员之前，他一直致力于为社区服务。作为你们的下一任国会议员，Gabe将不懈奋斗，以发展我们的经济，捍卫我们的农民和美国农业，Cu",
+      "link": "https://www.trumpstruth.org/statuses/43917",
+      "published": "Wed, 09 Dec 2026 13:47:10 +0000",
       "stale": false
     },
     {
-      "original": "View image",
-      "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/43910",
-      "published": "Tue, 08 Dec 2026 18:45:00 +0000",
+      "original": "It is my Great Honor to endorse MAGA Warrior, Blake Miguez, who is running to represent the tremendous people of Louisiana's 6th Congressional District! A Seventh Generation Louisianian, and very popular State Senator, Blake has dedicated his life to serving his Community. As your next Congressman, Blake will work tirelessly to Champion our Amazing Farmers and Ranchers, Grow our Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Unleash American Energy DOMINANCE, Keep our Border SECURE, Stop Migrant Crime, Ensure LAW AND ORDER, Support our Brave Military, Veterans, and Law Enforcement, Safeguard our Elections, and Protect our always under siege Second Amendment. Blake’s opponent, Chauna Banks, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, the Transgender Mutilization of your Children, and wants to take away your Guns. Chauna Banks is Reckless, Radical, and Dangerous! Blake Miguez has my Complete and Total Endorsement to be the next Representative from Louisiana's 6th Congressional District. THIS SATURDAY, DECEMBER 12th, GET OUT AND VOTE FOR BLAKE MIGUEZ — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/louisiana- 06/",
+      "translated": "我非常荣幸地为“让美国再次伟大”战士布莱克·米格斯 (Blake Miguez) 站台，他正竞选代表路易斯安那州第 6 选区的优秀人民！布莱克是第七代路易斯安那州人，也是一位非常受欢迎的州参议员，他毕生致力于为自己的社区服务。作为你们的下一任国会议员，Blake 将不懈努力，为我们优秀的农民和牧场主代言，推动经济发展，削减税收和监管，促进“美国制造”，释放",
+      "link": "https://www.trumpstruth.org/statuses/43916",
+      "published": "Wed, 09 Dec 2026 13:45:46 +0000",
       "stale": false
     }
   ],
