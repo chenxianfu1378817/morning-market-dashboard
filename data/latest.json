@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-10 18:58",
-  "updated_at_iso": "2026-12-10T18:58:02+08:00",
+  "updated_at": "2026-12-11 19:51",
+  "updated_at_iso": "2026-12-11T19:51:45+08:00",
   "timezone": "Asia/Shanghai",
   "weather": [
     {
       "name": "南宁",
-      "temperature": 16.2,
-      "feels_like": 14.7,
-      "code": 2,
-      "max": 17.6,
-      "min": 11.6,
-      "rain_probability": 35,
+      "temperature": 14.2,
+      "feels_like": 14.1,
+      "code": 53,
+      "max": 15.6,
+      "min": 11.3,
+      "rain_probability": 57,
       "stale": false
     },
     {
       "name": "桂林",
       "temperature": 8.8,
-      "feels_like": 4.8,
-      "code": 3,
-      "max": 10.1,
-      "min": 4.5,
-      "rain_probability": 31,
+      "feels_like": 5.6,
+      "code": 1,
+      "max": 13.6,
+      "min": 5.4,
+      "rain_probability": 94,
       "stale": false
     },
     {
       "name": "广州",
-      "temperature": 17.4,
-      "feels_like": 16.7,
-      "code": 1,
-      "max": 19.8,
-      "min": 13.2,
-      "rain_probability": 56,
+      "temperature": 17.0,
+      "feels_like": 17.1,
+      "code": 3,
+      "max": 18.8,
+      "min": 12.0,
+      "rain_probability": 100,
       "stale": false
     },
     {
       "name": "深圳",
-      "temperature": 19.7,
-      "feels_like": 19.7,
-      "code": 1,
-      "max": 22.9,
-      "min": 14.8,
-      "rain_probability": 69,
+      "temperature": 16.5,
+      "feels_like": 16.4,
+      "code": 2,
+      "max": 18.8,
+      "min": 13.5,
+      "rain_probability": 100,
       "stale": false
     }
   ],
@@ -48,98 +48,98 @@
     {
       "name": "WTI 原油",
       "symbol": "CL=F",
-      "price": 82.15,
-      "current_price": 82.15,
-      "previous_close": 82.01,
-      "change": 0.14000000000000057,
-      "change_pct": 0.17071088891598654,
-      "market_time": "12-10 18:48",
+      "price": 77.16,
+      "current_price": 77.16,
+      "previous_close": 81.91,
+      "change": -4.75,
+      "change_pct": -5.799047735319253,
+      "market_time": "12-11 19:41",
       "stale": false
     },
     {
       "name": "Brent 原油",
       "symbol": "BZ=F",
-      "price": 89.94,
-      "current_price": 89.94,
-      "previous_close": 89.7,
-      "change": 0.23999999999999488,
-      "change_pct": 0.26755852842808797,
-      "market_time": "12-10 18:47",
+      "price": 83.35,
+      "current_price": 83.35,
+      "previous_close": 88.17,
+      "change": -4.820000000000007,
+      "change_pct": -5.466712033571517,
+      "market_time": "12-11 19:41",
       "stale": false
     }
   ],
   "news": [
     {
-      "title": "梁杰财家属代理律师发声：家属盼正义得到伸张，希望有关讨论推动修法避免悲剧重演",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746322.shtml",
-      "published": "Thu, 10 Dec 2026 17:35:23 +0800",
+      "title": "中国援莱索托医疗队多地义诊 普及慢病防治",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-11/10747074.shtml",
+      "published": "Fri, 11 Dec 2026 19:05:46 +0800",
       "stale": false
     },
     {
-      "title": "韩国国会通过最高法院院长弹劾案",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746191.shtml",
-      "published": "Thu, 10 Dec 2026 17:31:48 +0800",
+      "title": "中国农展品企业探路印尼市场",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-11/10747057.shtml",
+      "published": "Fri, 11 Dec 2026 18:44:13 +0800",
       "stale": false
     },
     {
-      "title": "韩媒：韩国国会表决通过弹劾最高法院院长动议案",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746315.shtml",
-      "published": "Thu, 10 Dec 2026 17:23:34 +0800",
+      "title": "英国工人党领袖驳斥“中国产能过剩”论：西方虚伪双标暴露无遗",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-11/10747018.shtml",
+      "published": "Fri, 11 Dec 2026 17:40:15 +0800",
       "stale": false
     },
     {
-      "title": "外媒关注中国经济稳健前行、动能向新",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746301.shtml",
-      "published": "Thu, 10 Dec 2026 17:13:49 +0800",
+      "title": "突破“无核三原则” 日本将付出代价！",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-11/10747009.shtml",
+      "published": "Fri, 11 Dec 2026 17:32:19 +0800",
       "stale": false
     },
     {
-      "title": "印度特伦甘纳邦尼帕病毒感染已致5人死亡",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746244.shtml",
-      "published": "Thu, 10 Dec 2026 17:08:15 +0800",
+      "title": "外媒关注2027年中国经济将“稳中求进”",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-11/10747005.shtml",
+      "published": "Fri, 11 Dec 2026 17:26:20 +0800",
       "stale": false
     },
     {
-      "title": "哈萨克斯坦前11个月GDP增4.7% 制造业增速创16年新高",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746278.shtml",
-      "published": "Thu, 10 Dec 2026 17:07:25 +0800",
+      "title": "国际油价跌至今年8月以来最低水平",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-11/10747002.shtml",
+      "published": "Fri, 11 Dec 2026 17:22:08 +0800",
       "stale": false
     }
   ],
   "truth_posts": [
     {
-      "original": "We’re in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit. But we can’t do that because Iran can never have a Nuclear Weapon, and they won’t! President DJT",
-      "translated": "我们正在赢得与伊朗的战争，而民主党却要求我们撤回军队，退出战争。但我们不能这样做，因为伊朗永远不能拥有核武器，他们也不会拥有！DJT总统",
-      "link": "https://www.trumpstruth.org/statuses/43920",
-      "published": "Wed, 09 Dec 2026 23:58:10 +0000",
+      "original": "THE FED IS KILLING THE MARKET!!! President DJT",
+      "translated": "美联储正在扼杀市场！！！DJT总统",
+      "link": "https://www.trumpstruth.org/statuses/43931",
+      "published": "Fri, 11 Dec 2026 00:30:21 +0000",
       "stale": false
     },
     {
-      "original": "The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America. Rather than raising Rates, they should lower them, with all of that tremendous amount of monetary differential being used to pay down debt — Our Interest Costs would be lowered, and our Economy would soar. The amount of this differential is massive. Instead, the Fed says, “The Economy is really strong, let’s kill it.” They’ve got the Inflation “yips,” and don’t realize that SUCCESS does not cause Inflation, STUPIDITY does. LET OUR COUNTRY GROW LIKE NEVER BEFORE! We should pay the lowest Interest Rate in the World, because we keep most of these countries solvent, and even bring them to an elite status. With one swipe of my pen, ending their dependency on us, they would be elite no longer. LOWER INTEREST RATES! President DONALD J. TRUMP",
-      "translated": "美联储正在竭尽全力扼杀美国历史上可能最伟大的经济体。他们不应该加息，而是应该降息，将所有这些巨额货币差额用于偿还债务——我们的利息成本将降低，我们的经济将腾飞。这种差额的数额非常庞大。相反，美联储却说：“经济确实很强劲，我们来扼杀它吧。”他们已经……",
-      "link": "https://www.trumpstruth.org/statuses/43919",
-      "published": "Wed, 09 Dec 2026 21:21:28 +0000",
+      "original": "The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. Their Interest Rate Policy is INSANE! If they would lower Rates, they would save 660 Billion Dollars for each point, open the Housing Market, and allow our Country to start making serious money — and immediately use that money to pay down debt. It’s almost as though they want to see our Country do badly, but that couldn’t be possible, could it? It’s all so simple. We should pay the lowest Interest Rate of any country in the World because, without us, those countries would not be elite, they would be bankrupt! President DONALD J. TRUMP",
+      "translated": "美联储委员会刚刚将股市拉低了1500点，即2.3万亿美元。他们的利率政策简直是疯了！如果他们愿意降息，每降一个点就能节省6600亿美元，还能打开房地产市场，让我们的国家开始赚大钱——并立即用这笔钱来偿还债务。他们几乎像是希望看到我们的国家表现糟糕，但那不可能，对吧？这简直是",
+      "link": "https://www.trumpstruth.org/statuses/43930",
+      "published": "Thu, 10 Dec 2026 19:12:15 +0000",
       "stale": false
     },
     {
-      "original": "“99% APPROVAL RATING IN THE REPUBLICAN PARTY!” Thank you. President DONALD J. TRUMP",
-      "translated": "“在共和党内获得99%的支持率！” 谢谢。唐纳德·J·特朗普总统",
-      "link": "https://www.trumpstruth.org/statuses/43918",
-      "published": "Wed, 09 Dec 2026 17:40:45 +0000",
+      "original": "RT @ realDonaldTrump We’re in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit. But we can’t do that because Iran can never have a Nuclear Weapon, and they won’t! President DJT Reposted Donald J. Trump We’re in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit. But we can’t do that because Iran can never have a Nuclear Weapon, and they won’t! President DJT",
+      "translated": "转发 @ realDonaldTrump 我们正在赢得与伊朗的战争，而民主党却要求我们撤回部队，退出战争。但我们不能这样做，因为伊朗绝不能拥有核武器，他们也不会拥有！DJT总统转发了唐纳德·J·特朗普的帖子：我们正在赢得与伊朗的战争，而民主党却要求我们撤回部队，退出战争。但我们不能这样做，因为伊朗绝不能拥有核武。",
+      "link": "https://www.trumpstruth.org/statuses/43928",
+      "published": "Thu, 10 Dec 2026 11:12:19 +0000",
       "stale": false
     },
     {
-      "original": "It is my Great Honor to endorse America First Patriot, Gabe Firment, who is running to represent the wonderful people of Louisiana's 5th Congressional District! A Highly Respected State Representative, Small Business Owner, and Civic Leader, prior to running for Congress, Gabe has dedicated his life to serving his Community. As your next Congressman, Gabe will fight tirelessly to Grow our Economy, Champion our Farmers and American Agriculture, Cut Taxes and Regulations, Unleash American Energy DOMINANCE, Promote MADE IN THE U.S.A., Keep our Border SECURE, Stop Migrant Crime, Strengthen our Military/Veterans, Advance Election Integrity, and Defend our always under siege Second Amendment. Gabe’s opponent, Pat Moore, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, the Transgender Mutilization of your Children, and wants to take away your guns. Pat Moore is Reckless, Radical, and Dangerous! Gabe Firment has my Complete and Total Endorsement to be the next Representative from Louisiana's 5th Congressional District. THIS SATURDAY, DECEMBER 12th, GET OUT AND VOTE FOR GABE FIRMENT — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP",
-      "translated": "我非常荣幸地为“美国优先”爱国者Gabe Firment背书，他正在竞选路易斯安那州第5国会选区的代表，为那里优秀的选民服务！Gabe是一位备受尊崇的州众议员、小企业主和社区领袖，在竞选国会议员之前，他一直致力于为社区服务。作为你们的下一任国会议员，Gabe将不懈奋斗，以发展我们的经济，捍卫我们的农民和美国农业，Cu",
-      "link": "https://www.trumpstruth.org/statuses/43917",
-      "published": "Wed, 09 Dec 2026 13:47:10 +0000",
+      "original": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117761711368547254 View image Quoted Donald J. Trump View video",
+      "translated": "转发： https://truthsocial.com/users/realDonaldTrump/statuses/117761711368547254 查看图片 引用唐纳德·J·特朗普 查看视频",
+      "link": "https://www.trumpstruth.org/statuses/43929",
+      "published": "Thu, 10 Dec 2026 11:12:05 +0000",
       "stale": false
     },
     {
-      "original": "It is my Great Honor to endorse MAGA Warrior, Blake Miguez, who is running to represent the tremendous people of Louisiana's 6th Congressional District! A Seventh Generation Louisianian, and very popular State Senator, Blake has dedicated his life to serving his Community. As your next Congressman, Blake will work tirelessly to Champion our Amazing Farmers and Ranchers, Grow our Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Unleash American Energy DOMINANCE, Keep our Border SECURE, Stop Migrant Crime, Ensure LAW AND ORDER, Support our Brave Military, Veterans, and Law Enforcement, Safeguard our Elections, and Protect our always under siege Second Amendment. Blake’s opponent, Chauna Banks, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, the Transgender Mutilization of your Children, and wants to take away your Guns. Chauna Banks is Reckless, Radical, and Dangerous! Blake Miguez has my Complete and Total Endorsement to be the next Representative from Louisiana's 6th Congressional District. THIS SATURDAY, DECEMBER 12th, GET OUT AND VOTE FOR BLAKE MIGUEZ — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/louisiana- 06/",
-      "translated": "我非常荣幸地为“让美国再次伟大”战士布莱克·米格斯 (Blake Miguez) 站台，他正竞选代表路易斯安那州第 6 选区的优秀人民！布莱克是第七代路易斯安那州人，也是一位非常受欢迎的州参议员，他毕生致力于为自己的社区服务。作为你们的下一任国会议员，Blake 将不懈努力，为我们优秀的农民和牧场主代言，推动经济发展，削减税收和监管，促进“美国制造”，释放",
-      "link": "https://www.trumpstruth.org/statuses/43916",
-      "published": "Wed, 09 Dec 2026 13:45:46 +0000",
+      "original": "View video",
+      "translated": "查看视频",
+      "link": "https://www.trumpstruth.org/statuses/43925",
+      "published": "Thu, 10 Dec 2026 11:11:53 +0000",
       "stale": false
     }
   ],
