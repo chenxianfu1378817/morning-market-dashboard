@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-13 17:51",
-  "updated_at_iso": "2026-12-13T17:51:15+08:00",
+  "updated_at": "2026-12-14 18:21",
+  "updated_at_iso": "2026-12-14T18:21:33+08:00",
   "timezone": "Asia/Shanghai",
   "weather": [
     {
       "name": "南宁",
-      "temperature": 16.5,
-      "feels_like": 16.7,
+      "temperature": 14.1,
+      "feels_like": 12.1,
       "code": 3,
-      "max": 16.9,
-      "min": 14.3,
-      "rain_probability": 74,
+      "max": 15.7,
+      "min": 11.7,
+      "rain_probability": 27,
       "stale": false
     },
     {
       "name": "桂林",
-      "temperature": 9.2,
-      "feels_like": 5.2,
+      "temperature": 6.1,
+      "feels_like": 1.8,
       "code": 3,
-      "max": 12.0,
-      "min": 6.8,
-      "rain_probability": 100,
+      "max": 7.0,
+      "min": 4.4,
+      "rain_probability": 24,
       "stale": false
     },
     {
       "name": "广州",
-      "temperature": 21.6,
-      "feels_like": 23.2,
-      "code": 3,
-      "max": 23.5,
-      "min": 16.8,
-      "rain_probability": 99,
+      "temperature": 16.2,
+      "feels_like": 14.7,
+      "code": 0,
+      "max": 18.7,
+      "min": 13.0,
+      "rain_probability": 0,
       "stale": false
     },
     {
       "name": "深圳",
-      "temperature": 21.3,
-      "feels_like": 23.9,
+      "temperature": 18.2,
+      "feels_like": 17.4,
       "code": 0,
-      "max": 23.4,
-      "min": 16.1,
-      "rain_probability": 100,
+      "max": 22.2,
+      "min": 14.1,
+      "rain_probability": 0,
       "stale": false
     }
   ],
@@ -48,98 +48,98 @@
     {
       "name": "WTI 原油",
       "symbol": "CL=F",
-      "price": 77.2,
-      "current_price": 77.2,
-      "previous_close": 81.91,
-      "change": -4.709999999999994,
-      "change_pct": -5.750213649127083,
-      "market_time": "12-12 05:59",
+      "price": 78.3,
+      "current_price": 78.3,
+      "previous_close": 77.2,
+      "change": 1.0999999999999943,
+      "change_pct": 1.4248704663212362,
+      "market_time": "12-14 18:11",
       "stale": false
     },
     {
       "name": "Brent 原油",
       "symbol": "BZ=F",
-      "price": 83.04,
-      "current_price": 83.04,
-      "previous_close": 88.17,
-      "change": -5.1299999999999955,
-      "change_pct": -5.818305546104112,
-      "market_time": "12-12 05:59",
+      "price": 84.26,
+      "current_price": 84.26,
+      "previous_close": 83.04,
+      "change": 1.2199999999999989,
+      "change_pct": 1.469171483622349,
+      "market_time": "12-14 18:11",
       "stale": false
     }
   ],
   "news": [
     {
-      "title": "以色列特拉维夫同时爆发支持和反对新政府示威",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747882.shtml",
-      "published": "Sun, 13 Dec 2026 17:36:02 +0800",
+      "title": "韩国前行政安全部长官李祥敏涉内乱案被判有期徒刑9年",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748430.shtml",
+      "published": "Mon, 14 Dec 2026 17:44:55 +0800",
       "stale": false
     },
     {
-      "title": "日作家：日本应正视侵略历史 承担责任",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747868.shtml",
-      "published": "Sun, 13 Dec 2026 16:24:34 +0800",
+      "title": "塞尔维亚军工厂爆炸事故遇难人数增至14人",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748367.shtml",
+      "published": "Mon, 14 Dec 2026 17:23:18 +0800",
       "stale": false
     },
     {
-      "title": "塞军工厂爆炸已致11死  20余名中方伤者无生命危险",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747822.shtml",
-      "published": "Sun, 13 Dec 2026 15:31:47 +0800",
+      "title": "外媒聚焦G20峰会：从发展共识到务实合作，中国为全球发展贡献力量",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748424.shtml",
+      "published": "Mon, 14 Dec 2026 17:18:51 +0800",
       "stale": false
     },
     {
-      "title": "“全美梁杰财纪念日”活动在美国约100个城市举行",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747764.shtml",
-      "published": "Sun, 13 Dec 2026 15:29:33 +0800",
+      "title": "“岚”字当选日本2026年度汉字",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748407.shtml",
+      "published": "Mon, 14 Dec 2026 17:09:17 +0800",
       "stale": false
     },
     {
-      "title": "梁杰财家属获募款已达1233万美元 募款网站捐助暂停",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747793.shtml",
-      "published": "Sun, 13 Dec 2026 14:14:49 +0800",
+      "title": "以色列新外长称以巴关系非“零和博弈” 哈马斯指其“掩盖罪行”",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748304.shtml",
+      "published": "Mon, 14 Dec 2026 15:46:06 +0800",
       "stale": false
     },
     {
-      "title": "美媒：特朗普称普京将线上参加G20峰会 ",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747784.shtml",
-      "published": "Sun, 13 Dec 2026 13:28:48 +0800",
+      "title": "菲律宾首都地区发生枪击事件 致4死1伤",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748300.shtml",
+      "published": "Mon, 14 Dec 2026 15:17:39 +0800",
       "stale": false
     }
   ],
   "truth_posts": [
     {
-      "original": "View image",
-      "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/43946",
-      "published": "Sun, 13 Dec 2026 03:31:04 +0000",
+      "original": "Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Strong as Ever: https://www. nysun.com/article/breaking-new s-the-trump-economy-is-booming-inflation-is-easing-and-his-mojo-is-as-strong-as-ever",
+      "translated": "突发新闻：特朗普经济蓬勃发展，通胀正在缓解，他的魅力一如既往地强大：https://www. nysun.com/article/breaking-new s-the-trump-economy-is-booming-inflation-is-easing-and-his-mojo-is-as-strong-as-ever",
+      "link": "https://www.trumpstruth.org/statuses/43951",
+      "published": "Sun, 13 Dec 2026 22:14:07 +0000",
       "stale": false
     },
     {
-      "original": "Congratulations to Gabe Firment and Blake Miguez on their Big Wins in Louisiana tonight. So proud of them — They will be fantastic new Members of Congress! President DONALD J. TRUMP",
-      "translated": "祝贺盖布·费尔门特（Gabe Firment）和布莱克·米格斯（Blake Miguez）今晚在路易斯安那州大获全胜。我为他们感到骄傲——他们将成为出色的新国会议员！唐纳德·J·特朗普总统",
-      "link": "https://www.trumpstruth.org/statuses/43945",
-      "published": "Sun, 13 Dec 2026 03:06:10 +0000",
+      "original": "Standing on the new Heliport at the White House — People love it! President DONALD J. TRUMP View image",
+      "translated": "站在白宫的新直升机停机坪上——人们很喜欢！唐纳德·J·特朗普总统 查看图片",
+      "link": "https://www.trumpstruth.org/statuses/43950",
+      "published": "Sun, 13 Dec 2026 19:43:35 +0000",
       "stale": false
     },
     {
-      "original": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117776350976512937 View image View image Quoted Donald J. Trump Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Ballroom anywhere in the World. The White House is beaming again! President DONALD J. TRUMP View image View image View image",
-      "translated": "转发：https://truthsocial.com/users/realDonaldTrump/statuses/117776350976512937 查看图片 查看图片 引用唐纳德·J·特朗普 柱子正在运送和组装，它们将用于建造世界上最宏伟、最安全、最壮观的宴会厅。白宫又焕发光彩了！唐纳德·J·特朗普总统查看图片查看图片查看图片",
-      "link": "https://www.trumpstruth.org/statuses/43944",
-      "published": "Sun, 13 Dec 2026 01:36:37 +0000",
+      "original": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117780226243630053 President Xi arriving in Florida for the Big G20 tomorrow — An Honor to have him! President DONALD J. TRUMP https:// x.com/cobraemergency/status/21 32159566653620389?s=42 View image Quoted Donald J. Trump View video",
+      "translated": "转发：https://truthsocial.com/users/realDonaldTrump/statuses/117780226243630053习近平主席明天将抵达佛罗里达州参加G20峰会——他的到来是我们的荣幸！唐纳德·J·特朗普总统 https:// x.com/cobraemergency/status/21 32159566653620389?s=42 查看图片 引用唐纳德·J·特朗普 查看视频",
+      "link": "https://www.trumpstruth.org/statuses/43949",
+      "published": "Sun, 13 Dec 2026 17:41:25 +0000",
       "stale": false
     },
     {
       "original": "View video",
       "translated": "查看视频",
-      "link": "https://www.trumpstruth.org/statuses/43943",
-      "published": "Sun, 13 Dec 2026 01:29:18 +0000",
+      "link": "https://www.trumpstruth.org/statuses/43948",
+      "published": "Sun, 13 Dec 2026 17:40:27 +0000",
       "stale": false
     },
     {
-      "original": "Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Ballroom anywhere in the World. The White House is beaming again! President DONALD J. TRUMP View image View image View image",
-      "translated": "柱子正在运送和组装，它们将用于建造世界上最宏伟、最安全、最壮观的宴会厅。白宫再次焕发光彩！唐纳德·J·特朗普总统查看图片查看图片查看图片",
-      "link": "https://www.trumpstruth.org/statuses/43942",
-      "published": "Sun, 13 Dec 2026 01:14:56 +0000",
+      "original": "View image",
+      "translated": "查看图像",
+      "link": "https://www.trumpstruth.org/statuses/43947",
+      "published": "Sun, 13 Dec 2026 17:38:23 +0000",
       "stale": false
     }
   ],
