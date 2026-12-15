@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-14 18:21",
-  "updated_at_iso": "2026-12-14T18:21:33+08:00",
+  "updated_at": "2026-12-16 00:19",
+  "updated_at_iso": "2026-12-16T00:19:02+08:00",
   "timezone": "Asia/Shanghai",
   "weather": [
     {
       "name": "南宁",
-      "temperature": 14.1,
-      "feels_like": 12.1,
-      "code": 3,
-      "max": 15.7,
-      "min": 11.7,
-      "rain_probability": 27,
+      "temperature": 10.9,
+      "feels_like": 10.2,
+      "code": 51,
+      "max": 11.0,
+      "min": 9.1,
+      "rain_probability": 100,
       "stale": false
     },
     {
       "name": "桂林",
-      "temperature": 6.1,
-      "feels_like": 1.8,
-      "code": 3,
-      "max": 7.0,
-      "min": 4.4,
-      "rain_probability": 24,
+      "temperature": 3.3,
+      "feels_like": -0.6,
+      "code": 80,
+      "max": 3.7,
+      "min": 2.0,
+      "rain_probability": 100,
       "stale": false
     },
     {
       "name": "广州",
-      "temperature": 16.2,
-      "feels_like": 14.7,
-      "code": 0,
-      "max": 18.7,
-      "min": 13.0,
-      "rain_probability": 0,
+      "temperature": 13.7,
+      "feels_like": 12.5,
+      "code": 3,
+      "max": 15.9,
+      "min": 11.1,
+      "rain_probability": 76,
       "stale": false
     },
     {
       "name": "深圳",
-      "temperature": 18.2,
-      "feels_like": 17.4,
-      "code": 0,
-      "max": 22.2,
-      "min": 14.1,
-      "rain_probability": 0,
+      "temperature": 15.6,
+      "feels_like": 15.3,
+      "code": 1,
+      "max": 19.2,
+      "min": 13.2,
+      "rain_probability": 16,
       "stale": false
     }
   ],
@@ -48,65 +48,72 @@
     {
       "name": "WTI 原油",
       "symbol": "CL=F",
-      "price": 78.3,
-      "current_price": 78.3,
-      "previous_close": 77.2,
-      "change": 1.0999999999999943,
-      "change_pct": 1.4248704663212362,
-      "market_time": "12-14 18:11",
+      "price": 76.31,
+      "current_price": 76.31,
+      "previous_close": 77.52,
+      "change": -1.2099999999999937,
+      "change_pct": -1.5608875128998887,
+      "market_time": "12-16 00:09",
       "stale": false
     },
     {
       "name": "Brent 原油",
       "symbol": "BZ=F",
-      "price": 84.26,
-      "current_price": 84.26,
-      "previous_close": 83.04,
-      "change": 1.2199999999999989,
-      "change_pct": 1.469171483622349,
-      "market_time": "12-14 18:11",
+      "price": 82.0,
+      "current_price": 82.0,
+      "previous_close": 83.3,
+      "change": -1.2999999999999972,
+      "change_pct": -1.5606242496998766,
+      "market_time": "12-16 00:08",
       "stale": false
     }
   ],
   "news": [
     {
-      "title": "韩国前行政安全部长官李祥敏涉内乱案被判有期徒刑9年",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748430.shtml",
-      "published": "Mon, 14 Dec 2026 17:44:55 +0800",
+      "title": "泰国加快推进汽车减排 应对PM2.5污染",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749386.shtml",
+      "published": "Tue, 15 Dec 2026 23:42:37 +0800",
       "stale": false
     },
     {
-      "title": "塞尔维亚军工厂爆炸事故遇难人数增至14人",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748367.shtml",
-      "published": "Mon, 14 Dec 2026 17:23:18 +0800",
+      "title": "菲律宾中部发现130只死亡海龟 死因仍待查明",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749378.shtml",
+      "published": "Tue, 15 Dec 2026 22:35:03 +0800",
       "stale": false
     },
     {
-      "title": "外媒聚焦G20峰会：从发展共识到务实合作，中国为全球发展贡献力量",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748424.shtml",
-      "published": "Mon, 14 Dec 2026 17:18:51 +0800",
+      "title": "外媒关注习近平G20峰会重要讲话：中国主张助力全球经济发展 为世界注入稳定性",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749383.shtml",
+      "published": "Tue, 15 Dec 2026 22:33:35 +0800",
       "stale": false
     },
     {
-      "title": "“岚”字当选日本2026年度汉字",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748407.shtml",
-      "published": "Mon, 14 Dec 2026 17:09:17 +0800",
+      "title": "国际观察：日本“新型军国主义”正在亮出更多吃人獠牙",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749326.shtml",
+      "published": "Tue, 15 Dec 2026 21:10:59 +0800",
       "stale": false
     },
     {
-      "title": "以色列新外长称以巴关系非“零和博弈” 哈马斯指其“掩盖罪行”",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748304.shtml",
-      "published": "Mon, 14 Dec 2026 15:46:06 +0800",
+      "title": "泰国批准向外国游客统一收取450泰铢入境费",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749301.shtml",
+      "published": "Tue, 15 Dec 2026 21:10:28 +0800",
       "stale": false
     },
     {
-      "title": "菲律宾首都地区发生枪击事件 致4死1伤",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748300.shtml",
-      "published": "Mon, 14 Dec 2026 15:17:39 +0800",
+      "title": "韩国首尔多车连环碰撞致1死2伤",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749281.shtml",
+      "published": "Tue, 15 Dec 2026 21:09:48 +0800",
       "stale": false
     }
   ],
   "truth_posts": [
+    {
+      "original": "View image",
+      "translated": "查看图像",
+      "link": "https://www.trumpstruth.org/statuses/43952",
+      "published": "Mon, 14 Dec 2026 11:11:33 +0000",
+      "stale": false
+    },
     {
       "original": "Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Strong as Ever: https://www. nysun.com/article/breaking-new s-the-trump-economy-is-booming-inflation-is-easing-and-his-mojo-is-as-strong-as-ever",
       "translated": "突发新闻：特朗普经济蓬勃发展，通胀正在缓解，他的魅力一如既往地强大：https://www. nysun.com/article/breaking-new s-the-trump-economy-is-booming-inflation-is-easing-and-his-mojo-is-as-strong-as-ever",
@@ -123,7 +130,7 @@
     },
     {
       "original": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117780226243630053 President Xi arriving in Florida for the Big G20 tomorrow — An Honor to have him! President DONALD J. TRUMP https:// x.com/cobraemergency/status/21 32159566653620389?s=42 View image Quoted Donald J. Trump View video",
-      "translated": "转发：https://truthsocial.com/users/realDonaldTrump/statuses/117780226243630053习近平主席明天将抵达佛罗里达州参加G20峰会——他的到来是我们的荣幸！唐纳德·J·特朗普总统 https:// x.com/cobraemergency/status/21 32159566653620389?s=42 查看图片 引用唐纳德·J·特朗普 查看视频",
+      "translated": "转发：https://truthsocial.com/users/realDonaldTrump/statuses/117780226243630053习近平主席明天将抵达佛罗里达州参加G20峰会——能有他的光临是我们的荣幸！唐纳德·J·特朗普总统 https:// x.com/cobraemergency/status/21 32159566653620389?s=42 查看图片 引用唐纳德·J·特朗普 查看视频",
       "link": "https://www.trumpstruth.org/statuses/43949",
       "published": "Sun, 13 Dec 2026 17:41:25 +0000",
       "stale": false
@@ -133,13 +140,6 @@
       "translated": "查看视频",
       "link": "https://www.trumpstruth.org/statuses/43948",
       "published": "Sun, 13 Dec 2026 17:40:27 +0000",
-      "stale": false
-    },
-    {
-      "original": "View image",
-      "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/43947",
-      "published": "Sun, 13 Dec 2026 17:38:23 +0000",
       "stale": false
     }
   ],
