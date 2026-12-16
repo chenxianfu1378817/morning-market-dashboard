@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-16 00:19",
-  "updated_at_iso": "2026-12-16T00:19:02+08:00",
+  "updated_at": "2026-12-16 18:01",
+  "updated_at_iso": "2026-12-16T18:01:17+08:00",
   "timezone": "Asia/Shanghai",
   "weather": [
     {
       "name": "南宁",
-      "temperature": 10.9,
-      "feels_like": 10.2,
-      "code": 51,
-      "max": 11.0,
-      "min": 9.1,
-      "rain_probability": 100,
+      "temperature": 10.0,
+      "feels_like": 8.4,
+      "code": 55,
+      "max": 10.8,
+      "min": 8.9,
+      "rain_probability": 98,
       "stale": false
     },
     {
       "name": "桂林",
-      "temperature": 3.3,
-      "feels_like": -0.6,
-      "code": 80,
-      "max": 3.7,
-      "min": 2.0,
+      "temperature": 3.7,
+      "feels_like": -0.5,
+      "code": 3,
+      "max": 4.3,
+      "min": 1.4,
       "rain_probability": 100,
       "stale": false
     },
     {
       "name": "广州",
-      "temperature": 13.7,
-      "feels_like": 12.5,
+      "temperature": 13.2,
+      "feels_like": 12.0,
       "code": 3,
-      "max": 15.9,
-      "min": 11.1,
-      "rain_probability": 76,
+      "max": 14.1,
+      "min": 11.9,
+      "rain_probability": 86,
       "stale": false
     },
     {
       "name": "深圳",
-      "temperature": 15.6,
+      "temperature": 16.1,
       "feels_like": 15.3,
-      "code": 1,
-      "max": 19.2,
-      "min": 13.2,
-      "rain_probability": 16,
+      "code": 3,
+      "max": 19.7,
+      "min": 12.9,
+      "rain_probability": 49,
       "stale": false
     }
   ],
@@ -48,61 +48,61 @@
     {
       "name": "WTI 原油",
       "symbol": "CL=F",
-      "price": 76.31,
-      "current_price": 76.31,
-      "previous_close": 77.52,
-      "change": -1.2099999999999937,
-      "change_pct": -1.5608875128998887,
-      "market_time": "12-16 00:09",
+      "price": 76.33,
+      "current_price": 76.33,
+      "previous_close": 76.08,
+      "change": 0.25,
+      "change_pct": 0.3286014721345952,
+      "market_time": "12-16 17:51",
       "stale": false
     },
     {
       "name": "Brent 原油",
       "symbol": "BZ=F",
-      "price": 82.0,
-      "current_price": 82.0,
-      "previous_close": 83.3,
-      "change": -1.2999999999999972,
-      "change_pct": -1.5606242496998766,
-      "market_time": "12-16 00:08",
+      "price": 82.18,
+      "current_price": 82.18,
+      "previous_close": 81.78,
+      "change": 0.4000000000000057,
+      "change_pct": 0.48911714355588853,
+      "market_time": "12-16 17:50",
       "stale": false
     }
   ],
   "news": [
     {
-      "title": "泰国加快推进汽车减排 应对PM2.5污染",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749386.shtml",
-      "published": "Tue, 15 Dec 2026 23:42:37 +0800",
+      "title": "全面零关税带来新机遇 中国经验助力非洲现代化",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749817.shtml",
+      "published": "Wed, 16 Dec 2026 17:13:48 +0800",
       "stale": false
     },
     {
-      "title": "菲律宾中部发现130只死亡海龟 死因仍待查明",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749378.shtml",
-      "published": "Tue, 15 Dec 2026 22:35:03 +0800",
+      "title": "全球洞察│美学者：期待美中携手合作，带动各方渡难关谋发展",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749732.shtml",
+      "published": "Wed, 16 Dec 2026 17:09:06 +0800",
       "stale": false
     },
     {
-      "title": "外媒关注习近平G20峰会重要讲话：中国主张助力全球经济发展 为世界注入稳定性",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749383.shtml",
-      "published": "Tue, 15 Dec 2026 22:33:35 +0800",
+      "title": "外媒关注G20峰会：中国主张完善全球治理  多边合作承载各方期待",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749795.shtml",
+      "published": "Wed, 16 Dec 2026 16:50:33 +0800",
       "stale": false
     },
     {
-      "title": "国际观察：日本“新型军国主义”正在亮出更多吃人獠牙",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749326.shtml",
-      "published": "Tue, 15 Dec 2026 21:10:59 +0800",
+      "title": "印度矿难已致18人遇难  约40人仍被困井下",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749775.shtml",
+      "published": "Wed, 16 Dec 2026 16:30:04 +0800",
       "stale": false
     },
     {
-      "title": "泰国批准向外国游客统一收取450泰铢入境费",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749301.shtml",
-      "published": "Tue, 15 Dec 2026 21:10:28 +0800",
+      "title": "毛宁发布中美元首合照：今年内中美元首第四次会晤 ，“创造了历史”",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749761.shtml",
+      "published": "Wed, 16 Dec 2026 16:08:19 +0800",
       "stale": false
     },
     {
-      "title": "韩国首尔多车连环碰撞致1死2伤",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749281.shtml",
-      "published": "Tue, 15 Dec 2026 21:09:48 +0800",
+      "title": "印尼“平民美食”天贝涨价背后",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749665.shtml",
+      "published": "Wed, 16 Dec 2026 16:00:52 +0800",
       "stale": false
     }
   ],
@@ -130,7 +130,7 @@
     },
     {
       "original": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117780226243630053 President Xi arriving in Florida for the Big G20 tomorrow — An Honor to have him! President DONALD J. TRUMP https:// x.com/cobraemergency/status/21 32159566653620389?s=42 View image Quoted Donald J. Trump View video",
-      "translated": "转发：https://truthsocial.com/users/realDonaldTrump/statuses/117780226243630053习近平主席明天将抵达佛罗里达州参加G20峰会——能有他的光临是我们的荣幸！唐纳德·J·特朗普总统 https:// x.com/cobraemergency/status/21 32159566653620389?s=42 查看图片 引用唐纳德·J·特朗普 查看视频",
+      "translated": "转发：https://truthsocial.com/users/realDonaldTrump/statuses/117780226243630053习近平主席将抵达佛罗里达州，参加明天的G20峰会——能有他的光临，真是我们的荣幸！唐纳德·J·特朗普总统 https:// x.com/cobraemergency/status/21 32159566653620389?s=42 查看图片 引用唐纳德·J·特朗普 查看视频",
       "link": "https://www.trumpstruth.org/statuses/43949",
       "published": "Sun, 13 Dec 2026 17:41:25 +0000",
       "stale": false
