@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-16 18:01",
-  "updated_at_iso": "2026-12-16T18:01:17+08:00",
+  "updated_at": "2026-12-17 10:55",
+  "updated_at_iso": "2026-12-17T10:55:58+08:00",
   "timezone": "Asia/Shanghai",
   "weather": [
     {
       "name": "南宁",
-      "temperature": 10.0,
-      "feels_like": 8.4,
-      "code": 55,
-      "max": 10.8,
-      "min": 8.9,
-      "rain_probability": 98,
+      "temperature": 9.6,
+      "feels_like": 8.3,
+      "code": 51,
+      "max": 12.1,
+      "min": 7.9,
+      "rain_probability": 85,
       "stale": false
     },
     {
       "name": "桂林",
-      "temperature": 3.7,
-      "feels_like": -0.5,
-      "code": 3,
-      "max": 4.3,
-      "min": 1.4,
-      "rain_probability": 100,
+      "temperature": 5.1,
+      "feels_like": 2.1,
+      "code": 51,
+      "max": 7.5,
+      "min": 2.0,
+      "rain_probability": 96,
       "stale": false
     },
     {
       "name": "广州",
-      "temperature": 13.2,
-      "feels_like": 12.0,
+      "temperature": 12.4,
+      "feels_like": 10.4,
       "code": 3,
-      "max": 14.1,
-      "min": 11.9,
-      "rain_probability": 86,
+      "max": 15.6,
+      "min": 10.4,
+      "rain_probability": 95,
       "stale": false
     },
     {
       "name": "深圳",
-      "temperature": 16.1,
-      "feels_like": 15.3,
+      "temperature": 17.3,
+      "feels_like": 16.3,
       "code": 3,
-      "max": 19.7,
-      "min": 12.9,
-      "rain_probability": 49,
+      "max": 20.1,
+      "min": 13.8,
+      "rain_probability": 7,
       "stale": false
     }
   ],
@@ -48,98 +48,98 @@
     {
       "name": "WTI 原油",
       "symbol": "CL=F",
-      "price": 76.33,
-      "current_price": 76.33,
-      "previous_close": 76.08,
-      "change": 0.25,
-      "change_pct": 0.3286014721345952,
-      "market_time": "12-16 17:51",
+      "price": 79.64,
+      "current_price": 79.64,
+      "previous_close": 78.34,
+      "change": 1.2999999999999972,
+      "change_pct": 1.6594332397242753,
+      "market_time": "12-17 10:45",
       "stale": false
     },
     {
       "name": "Brent 原油",
       "symbol": "BZ=F",
-      "price": 82.18,
-      "current_price": 82.18,
-      "previous_close": 81.78,
-      "change": 0.4000000000000057,
-      "change_pct": 0.48911714355588853,
-      "market_time": "12-16 17:50",
+      "price": 85.99,
+      "current_price": 85.99,
+      "previous_close": 84.6,
+      "change": 1.3900000000000006,
+      "change_pct": 1.643026004728133,
+      "market_time": "12-17 10:45",
       "stale": false
     }
   ],
   "news": [
     {
-      "title": "全面零关税带来新机遇 中国经验助力非洲现代化",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749817.shtml",
-      "published": "Wed, 16 Dec 2026 17:13:48 +0800",
+      "title": "中柬音乐交流专场活动在柬埔寨金边举行",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750160.shtml",
+      "published": "Thu, 17 Dec 2026 10:34:25 +0800",
       "stale": false
     },
     {
-      "title": "全球洞察│美学者：期待美中携手合作，带动各方渡难关谋发展",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749732.shtml",
-      "published": "Wed, 16 Dec 2026 17:09:06 +0800",
+      "title": "最新天文研究：天基观测地球建模或助探寻类地宜居行星",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750114.shtml",
+      "published": "Thu, 17 Dec 2026 10:18:08 +0800",
       "stale": false
     },
     {
-      "title": "外媒关注G20峰会：中国主张完善全球治理  多边合作承载各方期待",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749795.shtml",
-      "published": "Wed, 16 Dec 2026 16:50:33 +0800",
+      "title": "云南援建尼泊尔太阳能公共浴室交付使用",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750085.shtml",
+      "published": "Thu, 17 Dec 2026 10:17:28 +0800",
       "stale": false
     },
     {
-      "title": "印度矿难已致18人遇难  约40人仍被困井下",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749775.shtml",
-      "published": "Wed, 16 Dec 2026 16:30:04 +0800",
+      "title": "以军炮击联合国驻地致4死 叙利亚谴责局势升级",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750132.shtml",
+      "published": "Thu, 17 Dec 2026 10:13:50 +0800",
       "stale": false
     },
     {
-      "title": "毛宁发布中美元首合照：今年内中美元首第四次会晤 ，“创造了历史”",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749761.shtml",
-      "published": "Wed, 16 Dec 2026 16:08:19 +0800",
+      "title": "柬埔寨首相：2027年柬经济料增长4.8%",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750084.shtml",
+      "published": "Thu, 17 Dec 2026 10:11:28 +0800",
       "stale": false
     },
     {
-      "title": "印尼“平民美食”天贝涨价背后",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749665.shtml",
-      "published": "Wed, 16 Dec 2026 16:00:52 +0800",
+      "title": "俄乌大换俘，3404人创纪录，特朗普女婿也来了",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750120.shtml",
+      "published": "Thu, 17 Dec 2026 09:37:00 +0800",
       "stale": false
     }
   ],
   "truth_posts": [
     {
-      "original": "View image",
-      "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/43952",
-      "published": "Mon, 14 Dec 2026 11:11:33 +0000",
+      "original": "The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World’s most important Technology Companies in September, has been a resounding success. Working in conjunction with my Super Intelligence Force (SIF), Anthropic, Google, Meta, NVIDIA, OpenAI, and SpaceXSI, have been quickly and efficiently delivering on their Commitments to protect the interests, and improve the lives, of all Americans. This very critical coordination among the Super Intelligence Force and the Super Intelligence Companies, as well as with Consumers, Public Interest Groups, Critical Infrastructure Providers, and Religious Organizations, is ensuring that America continues to lead the World in Super Intelligence, which many say is bigger than the Industrial Revolution, and the Internet, while also ensuring that we are keeping the American People SAFE. Many others, including Great Companies and powerful Countries, have expressed a strong interest in also signing the Historic White House Accord and being a part of my Administration’s, and our Country’s, leadership in SI. After careful consideration, I am proud to announce that I have agreed to allow two great American Technology Companies, Amazon and Microsoft, to also sign the White House Accord and make the same Commitments to the American People that the other Signatories made with me at the White House. Together, we will take our Country to new highs. Thank you for your attention to this matter! President DONALD J. TRUMP",
+      "translated": "今年9月，我与全球最重要科技公司的领导人签署了具有历史意义的《白宫超级智能协议》，该协议取得了巨大成功。Anthropic、Google、Meta、NVIDIA、OpenAI 和 SpaceXSI 与我的超级智能部队（SIF）合作，迅速高效地履行其承诺，以保护所有美国人的利益并改善他们的生活。这非常",
+      "link": "https://www.trumpstruth.org/statuses/43965",
+      "published": "Wed, 16 Dec 2026 23:49:13 +0000",
       "stale": false
     },
     {
-      "original": "Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Strong as Ever: https://www. nysun.com/article/breaking-new s-the-trump-economy-is-booming-inflation-is-easing-and-his-mojo-is-as-strong-as-ever",
-      "translated": "突发新闻：特朗普经济蓬勃发展，通胀正在缓解，他的魅力一如既往地强大：https://www. nysun.com/article/breaking-new s-the-trump-economy-is-booming-inflation-is-easing-and-his-mojo-is-as-strong-as-ever",
-      "link": "https://www.trumpstruth.org/statuses/43951",
-      "published": "Sun, 13 Dec 2026 22:14:07 +0000",
+      "original": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117798650705900310 Today was a beautiful day for thousands of families in Ukraine and Russia. Over the past two days, 2,004 prisoners of war have been returned home as part of the largest prisoner exchange since this terrible War began, with another 1,400 to follow before the end of the year. Thank you to President Putin and President Zelenskyy for working with us to make this possible, and to Steve Witkoff and Jared Kushner, who were there today on my behalf to witness these emotional reunions. There is no greater Christmas gift than bringing a loved one home. We will continue working tirelessly to bring more people home, stop the killing, and achieve a lasting PEACE! President DONALD J. TRUMP View image View image View image View image Quoted Donald J. Trump View image View image View image",
+      "translated": "转发：https://truthsocial.com/users/realDonaldTrump/statuses/117798650705900310 今天对乌克兰和俄罗斯的数千个家庭来说是美好的一天。在过去的两天里，2004名战俘已重返家园，这是自这场可怕的战争爆发以来最大规模的战俘交换，还有1400名战俘将在今年年底前获释。感谢普京总统和泽连斯基总统与我们合作，让这一切成为可能，",
+      "link": "https://www.trumpstruth.org/statuses/43964",
+      "published": "Wed, 16 Dec 2026 23:46:55 +0000",
       "stale": false
     },
     {
-      "original": "Standing on the new Heliport at the White House — People love it! President DONALD J. TRUMP View image",
-      "translated": "站在白宫的新直升机停机坪上——人们很喜欢！唐纳德·J·特朗普总统 查看图片",
-      "link": "https://www.trumpstruth.org/statuses/43950",
-      "published": "Sun, 13 Dec 2026 19:43:35 +0000",
+      "original": "View image View image View image",
+      "translated": "查看图片 查看图片 查看图片",
+      "link": "https://www.trumpstruth.org/statuses/43963",
+      "published": "Wed, 16 Dec 2026 23:46:02 +0000",
       "stale": false
     },
     {
-      "original": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117780226243630053 President Xi arriving in Florida for the Big G20 tomorrow — An Honor to have him! President DONALD J. TRUMP https:// x.com/cobraemergency/status/21 32159566653620389?s=42 View image Quoted Donald J. Trump View video",
-      "translated": "转发：https://truthsocial.com/users/realDonaldTrump/statuses/117780226243630053习近平主席将抵达佛罗里达州，参加明天的G20峰会——能有他的光临，真是我们的荣幸！唐纳德·J·特朗普总统 https:// x.com/cobraemergency/status/21 32159566653620389?s=42 查看图片 引用唐纳德·J·特朗普 查看视频",
-      "link": "https://www.trumpstruth.org/statuses/43949",
-      "published": "Sun, 13 Dec 2026 17:41:25 +0000",
+      "original": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117798605415313916 View image Quoted Donald J. Trump View video",
+      "translated": "转发： https://truthsocial.com/users/realDonaldTrump/statuses/117798605415313916 查看图片 引用唐纳德·J·特朗普 查看视频",
+      "link": "https://www.trumpstruth.org/statuses/43961",
+      "published": "Wed, 16 Dec 2026 23:36:25 +0000",
       "stale": false
     },
     {
       "original": "View video",
       "translated": "查看视频",
-      "link": "https://www.trumpstruth.org/statuses/43948",
-      "published": "Sun, 13 Dec 2026 17:40:27 +0000",
+      "link": "https://www.trumpstruth.org/statuses/43962",
+      "published": "Wed, 16 Dec 2026 23:34:31 +0000",
       "stale": false
     }
   ],
