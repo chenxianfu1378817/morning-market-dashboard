@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-18 09:52",
-  "updated_at_iso": "2026-12-18T09:52:15+08:00",
+  "updated_at": "2026-12-19 09:48",
+  "updated_at_iso": "2026-12-19T09:48:22+08:00",
   "timezone": "Asia/Shanghai",
   "weather": [
     {
       "name": "南宁",
-      "temperature": 11.1,
-      "feels_like": 10.5,
-      "code": 3,
-      "max": 15.3,
-      "min": 10.1,
-      "rain_probability": 81,
+      "temperature": 9.4,
+      "feels_like": 6.8,
+      "code": 51,
+      "max": 11.1,
+      "min": 8.1,
+      "rain_probability": 95,
       "stale": false
     },
     {
       "name": "桂林",
-      "temperature": 5.4,
-      "feels_like": 2.0,
-      "code": 3,
-      "max": 8.3,
-      "min": 4.2,
-      "rain_probability": 99,
+      "temperature": 3.7,
+      "feels_like": -0.4,
+      "code": 53,
+      "max": 4.4,
+      "min": 2.3,
+      "rain_probability": 100,
       "stale": false
     },
     {
       "name": "广州",
-      "temperature": 13.6,
-      "feels_like": 12.5,
-      "code": 3,
-      "max": 15.7,
-      "min": 11.8,
-      "rain_probability": 71,
+      "temperature": 10.5,
+      "feels_like": 8.1,
+      "code": 80,
+      "max": 13.1,
+      "min": 7.1,
+      "rain_probability": 80,
       "stale": false
     },
     {
       "name": "深圳",
-      "temperature": 18.4,
-      "feels_like": 19.5,
-      "code": 3,
-      "max": 19.7,
-      "min": 14.3,
-      "rain_probability": 90,
+      "temperature": 12.4,
+      "feels_like": 11.4,
+      "code": 53,
+      "max": 15.9,
+      "min": 9.6,
+      "rain_probability": 98,
       "stale": false
     }
   ],
@@ -48,98 +48,98 @@
     {
       "name": "WTI 原油",
       "symbol": "CL=F",
-      "price": 80.66,
-      "current_price": 80.66,
+      "price": 81.05,
+      "current_price": 81.05,
       "previous_close": 80.91,
-      "change": -0.25,
-      "change_pct": -0.30898529230008653,
-      "market_time": "12-18 09:42",
+      "change": 0.14000000000000057,
+      "change_pct": 0.17303176368804915,
+      "market_time": "12-19 05:59",
       "stale": false
     },
     {
       "name": "Brent 原油",
       "symbol": "BZ=F",
-      "price": 87.52,
-      "current_price": 87.52,
+      "price": 88.23,
+      "current_price": 88.23,
       "previous_close": 87.71,
-      "change": -0.18999999999999773,
-      "change_pct": -0.21662296203397302,
-      "market_time": "12-18 09:40",
+      "change": 0.5200000000000102,
+      "change_pct": 0.5928628434614186,
+      "market_time": "12-19 05:59",
       "stale": false
     }
   ],
   "news": [
     {
-      "title": "美参众两院推翻特朗普对公开更多爱泼斯坦案文件法案的否决",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750740.shtml",
-      "published": "Fri, 18 Dec 2026 09:09:53 +0800",
+      "title": "新“安保三文件”遭多方批评：日本民众集会 抗议政府“罔顾民生”",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751480.shtml",
+      "published": "Sat, 19 Dec 2026 09:37:14 +0800",
       "stale": false
     },
     {
-      "title": "美国30年期贷款利率降至7.15% 为5周来最低值",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750762.shtml",
-      "published": "Fri, 18 Dec 2026 09:07:53 +0800",
+      "title": "朝鲜劳动党第九届中央委员会第三次扩大全会召开 金正恩主持",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751463.shtml",
+      "published": "Sat, 19 Dec 2026 08:46:39 +0800",
       "stale": false
     },
     {
-      "title": "法国出生大熊猫双胞胎“欢黎黎”和“圆嘟嘟”启程回国",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750766.shtml",
-      "published": "Fri, 18 Dec 2026 09:06:27 +0800",
+      "title": "菲律宾前副总统莎拉：尚未考虑2028年总统选举",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751450.shtml",
+      "published": "Sat, 19 Dec 2026 07:28:22 +0800",
       "stale": false
     },
     {
-      "title": "俄外交部：日方须以实际行动重新审视对俄政策",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750763.shtml",
-      "published": "Fri, 18 Dec 2026 09:05:19 +0800",
+      "title": "美参议院通过约1.4万亿美元农业法案",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751451.shtml",
+      "published": "Sat, 19 Dec 2026 07:27:56 +0800",
       "stale": false
     },
     {
-      "title": "巴西央行下调2027年经济增长预期至0.7%",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750761.shtml",
-      "published": "Fri, 18 Dec 2026 09:01:53 +0800",
+      "title": "欧盟追加340万欧元援助应对非洲埃博拉疫情",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751452.shtml",
+      "published": "Sat, 19 Dec 2026 07:27:12 +0800",
       "stale": false
     },
     {
-      "title": "特朗普的否决被否决了",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750774.shtml",
-      "published": "Fri, 18 Dec 2026 08:58:49 +0800",
+      "title": "俄外交部：日本开展新一轮军事化 将全面评估其新版安保文件",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751447.shtml",
+      "published": "Sat, 19 Dec 2026 07:04:51 +0800",
       "stale": false
     }
   ],
   "truth_posts": [
     {
-      "original": "New York City, Chicago, and L.A. are in a massive crime wave. Murder, Murder everywhere! Why aren’t they asking for my, as President of the United States, HELP? I will solve their problems, and quickly. Awaiting your calls??? President DJT",
-      "translated": "纽约市、芝加哥和洛杉矶正经历着一波大规模犯罪浪潮。谋杀，到处都是谋杀！为什么他们不向我这位美国总统求助呢？我会解决他们的问题，而且会很快解决。等待你们的电话？？？DJT总统",
-      "link": "https://www.trumpstruth.org/statuses/43978",
-      "published": "Thu, 17 Dec 2026 20:34:32 +0000",
+      "original": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117808651866525796 View image Quoted Donald J. Trump View video",
+      "translated": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117808651866525796 View image Quoted Donald J. Trump View video",
+      "link": "https://www.trumpstruth.org/statuses/43987",
+      "published": "Fri, 18 Dec 2026 18:09:48 +0000",
       "stale": false
     },
     {
-      "original": "The Epstein Bill, which I had to veto in order to protect our system of Government and Justice, is patently UNCONSTITUTIONAL. The Bill would allow highly political State and local prosecutors, DAs, and even other unnamed “State and local officials,” to prosecute Federal Officials (including Senators and Congressmen!) simply for doing their jobs, and thus ruining their lives. That is a complete and total violation of the Constitution, including the Supremacy Clause, Due Process, and Separation of Powers. This Bill, as written, is an unconstitutional disaster, and I could not approve it, because it is my solemn duty to “preserve, protect, and defend the Constitution of the United States,” as I have truthfully and accurately stated in my Oath of Office during both of my Inaugurations. Why should Federal Officials and Officers allow themselves to be the subject of weaponized, unconstitutional, and political Witch Hunts, prosecutions, and ridicule from State and local prosecutors and politicians, which has never been allowed in the History of our Country before, and certainly should not be allowed now. As I have stated on numerous occasions and, despite the fact that millions of pages of documents have already been released by the Department of Justice during my Administration (but not by the Biden Administration), and are on full view, I would have no problem signing a Constitutional, appropriate, and proper Bill. Thank you for your attention to this matter. President DONALD J. TRUMP",
-      "translated": "为了保护我们的政府和司法制度，我不得不否决《爱泼斯坦法案》，该法案显然违宪。该法案将允许具有高度政治色彩的州和地方检察官、地检官，甚至其他未指名的“州和地方官员”，仅仅因为联邦官员（包括参议员和众议员！）履行职责，就对他们提起诉讼，从而毁掉他们的生活。这完全、彻底地违反了《宪法》，包括……",
-      "link": "https://www.trumpstruth.org/statuses/43977",
-      "published": "Thu, 17 Dec 2026 15:03:43 +0000",
+      "original": "View video",
+      "translated": "View video",
+      "link": "https://www.trumpstruth.org/statuses/43988",
+      "published": "Fri, 18 Dec 2026 18:09:28 +0000",
       "stale": false
     },
     {
-      "original": "For 4 years, the Biden Administration did NOTHING on Epstein, primarily because his friends were all Democrats. On the other hand, for the Last 2 years, the DOJ was consumed with Epstein, releasing millions of pages of documents, all on display, and easy to view. The DOJ will again be consumed if my rather courageous VETO of this completely Unconstitutional Bill is overturned - And I will VETO again and again if it is resubmitted. I wanted to hear the alleged victims testify, under oath, but sadly, they refused to do so. Everyone thought that was the end of this years long saga. But apparently, it wasn’t. Our Country has many other things to do, and many crimes to fight. MAKE AMERICA GREAT AGAIN! President DONALD J. TRUMP",
-      "translated": "4年来，拜登政府对爱泼斯坦什么都没做，主要原因是他的朋友都是民主党人。另一方面，在过去两年里，司法部一直忙于处理埃普斯坦一案，发布了数百万页的文件，所有文件都公开展示，且易于查阅。如果我对这项完全违宪的法案所作的相当勇敢的否决被推翻，司法部将再次陷入其中——如果该法案再次提交，我将一次又一次地否决。我想听听",
-      "link": "https://www.trumpstruth.org/statuses/43976",
-      "published": "Thu, 17 Dec 2026 13:18:41 +0000",
+      "original": "View video",
+      "translated": "View video",
+      "link": "https://www.trumpstruth.org/statuses/43986",
+      "published": "Fri, 18 Dec 2026 17:44:21 +0000",
       "stale": false
     },
     {
-      "original": "RT @ repjasonsmith When President Trump left office in 2020, we had a $5 BILLION agricultural trade surplus. Joe Biden not only killed the surplus, but walked us into an agricultural trade deficit. Now, thanks to the numerous trade deals President Trump has secured, America is BACK on top, posting our first trade surplus in years! Reposted Rep. Jason Smith When President Trump left office in 2020, we had a $5 BILLION agricultural trade surplus. Joe Biden not only killed the surplus, but walked us into an agricultural trade deficit. Now, thanks to the numerous trade deals President Trump has secured, America is BACK on top, posting our first trade surplus in years! View image",
-      "translated": "转发 @ repjasonsmith 2020年特朗普总统离任时，我们的农业贸易顺差为50亿美元。乔·拜登不仅抹杀了盈余，还把我们带入了农业贸易逆差。现在，多亏了特朗普总统达成的众多贸易协议，美国重回巅峰，实现了多年来的首次贸易顺差！转发 众议员杰森·史密斯 2020年特朗普总统离任时，我们的农业贸易顺差为50亿美元。J",
-      "link": "https://www.trumpstruth.org/statuses/43972",
-      "published": "Thu, 17 Dec 2026 12:27:25 +0000",
+      "original": "The Farm Bill just passed by 88 to 9 in the Senate, after a Big Win of 376 to 43 in the House — Great news for our Farmers! I got our first Farm Bill done, in December of 2018, after the previous President, Barack Hussein Obama, was unable to get it passed. Such a Great Honor to be the first President since Ronald Reagan to have now had two Farm Bills passed, and soon to be signed. A strong Bipartisan Victory — Hopefully the first of many I look forward to signing into Law. Congratulations to Republicans and Democrats alike! President DONALD J. TRUMP",
+      "translated": "The Farm Bill just passed by 88 to 9 in the Senate, after a Big Win of 376 to 43 in the House — Great news for our Farmers! I got our first Farm Bill done, in December of 2018, after the previous President, Barack Hussein Obama, was unable to get it passed. Such a Great Honor to be the first President since Ronald Reagan to have now had two Farm Bills passed, and soon to be signed. A strong Bipartisan Victory — Hopefully the first of many I look forward to signing into Law. Congratulations to Republicans and Democrats alike! President DONALD J. TRUMP",
+      "link": "https://www.trumpstruth.org/statuses/43985",
+      "published": "Fri, 18 Dec 2026 16:34:16 +0000",
       "stale": false
     },
     {
-      "original": "RT @ markaalford 🚨 19 STRAIGHT MONTHS of ZERO releases at our border! Thanks to President Trump and Republicans, we’ve recorded the LOWEST number of nationwide border encounters to start a fiscal year in American HISTORY. This is what happens when you enforce the law and put America FIRST. Promises made. Promises KEPT! 🇺🇸 https://www. dhs.gov/news/2026/12/14/trump- administration-delivers-19-straight-months-zero-releases-border Reposted U.S. Congressman Mark Alford (MO-04) 🚨 19 STRAIGHT MONTHS of ZERO releases at our border! Thanks to President Trump and Republicans, we’ve recorded the LOWEST number of nationwide border encounters to start a fiscal year in American HISTORY. This is what happens when you enforce the law and put America FIRST. Promises made. Promises KEPT! 🇺🇸 https://www. dhs.gov/news/2026/12/14/trump- administration-delivers-19-straight-months-zero-releases-border",
-      "translated": "转发 @ markaalford 🚨 连续19个月，我们的边境零释放！多亏了特朗普总统和共和党，我们创下了美国历史上财政年度开局时全国边境遭遇人数最少的纪录。这就是严格执法并把美国放在首位的结果。承诺已做出。承诺已兑现！🇺🇸 https://www. dhs.gov/news/2026/12/14/trump- administration-delivers-19-straight-months-zero-releases-border 转发自美国国会",
-      "link": "https://www.trumpstruth.org/statuses/43974",
-      "published": "Thu, 17 Dec 2026 12:26:59 +0000",
+      "original": "View image",
+      "translated": "View image",
+      "link": "https://www.trumpstruth.org/statuses/43984",
+      "published": "Fri, 18 Dec 2026 16:18:44 +0000",
       "stale": false
     }
   ],
