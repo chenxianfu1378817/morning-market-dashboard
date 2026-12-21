@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-20 09:33",
-  "updated_at_iso": "2026-12-20T09:33:55+08:00",
+  "updated_at": "2026-12-21 09:43",
+  "updated_at_iso": "2026-12-21T09:43:24+08:00",
   "timezone": "Asia/Shanghai",
   "weather": [
     {
       "name": "南宁",
-      "temperature": 6.7,
-      "feels_like": 3.4,
+      "temperature": 6.8,
+      "feels_like": 4.3,
       "code": 0,
-      "max": 14.1,
-      "min": 3.8,
+      "max": 13.9,
+      "min": 3.5,
       "rain_probability": 0,
       "stale": false
     },
     {
       "name": "桂林",
-      "temperature": 3.2,
-      "feels_like": -1.7,
+      "temperature": 3.9,
+      "feels_like": -0.7,
       "code": 0,
-      "max": 10.0,
-      "min": 0.3,
-      "rain_probability": 15,
+      "max": 12.3,
+      "min": 0.1,
+      "rain_probability": 0,
       "stale": false
     },
     {
       "name": "广州",
-      "temperature": 6.9,
-      "feels_like": 2.0,
-      "code": 2,
-      "max": 12.3,
-      "min": 5.4,
-      "rain_probability": 47,
+      "temperature": 6.5,
+      "feels_like": 2.4,
+      "code": 0,
+      "max": 13.8,
+      "min": 3.4,
+      "rain_probability": 0,
       "stale": false
     },
     {
       "name": "深圳",
-      "temperature": 9.1,
+      "temperature": 7.9,
       "feels_like": 4.6,
-      "code": 2,
-      "max": 13.8,
-      "min": 7.2,
-      "rain_probability": 28,
+      "code": 0,
+      "max": 15.2,
+      "min": 4.8,
+      "rain_probability": 0,
       "stale": false
     }
   ],
@@ -48,98 +48,98 @@
     {
       "name": "WTI 原油",
       "symbol": "CL=F",
-      "price": 80.69,
-      "current_price": 80.69,
-      "previous_close": 80.91,
-      "change": -0.21999999999999886,
-      "change_pct": -0.27190705722407477,
-      "market_time": "12-19 05:59",
+      "price": 81.09,
+      "current_price": 81.09,
+      "previous_close": 80.69,
+      "change": 0.4000000000000057,
+      "change_pct": 0.4957243772462582,
+      "market_time": "12-21 09:33",
       "stale": false
     },
     {
       "name": "Brent 原油",
       "symbol": "BZ=F",
-      "price": 87.8,
-      "current_price": 87.8,
-      "previous_close": 87.71,
-      "change": 0.09000000000000341,
-      "change_pct": 0.1026108767529397,
-      "market_time": "12-19 05:59",
+      "price": 88.17,
+      "current_price": 88.17,
+      "previous_close": 87.8,
+      "change": 0.37000000000000455,
+      "change_pct": 0.4214123006833765,
+      "market_time": "12-21 09:32",
       "stale": false
     }
   ],
   "news": [
     {
-      "title": "美国空军学院附近发生枪击案 嫌疑人已死亡",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-20/10751841.shtml",
-      "published": "Sun, 20 Dec 2026 08:53:14 +0800",
+      "title": "AI成网络攻击“利器”，全球打响网络安全防御战",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752170.shtml",
+      "published": "Mon, 21 Dec 2026 08:23:39 +0800",
       "stale": false
     },
     {
-      "title": "美军在东太平洋再打击“贩毒船” 累计已致至少256人死亡",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-20/10751840.shtml",
-      "published": "Sun, 20 Dec 2026 08:48:36 +0800",
+      "title": "美“星舰”第16次试飞被叫停 马斯克发声",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752165.shtml",
+      "published": "Mon, 21 Dec 2026 08:11:52 +0800",
       "stale": false
     },
     {
-      "title": "土耳其发生5.5级地震 震源深度10千米",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-20/10751828.shtml",
-      "published": "Sun, 20 Dec 2026 06:38:45 +0800",
+      "title": "一场枪击引发“外交罗生门”，印度东西两线齐戒备",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752163.shtml",
+      "published": "Mon, 21 Dec 2026 08:11:04 +0800",
       "stale": false
     },
     {
-      "title": "美国空军学院附近发生枪击案 致一名警察重伤",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-20/10751827.shtml",
-      "published": "Sun, 20 Dec 2026 06:32:13 +0800",
+      "title": "布局太平洋纵深岛屿、大幅增加防卫预算 日本暗藏何种图谋？",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752153.shtml",
+      "published": "Mon, 21 Dec 2026 07:31:36 +0800",
       "stale": false
     },
     {
-      "title": "美军在东太平洋打击一艘所谓“贩毒船”",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-20/10751826.shtml",
-      "published": "Sun, 20 Dec 2026 06:28:25 +0800",
+      "title": "日本多处住宅发生火灾 已致5人死亡",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752150.shtml",
+      "published": "Mon, 21 Dec 2026 07:06:24 +0800",
       "stale": false
     },
     {
-      "title": "7名军人在俄军方医院火灾中死亡",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751818.shtml",
-      "published": "Sat, 19 Dec 2026 22:35:13 +0800",
+      "title": "乌军证实对克里米亚大桥发动打击 铁路运输中断",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752147.shtml",
+      "published": "Mon, 21 Dec 2026 06:49:35 +0800",
       "stale": false
     }
   ],
   "truth_posts": [
     {
-      "original": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117815559713358996 View image Quoted Donald J. Trump View video",
-      "translated": "转发： https://truthsocial.com/users/realDonaldTrump/statuses/117815559713358996 查看图片 引用唐纳德·J·特朗普 查看视频",
-      "link": "https://www.trumpstruth.org/statuses/43999",
-      "published": "Sat, 19 Dec 2026 23:26:26 +0000",
+      "original": "View video",
+      "translated": "查看视频",
+      "link": "https://www.trumpstruth.org/statuses/44017",
+      "published": "Sun, 20 Dec 2026 23:37:25 +0000",
       "stale": false
     },
     {
       "original": "View video",
       "translated": "查看视频",
-      "link": "https://www.trumpstruth.org/statuses/44000",
-      "published": "Sat, 19 Dec 2026 23:26:13 +0000",
+      "link": "https://www.trumpstruth.org/statuses/44015",
+      "published": "Sun, 20 Dec 2026 23:30:57 +0000",
       "stale": false
     },
     {
-      "original": "View image",
-      "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/43996",
-      "published": "Sat, 19 Dec 2026 22:36:52 +0000",
+      "original": "View video",
+      "translated": "查看视频",
+      "link": "https://www.trumpstruth.org/statuses/44016",
+      "published": "Sun, 20 Dec 2026 23:30:12 +0000",
       "stale": false
     },
     {
-      "original": "View image",
-      "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/43997",
-      "published": "Sat, 19 Dec 2026 22:36:45 +0000",
+      "original": "The Fake and totally Corrupt News Media refuses to write it, but the last several weeks have been among the most productive Legislative Sessions in the History of Congress. Long-awaited Bills, celebrated Bipartisan Reforms, and Generational Policy Victories, have all been enacted. Here are the highlights: Nominations: The Senate last night confirmed its 6th en bloc slate of Nominees — 103 Nominations were included. In the 119th Congress as a whole, 734 Nominees were confirmed — 80 of those are Article III Judges, including 14 Circuit Court Judges. In the 115th Congress, the first two years of President Trump’s First Term, 715 Nominees were confirmed, and 75% went by unanimous consent (No recorded floor vote). In this Congress, 16 of the 734 went by unanimous consent, representing just over 2% of the total Nominees. More Trump Nominees were confirmed this Congress compared to the first two years of Trump 1.0, and despite unprecedented obstruction. In the six years with Donald J. Trump as President, 322 Judges have been confirmed, one-third of the active Judiciary, and the most currently active in the History of our Country. In the 119th Congress, Judicial Nominations were processed and confirmed at the fastest pace since President Ronald Reagan. The Senate has confirmed the highest level of Judicial vacancies since 1977. In other words, as of right now, there is the lowest level of Judicial vacancies on the table in half a Century. All of this despite the constant harassment, negativity, procrastination and, the sheer will to lose of, Mitch McConnell, Thom Tillis, Bill Cassidy, John Cornyn, Susan Collins, and Lisa Murkowski. Significant Legislation Passed includes: Permitting Legislation, which has been in negotiation for over 25 years, with no chance of passing — We got it passed, in full, in a Bipartisan manner, cutting red tape, accelerating critical Infrastructure projects, and getting America building again. Health Care: Passed Bipartisan Health Legislation that boosts Health Care Price Transparency, and reforms the business practices of pharmacy middlemen, among other things. America the Beautiful Act: Delivered Bipartisan passage to invest 3.6 Billion Dollars over two years in our National Parks, Public Lands, and Outdoor Recreation Infrastructure. Kayleigh’s Law: Requires Courts to issue lifetime no-contact orders protecting victims of Federal violent felonies and sex crimes. Fostering the Future Act: Delivered a major Bipartisan Victory championed by First Lady Melania Trump, modernizing Foster Care programs and expanding opportunities for Housing, Education, Workforce Training, and support for young people aging out of Foster Care. College Sports: Passed the Protect College Sports Act, establishing National Rules to bring greater Stability, Fairness, and Accountability to College Athletics. FISA Section 702: Secured a Bipartisan extension of this critical National Security and Intelligence authority, protecting our ability to detect and disrupt foreign threats to America. TCAVA: Passed the Major Richard Star Take Care of America’s Veterans Act, delivering a sweeping package of more than 60 Veterans’ priorities to strengthen benefits and access to care. Farm Bill: Delivered passage of the first comprehensive, five-year Farm Bill since President Trump’s First Term, providing long-term certainty for America’s Farmers and Ranchers. The Bipartisan Legislation strengthens the Agricultural safety net, investments in Rural Development and Conservation, supports Domestic Energy Production, and so much more. The Fiscal Year 2027 Continuing Resolution: Through the leadership and negotiating prowess of the President, the Trump Administration successfully avoided another Government shutdown, and secure continued funding for the Federal Government. The James T. Woods Act: In December, the House of Representatives and the Senate both passed the James T. Woods Act unanimously. In June 2026, the Administration announced its support for this Legislation that revamps Federal Sentencing Laws, targets online criminal networks, and cracks down on offenders who use child sex abuse material to extort and coerce children. ROTOR Act: U.S. Aviation Safety Legislation, aimed at closing Civilian-Military Airspace gaps after the January 29, 2025 midair collision near Ronald Reagan Washington National Airport. Thank you for your attention to this matter! President DONALD J. TRUMP",
+      "translated": "虚假且完全腐败的新闻媒体拒绝报道，但过去几周是国会历史上最具成效的立法会议之一。期待已久的法案、备受赞誉的两党改革以及具有划时代意义的政策胜利均已获得通过。以下是亮点：提名：参议院昨晚确认了第六批提名人选名单，其中包括103项提名。在第119届国会中，总体而言",
+      "link": "https://www.trumpstruth.org/statuses/44014",
+      "published": "Sun, 20 Dec 2026 21:58:39 +0000",
       "stale": false
     },
     {
-      "original": "View image",
-      "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/43998",
-      "published": "Sat, 19 Dec 2026 22:36:38 +0000",
+      "original": "Tariffs are bringing Companies from around the World back into the United States! President DONALD J. TRUMP This Ontario company has been paying $500,000 a week in U.S. tariffs. Now it’s moving two production lines to Texas: https://www. thestar.com/business/weekly-u- s-tariffs-of-500-000-could-force-this-niagara-packaging-manufacturer-to-relocate-some-production-to-texas/article_840f8b74-753b-4bc2-8648-7a462443f4a0.html",
+      "translated": "关税正在将世界各地的公司带回美国！唐纳德·J·特朗普总统这家安大略省的公司每周一直在向美国缴纳50万美元的关税。现在，该公司正将两条生产线迁至德克萨斯州： https://www. thestar.com/business/weekly-u- s-tariffs-of-500-000-could-force-this-niagara-packaging-manufacturer-to-relocate-some-production-to-texas/article_840f8b74-753b-4bc2-8648-7a462443f4a0.html",
+      "link": "https://www.trumpstruth.org/statuses/44013",
+      "published": "Sun, 20 Dec 2026 21:37:43 +0000",
       "stale": false
     }
   ],
