@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-21 09:43",
-  "updated_at_iso": "2026-12-21T09:43:24+08:00",
+  "updated_at": "2026-12-22 11:37",
+  "updated_at_iso": "2026-12-22T11:37:52+08:00",
   "timezone": "Asia/Shanghai",
   "weather": [
     {
       "name": "南宁",
-      "temperature": 6.8,
-      "feels_like": 4.3,
-      "code": 0,
-      "max": 13.9,
-      "min": 3.5,
-      "rain_probability": 0,
+      "temperature": 13.9,
+      "feels_like": 11.8,
+      "code": 3,
+      "max": 16.6,
+      "min": 6.9,
+      "rain_probability": 2,
       "stale": false
     },
     {
       "name": "桂林",
-      "temperature": 3.9,
-      "feels_like": -0.7,
-      "code": 0,
-      "max": 12.3,
-      "min": 0.1,
-      "rain_probability": 0,
+      "temperature": 10.8,
+      "feels_like": 8.8,
+      "code": 3,
+      "max": 11.9,
+      "min": 1.9,
+      "rain_probability": 8,
       "stale": false
     },
     {
       "name": "广州",
-      "temperature": 6.5,
-      "feels_like": 2.4,
-      "code": 0,
-      "max": 13.8,
-      "min": 3.4,
-      "rain_probability": 0,
+      "temperature": 12.8,
+      "feels_like": 10.7,
+      "code": 3,
+      "max": 15.1,
+      "min": 8.4,
+      "rain_probability": 12,
       "stale": false
     },
     {
       "name": "深圳",
-      "temperature": 7.9,
-      "feels_like": 4.6,
-      "code": 0,
-      "max": 15.2,
-      "min": 4.8,
-      "rain_probability": 0,
+      "temperature": 17.0,
+      "feels_like": 15.6,
+      "code": 2,
+      "max": 18.8,
+      "min": 10.3,
+      "rain_probability": 4,
       "stale": false
     }
   ],
@@ -48,98 +48,98 @@
     {
       "name": "WTI 原油",
       "symbol": "CL=F",
-      "price": 81.09,
-      "current_price": 81.09,
-      "previous_close": 80.69,
-      "change": 0.4000000000000057,
-      "change_pct": 0.4957243772462582,
-      "market_time": "12-21 09:33",
+      "price": 81.47,
+      "current_price": 81.47,
+      "previous_close": 81.67,
+      "change": -0.20000000000000284,
+      "change_pct": -0.24488796375658484,
+      "market_time": "12-22 11:27",
       "stale": false
     },
     {
       "name": "Brent 原油",
       "symbol": "BZ=F",
-      "price": 88.17,
-      "current_price": 88.17,
-      "previous_close": 87.8,
-      "change": 0.37000000000000455,
-      "change_pct": 0.4214123006833765,
-      "market_time": "12-21 09:32",
+      "price": 88.42,
+      "current_price": 88.42,
+      "previous_close": 88.59,
+      "change": -0.1700000000000017,
+      "change_pct": -0.19189524777063066,
+      "market_time": "12-22 11:26",
       "stale": false
     }
   ],
   "news": [
     {
-      "title": "AI成网络攻击“利器”，全球打响网络安全防御战",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752170.shtml",
-      "published": "Mon, 21 Dec 2026 08:23:39 +0800",
+      "title": "闪评丨高市政府不支持率创新高 扩军与民生形成零和博弈",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752782.shtml",
+      "published": "Tue, 22 Dec 2026 11:28:49 +0800",
       "stale": false
     },
     {
-      "title": "美“星舰”第16次试飞被叫停 马斯克发声",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752165.shtml",
-      "published": "Mon, 21 Dec 2026 08:11:52 +0800",
+      "title": "日本多方反对新版“安保三文件”：朝危险方向越走越远",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752794.shtml",
+      "published": "Tue, 22 Dec 2026 11:13:16 +0800",
       "stale": false
     },
     {
-      "title": "一场枪击引发“外交罗生门”，印度东西两线齐戒备",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752163.shtml",
-      "published": "Mon, 21 Dec 2026 08:11:04 +0800",
+      "title": "日政府规划新增自卫队部队及基地 系列动作危害地区安全",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752774.shtml",
+      "published": "Tue, 22 Dec 2026 10:44:52 +0800",
       "stale": false
     },
     {
-      "title": "布局太平洋纵深岛屿、大幅增加防卫预算 日本暗藏何种图谋？",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752153.shtml",
-      "published": "Mon, 21 Dec 2026 07:31:36 +0800",
+      "title": "苏丹西南部无人机袭击已致43人死亡",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752720.shtml",
+      "published": "Tue, 22 Dec 2026 10:19:57 +0800",
       "stale": false
     },
     {
-      "title": "日本多处住宅发生火灾 已致5人死亡",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752150.shtml",
-      "published": "Mon, 21 Dec 2026 07:06:24 +0800",
+      "title": "金正恩：朝鲜进入应对最新威胁的战备态势",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752737.shtml",
+      "published": "Tue, 22 Dec 2026 09:57:33 +0800",
       "stale": false
     },
     {
-      "title": "乌军证实对克里米亚大桥发动打击 铁路运输中断",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752147.shtml",
-      "published": "Mon, 21 Dec 2026 06:49:35 +0800",
+      "title": "美媒：黄仁勋致员工年终信中再次致歉 承诺全力以赴重赢信任",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752698.shtml",
+      "published": "Tue, 22 Dec 2026 08:52:33 +0800",
       "stale": false
     }
   ],
   "truth_posts": [
     {
-      "original": "View video",
-      "translated": "查看视频",
-      "link": "https://www.trumpstruth.org/statuses/44017",
-      "published": "Sun, 20 Dec 2026 23:37:25 +0000",
+      "original": "The Corinthian Column top being hoisted into position at the new White House Ballroom. Very exciting! President DONALD J. TRUMP View image",
+      "translated": "The Corinthian Column top being hoisted into position at the new White House Ballroom. Very exciting! President DONALD J. TRUMP View image",
+      "link": "https://www.trumpstruth.org/statuses/44036",
+      "published": "Mon, 21 Dec 2026 22:28:05 +0000",
       "stale": false
     },
     {
-      "original": "View video",
-      "translated": "查看视频",
-      "link": "https://www.trumpstruth.org/statuses/44015",
-      "published": "Sun, 20 Dec 2026 23:30:57 +0000",
+      "original": "View image",
+      "translated": "View image",
+      "link": "https://www.trumpstruth.org/statuses/44032",
+      "published": "Mon, 21 Dec 2026 22:27:50 +0000",
       "stale": false
     },
     {
-      "original": "View video",
-      "translated": "查看视频",
-      "link": "https://www.trumpstruth.org/statuses/44016",
-      "published": "Sun, 20 Dec 2026 23:30:12 +0000",
+      "original": "View image",
+      "translated": "View image",
+      "link": "https://www.trumpstruth.org/statuses/44033",
+      "published": "Mon, 21 Dec 2026 22:27:43 +0000",
       "stale": false
     },
     {
-      "original": "The Fake and totally Corrupt News Media refuses to write it, but the last several weeks have been among the most productive Legislative Sessions in the History of Congress. Long-awaited Bills, celebrated Bipartisan Reforms, and Generational Policy Victories, have all been enacted. Here are the highlights: Nominations: The Senate last night confirmed its 6th en bloc slate of Nominees — 103 Nominations were included. In the 119th Congress as a whole, 734 Nominees were confirmed — 80 of those are Article III Judges, including 14 Circuit Court Judges. In the 115th Congress, the first two years of President Trump’s First Term, 715 Nominees were confirmed, and 75% went by unanimous consent (No recorded floor vote). In this Congress, 16 of the 734 went by unanimous consent, representing just over 2% of the total Nominees. More Trump Nominees were confirmed this Congress compared to the first two years of Trump 1.0, and despite unprecedented obstruction. In the six years with Donald J. Trump as President, 322 Judges have been confirmed, one-third of the active Judiciary, and the most currently active in the History of our Country. In the 119th Congress, Judicial Nominations were processed and confirmed at the fastest pace since President Ronald Reagan. The Senate has confirmed the highest level of Judicial vacancies since 1977. In other words, as of right now, there is the lowest level of Judicial vacancies on the table in half a Century. All of this despite the constant harassment, negativity, procrastination and, the sheer will to lose of, Mitch McConnell, Thom Tillis, Bill Cassidy, John Cornyn, Susan Collins, and Lisa Murkowski. Significant Legislation Passed includes: Permitting Legislation, which has been in negotiation for over 25 years, with no chance of passing — We got it passed, in full, in a Bipartisan manner, cutting red tape, accelerating critical Infrastructure projects, and getting America building again. Health Care: Passed Bipartisan Health Legislation that boosts Health Care Price Transparency, and reforms the business practices of pharmacy middlemen, among other things. America the Beautiful Act: Delivered Bipartisan passage to invest 3.6 Billion Dollars over two years in our National Parks, Public Lands, and Outdoor Recreation Infrastructure. Kayleigh’s Law: Requires Courts to issue lifetime no-contact orders protecting victims of Federal violent felonies and sex crimes. Fostering the Future Act: Delivered a major Bipartisan Victory championed by First Lady Melania Trump, modernizing Foster Care programs and expanding opportunities for Housing, Education, Workforce Training, and support for young people aging out of Foster Care. College Sports: Passed the Protect College Sports Act, establishing National Rules to bring greater Stability, Fairness, and Accountability to College Athletics. FISA Section 702: Secured a Bipartisan extension of this critical National Security and Intelligence authority, protecting our ability to detect and disrupt foreign threats to America. TCAVA: Passed the Major Richard Star Take Care of America’s Veterans Act, delivering a sweeping package of more than 60 Veterans’ priorities to strengthen benefits and access to care. Farm Bill: Delivered passage of the first comprehensive, five-year Farm Bill since President Trump’s First Term, providing long-term certainty for America’s Farmers and Ranchers. The Bipartisan Legislation strengthens the Agricultural safety net, investments in Rural Development and Conservation, supports Domestic Energy Production, and so much more. The Fiscal Year 2027 Continuing Resolution: Through the leadership and negotiating prowess of the President, the Trump Administration successfully avoided another Government shutdown, and secure continued funding for the Federal Government. The James T. Woods Act: In December, the House of Representatives and the Senate both passed the James T. Woods Act unanimously. In June 2026, the Administration announced its support for this Legislation that revamps Federal Sentencing Laws, targets online criminal networks, and cracks down on offenders who use child sex abuse material to extort and coerce children. ROTOR Act: U.S. Aviation Safety Legislation, aimed at closing Civilian-Military Airspace gaps after the January 29, 2025 midair collision near Ronald Reagan Washington National Airport. Thank you for your attention to this matter! President DONALD J. TRUMP",
-      "translated": "虚假且完全腐败的新闻媒体拒绝报道，但过去几周是国会历史上最具成效的立法会议之一。期待已久的法案、备受赞誉的两党改革以及具有划时代意义的政策胜利均已获得通过。以下是亮点：提名：参议院昨晚确认了第六批提名人选名单，其中包括103项提名。在第119届国会中，总体而言",
-      "link": "https://www.trumpstruth.org/statuses/44014",
-      "published": "Sun, 20 Dec 2026 21:58:39 +0000",
+      "original": "View image",
+      "translated": "View image",
+      "link": "https://www.trumpstruth.org/statuses/44034",
+      "published": "Mon, 21 Dec 2026 22:27:37 +0000",
       "stale": false
     },
     {
-      "original": "Tariffs are bringing Companies from around the World back into the United States! President DONALD J. TRUMP This Ontario company has been paying $500,000 a week in U.S. tariffs. Now it’s moving two production lines to Texas: https://www. thestar.com/business/weekly-u- s-tariffs-of-500-000-could-force-this-niagara-packaging-manufacturer-to-relocate-some-production-to-texas/article_840f8b74-753b-4bc2-8648-7a462443f4a0.html",
-      "translated": "关税正在将世界各地的公司带回美国！唐纳德·J·特朗普总统这家安大略省的公司每周一直在向美国缴纳50万美元的关税。现在，该公司正将两条生产线迁至德克萨斯州： https://www. thestar.com/business/weekly-u- s-tariffs-of-500-000-could-force-this-niagara-packaging-manufacturer-to-relocate-some-production-to-texas/article_840f8b74-753b-4bc2-8648-7a462443f4a0.html",
-      "link": "https://www.trumpstruth.org/statuses/44013",
-      "published": "Sun, 20 Dec 2026 21:37:43 +0000",
+      "original": "View image",
+      "translated": "View image",
+      "link": "https://www.trumpstruth.org/statuses/44035",
+      "published": "Mon, 21 Dec 2026 22:27:28 +0000",
       "stale": false
     }
   ],
