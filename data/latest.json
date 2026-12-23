@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-22 11:37",
-  "updated_at_iso": "2026-12-22T11:37:52+08:00",
+  "updated_at": "2026-12-23 10:59",
+  "updated_at_iso": "2026-12-23T10:59:55+08:00",
   "timezone": "Asia/Shanghai",
   "weather": [
     {
       "name": "南宁",
-      "temperature": 13.9,
+      "temperature": 12.1,
       "feels_like": 11.8,
-      "code": 3,
-      "max": 16.6,
-      "min": 6.9,
-      "rain_probability": 2,
+      "code": 55,
+      "max": 14.0,
+      "min": 10.9,
+      "rain_probability": 95,
       "stale": false
     },
     {
       "name": "桂林",
-      "temperature": 10.8,
-      "feels_like": 8.8,
-      "code": 3,
-      "max": 11.9,
-      "min": 1.9,
-      "rain_probability": 8,
+      "temperature": 7.2,
+      "feels_like": 4.9,
+      "code": 51,
+      "max": 10.6,
+      "min": 6.4,
+      "rain_probability": 100,
       "stale": false
     },
     {
       "name": "广州",
-      "temperature": 12.8,
-      "feels_like": 10.7,
-      "code": 3,
-      "max": 15.1,
-      "min": 8.4,
-      "rain_probability": 12,
+      "temperature": 17.1,
+      "feels_like": 17.2,
+      "code": 0,
+      "max": 21.2,
+      "min": 10.7,
+      "rain_probability": 91,
       "stale": false
     },
     {
       "name": "深圳",
-      "temperature": 17.0,
-      "feels_like": 15.6,
-      "code": 2,
-      "max": 18.8,
-      "min": 10.3,
-      "rain_probability": 4,
+      "temperature": 20.0,
+      "feels_like": 19.9,
+      "code": 1,
+      "max": 23.7,
+      "min": 12.4,
+      "rain_probability": 8,
       "stale": false
     }
   ],
@@ -48,98 +48,98 @@
     {
       "name": "WTI 原油",
       "symbol": "CL=F",
-      "price": 81.47,
-      "current_price": 81.47,
-      "previous_close": 81.67,
-      "change": -0.20000000000000284,
-      "change_pct": -0.24488796375658484,
-      "market_time": "12-22 11:27",
+      "price": 84.09,
+      "current_price": 84.09,
+      "previous_close": 84.34,
+      "change": -0.25,
+      "change_pct": -0.29641925539483044,
+      "market_time": "12-23 10:49",
       "stale": false
     },
     {
       "name": "Brent 原油",
       "symbol": "BZ=F",
-      "price": 88.42,
-      "current_price": 88.42,
-      "previous_close": 88.59,
-      "change": -0.1700000000000017,
-      "change_pct": -0.19189524777063066,
-      "market_time": "12-22 11:26",
+      "price": 90.84,
+      "current_price": 90.84,
+      "previous_close": 91.34,
+      "change": -0.5,
+      "change_pct": -0.5474052988832931,
+      "market_time": "12-23 10:47",
       "stale": false
     }
   ],
   "news": [
     {
-      "title": "闪评丨高市政府不支持率创新高 扩军与民生形成零和博弈",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752782.shtml",
-      "published": "Tue, 22 Dec 2026 11:28:49 +0800",
+      "title": "美国知名演员、导演克林特·伊斯特伍德去世 终年96岁",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753357.shtml",
+      "published": "Wed, 23 Dec 2026 10:56:32 +0800",
       "stale": false
     },
     {
-      "title": "日本多方反对新版“安保三文件”：朝危险方向越走越远",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752794.shtml",
-      "published": "Tue, 22 Dec 2026 11:13:16 +0800",
+      "title": "日本防卫预算将连续第15年创新高",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753288.shtml",
+      "published": "Wed, 23 Dec 2026 09:35:34 +0800",
       "stale": false
     },
     {
-      "title": "日政府规划新增自卫队部队及基地 系列动作危害地区安全",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752774.shtml",
-      "published": "Tue, 22 Dec 2026 10:44:52 +0800",
+      "title": "“日本应立即停止威胁地区和平稳定的行动”",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753284.shtml",
+      "published": "Wed, 23 Dec 2026 09:31:02 +0800",
       "stale": false
     },
     {
-      "title": "苏丹西南部无人机袭击已致43人死亡",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752720.shtml",
-      "published": "Tue, 22 Dec 2026 10:19:57 +0800",
+      "title": "马斯克再赞中国：“我对中国怀有极大的敬意”",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753275.shtml",
+      "published": "Wed, 23 Dec 2026 09:28:34 +0800",
       "stale": false
     },
     {
-      "title": "金正恩：朝鲜进入应对最新威胁的战备态势",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752737.shtml",
-      "published": "Tue, 22 Dec 2026 09:57:33 +0800",
+      "title": "“坚持开放合作，通过对话协商增进共识”——访意大利金砖国家研究会主席维托·彼得罗切利",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753269.shtml",
+      "published": "Wed, 23 Dec 2026 09:24:28 +0800",
       "stale": false
     },
     {
-      "title": "美媒：黄仁勋致员工年终信中再次致歉 承诺全力以赴重赢信任",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752698.shtml",
-      "published": "Tue, 22 Dec 2026 08:52:33 +0800",
+      "title": "通讯丨在筑港一线共成长——中企助力坦桑尼亚培育本土技术人才",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753273.shtml",
+      "published": "Wed, 23 Dec 2026 09:22:30 +0800",
       "stale": false
     }
   ],
   "truth_posts": [
     {
+      "original": "View image View image",
+      "translated": "查看图片 查看图片",
+      "link": "https://www.trumpstruth.org/statuses/44040",
+      "published": "Wed, 23 Dec 2026 00:41:28 +0000",
+      "stale": false
+    },
+    {
+      "original": "The New York Times wrote another article trying to disparage my many Victories like Greenland, which is effectively a purchase for ZERO Dollars instead of the 10 Trillion Dollars which some say it’s worth or, Venezuela, which was a Complete and Total Victory, and which War has been paid for itself twenty times over, but they disparage in the sense that I say Iran would be as easy as Venezuela, which is not true. Venezuela was a PERFECT Military Attack, and will go down in History as such but, likewise, Iran has been a PERFECT Attack, especially with the Blockade being the Most Successful in Naval History and, in actuality, the fighting only being a very small moment in the eight months in which we have Economically SHUT DOWN Iran. Admiral Stavridis, who David Sanger constantly quotes, is a known loser, not respected in the Military by anybody, and has never had any idea how to win. I only win, but the drumbeat from the Democrats such as “Affordability, Affordability, Affordability,” when THEY, the Dems, caused the prices to rise (but I’ve brought them down!), or no more money for Iran, when they spent hundreds of times more in “their” Wars, lost thousands of times more Military men/women than I have, and they lost, and I won, in Venezuela and Iran (which is fighting for its survival without us fighting at all — We’re just there, “hanging around,” as we’ve been for 90% of this so-called Conflict). See chart attached. The New York Times should get somebody who writes the TRUTH, and perhaps they would start doing a lot better. Their Editorials, as an example, are the exact opposite of the TRUTH. They refuse to give credit where credit is due. I got Greenland, got Venezuela, and am very close to closing out Iran. In addition, I’ve created the Greatest Economy in History, the Highest Stock Prices in History, and almost everything else, the Greatest in History – But then they bring up the Midterms, from which other Presidents have suffered far worse but, remember, I WASN’T ON THE BALLOT and, if I was, WE WOULD HAVE WON, BY A LOT! The New York Times, and The Wall Street Journal, for that matter, are getting smaller and smaller by the day because they no longer have credibility. They still haven’t recovered from my three Election Wins, and probably never will, but that’s OK, we’ll just keep fighting! President DONALD J. TRUMP Mike Waltz: \"Lebanon and Israel talking for the first time. Trump's 20 Point Peace Plan adopted without opposition by the UN Security Council. All Israeli Hostages, alive and deceased, returned to their families. Syria moving in a positive direction, post Assad. Abraham Accords expanded to Kazakhstan, and enhanced between Morocco and Israel. Arab and Israeli soldiers are defending each other because of the Abraham Accords. Iraq is taking on the Iranian backed Shia militias. Azerbaijan and Armenia signing TRIPP Marshall corridor after fighting two Wars under Biden. India and Pakistan de-escalated from a potential Nuclear Conflict. DRC Congo, Washington Accords. Cambodia, Thailand Border dispute being managed. Russia and Ukraine, at least talking in the same room with multiple CEASEFIRES. Iranian Nuclear Program devastated along with their Military and Autonomy. Homeland safer with Arctic, Southern Border, and Panama Canal secured. Greenland Deal done. 11 Icebreakers underway. Critical minerals and supply chains returning home. NATO moving towards 5% GDP defense spending.\" View image",
+      "translated": "《纽约时报》又写了一篇文章，试图贬低我的多场胜利，比如格陵兰，实际上是以零美元的价格买下的，而不是有人说的价值10万亿美元；再比如委内瑞拉，这是一场彻底而完全的胜利，这场战争的收益已经超过了成本二十倍。但他们贬低我的话，是因为我说伊朗会像委内瑞拉一样容易对付，而这并不属实。委内瑞拉是一场完美的军事行动。",
+      "link": "https://www.trumpstruth.org/statuses/44039",
+      "published": "Tue, 22 Dec 2026 17:31:03 +0000",
+      "stale": false
+    },
+    {
+      "original": "A Contract has just been signed by the Trump Library/Museum for the purchase of the Red Cross Building directly adjacent to the White House. Much like the White House itself, which was in very poor condition when I arrived, 23 months ago, and has now been brought to a level of physical excellence that it has never seen before, not even at its creation in 1792. The Red Cross Building needs a lot of work, and is very expensive for the GSA to operate, especially since there is ZERO rental income produced. In that sense, it is considered a very big burden on our Government and American Taxpayers. The main purpose of the purchase would be to make it a part of the adjoining White House Complex and Facility in that the White House, in particular the West Wing, is extremely small, and desperately needs a large amount of additional space. By completing this Transaction, we would not have to alter the physical structure of the White House in any way, shape, or form. The Red Cross Building would be, by far, the best place to do this enlargement, in that it is directly opposite the Main Entrance to the White House. Such an expansion would be seamless, but a lot of work would have to be done on the Building itself. The Red Cross for me, however, would always be paramount to any decision that is made. I have been a fan and supporter for decades, and have held the Red Cross Ball at Mar-a-Lago, in Palm Beach, Florida, many times, raising record amounts of money. When this opportunity from the highly skilled professionals at the GSA presented itself, I suggested to my son, Eric Trump, that this would be a great thing to do for future Presidents, the White House, and our Country, itself! There could be no better place for this significant, and very badly needed, expansion. Thank you for your attention to this matter. President DONALD J. TRUMP",
+      "translated": "特朗普图书馆/博物馆刚刚签署了一份合同，用于购买紧邻白宫的红十字会大楼。这栋大楼的情况与白宫本身非常相似。23个月前我刚到任时，白宫的状况非常糟糕，而现在，白宫的建筑品质已达到前所未有的卓越水平，甚至比1792年建成时还要好。红十字会大楼需要大量修缮，美国总务管理局（GSA）运营该大楼的成本非常高。",
+      "link": "https://www.trumpstruth.org/statuses/44038",
+      "published": "Tue, 22 Dec 2026 16:44:39 +0000",
+      "stale": false
+    },
+    {
+      "original": "Witness Bombshell: Political bias kept spy agencies from giving intel on China meddling to Trump: https:// justthenews.com/accountability /watchdogs/witness-bombshell-political-bias-kept-spy-agencies-giving-trump-china",
+      "translated": "证人爆料：政治偏见导致情报机构未向特朗普提供有关中国干预的情报： https:// justthenews.com/accountability /watchdogs/witness-bombshell-political-bias-kept-spy-agencies-giving-trump-china",
+      "link": "https://www.trumpstruth.org/statuses/44037",
+      "published": "Tue, 22 Dec 2026 13:23:10 +0000",
+      "stale": false
+    },
+    {
       "original": "The Corinthian Column top being hoisted into position at the new White House Ballroom. Very exciting! President DONALD J. TRUMP View image",
-      "translated": "The Corinthian Column top being hoisted into position at the new White House Ballroom. Very exciting! President DONALD J. TRUMP View image",
+      "translated": "科林斯式柱顶正在被吊装到新白宫舞厅的指定位置。太棒了！唐纳德·J·特朗普总统查看图片",
       "link": "https://www.trumpstruth.org/statuses/44036",
       "published": "Mon, 21 Dec 2026 22:28:05 +0000",
-      "stale": false
-    },
-    {
-      "original": "View image",
-      "translated": "View image",
-      "link": "https://www.trumpstruth.org/statuses/44032",
-      "published": "Mon, 21 Dec 2026 22:27:50 +0000",
-      "stale": false
-    },
-    {
-      "original": "View image",
-      "translated": "View image",
-      "link": "https://www.trumpstruth.org/statuses/44033",
-      "published": "Mon, 21 Dec 2026 22:27:43 +0000",
-      "stale": false
-    },
-    {
-      "original": "View image",
-      "translated": "View image",
-      "link": "https://www.trumpstruth.org/statuses/44034",
-      "published": "Mon, 21 Dec 2026 22:27:37 +0000",
-      "stale": false
-    },
-    {
-      "original": "View image",
-      "translated": "View image",
-      "link": "https://www.trumpstruth.org/statuses/44035",
-      "published": "Mon, 21 Dec 2026 22:27:28 +0000",
       "stale": false
     }
   ],
