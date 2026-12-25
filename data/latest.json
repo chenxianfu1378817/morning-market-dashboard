@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-24 10:58",
-  "updated_at_iso": "2026-12-24T10:58:25+08:00",
+  "updated_at": "2026-12-25 10:51",
+  "updated_at_iso": "2026-12-25T10:51:08+08:00",
   "timezone": "Asia/Shanghai",
   "weather": [
     {
       "name": "南宁",
-      "temperature": 14.7,
-      "feels_like": 14.0,
+      "temperature": 13.5,
+      "feels_like": 10.9,
       "code": 3,
-      "max": 18.8,
-      "min": 11.7,
-      "rain_probability": 0,
+      "max": 16.9,
+      "min": 10.3,
+      "rain_probability": 2,
       "stale": false
     },
     {
       "name": "桂林",
-      "temperature": 9.5,
-      "feels_like": 6.9,
-      "code": 3,
+      "temperature": 9.2,
+      "feels_like": 4.5,
+      "code": 2,
       "max": 12.2,
-      "min": 6.2,
-      "rain_probability": 54,
+      "min": 6.1,
+      "rain_probability": 67,
       "stale": false
     },
     {
       "name": "广州",
-      "temperature": 16.1,
-      "feels_like": 15.9,
+      "temperature": 11.7,
+      "feels_like": 8.3,
       "code": 3,
-      "max": 18.4,
-      "min": 14.2,
-      "rain_probability": 27,
+      "max": 15.1,
+      "min": 10.0,
+      "rain_probability": 84,
       "stale": false
     },
     {
       "name": "深圳",
-      "temperature": 21.1,
-      "feels_like": 21.8,
+      "temperature": 14.3,
+      "feels_like": 11.4,
       "code": 3,
-      "max": 24.0,
-      "min": 17.4,
-      "rain_probability": 24,
+      "max": 19.4,
+      "min": 11.5,
+      "rain_probability": 47,
       "stale": false
     }
   ],
@@ -48,12 +48,12 @@
     {
       "name": "WTI 原油",
       "symbol": "CL=F",
-      "price": 81.19,
-      "current_price": 81.19,
-      "previous_close": 81.29,
-      "change": -0.10000000000000853,
-      "change_pct": -0.12301636117604689,
-      "market_time": "12-24 10:48",
+      "price": 80.93,
+      "current_price": 80.93,
+      "previous_close": 80.93,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "market_time": "12-25 02:44",
       "stale": false
     },
     {
@@ -61,85 +61,85 @@
       "symbol": "BZ=F",
       "price": 88.22,
       "current_price": 88.22,
-      "previous_close": 88.45,
-      "change": -0.23000000000000398,
-      "change_pct": -0.26003391746750026,
-      "market_time": "12-24 10:47",
+      "previous_close": 88.22,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "market_time": "12-25 02:43",
       "stale": false
     }
   ],
   "news": [
     {
-      "title": "2026年，世界都在流行什么词？全球年度字词盘点来了",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753977.shtml",
-      "published": "Thu, 24 Dec 2026 10:20:38 +0800",
+      "title": "液化天然气运输船“沙马尔号”被击中后 卡塔尔“气炸”了",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754515.shtml",
+      "published": "Fri, 25 Dec 2026 09:05:48 +0800",
       "stale": false
     },
     {
-      "title": "海外博主看中国 | 中国——让我看见人类的更多可能",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753957.shtml",
-      "published": "Thu, 24 Dec 2026 10:14:42 +0800",
+      "title": "俄乌节日停火首日互指违规 监督机制与停火安排仍存分歧",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754514.shtml",
+      "published": "Fri, 25 Dec 2026 08:59:00 +0800",
       "stale": false
     },
     {
-      "title": "记者手记丨从稻田到路灯 中印尼地方合作点亮巴厘乡村",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753940.shtml",
-      "published": "Thu, 24 Dec 2026 10:09:20 +0800",
+      "title": "俄罗斯回应日本制裁 宣布禁止16人入境",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754512.shtml",
+      "published": "Fri, 25 Dec 2026 08:33:40 +0800",
       "stale": false
     },
     {
-      "title": "日本学者：日政府“再军事化”影响向多个领域扩散",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753911.shtml",
-      "published": "Thu, 24 Dec 2026 09:53:35 +0800",
+      "title": "普京发声：停火已生效，双方总体遵守",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754510.shtml",
+      "published": "Fri, 25 Dec 2026 08:32:58 +0800",
       "stale": false
     },
     {
-      "title": "美收紧芯片出口管制得不偿失",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753916.shtml",
-      "published": "Thu, 24 Dec 2026 09:49:12 +0800",
+      "title": "古巴称准备好应对美国任何可能的军事行动",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754504.shtml",
+      "published": "Fri, 25 Dec 2026 08:21:39 +0800",
       "stale": false
     },
     {
-      "title": "日本反核团体要求政府立即撤回新版“安保三文件”",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753902.shtml",
-      "published": "Thu, 24 Dec 2026 09:47:14 +0800",
+      "title": "刚果（金）首都强降雨致至少115人死亡",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754491.shtml",
+      "published": "Fri, 25 Dec 2026 08:03:30 +0800",
       "stale": false
     }
   ],
   "truth_posts": [
     {
+      "original": "I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while at the same time providing additional National Security. Merry Christmas and a Happy New Year to our great U.S. Coal Miners. President DONALD J. TRUMP",
+      "translated": "I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while at the same time providing additional National Security. Merry Christmas and a Happy New Year to our great U.S. Coal Miners. President DONALD J. TRUMP",
+      "link": "https://www.trumpstruth.org/statuses/44076",
+      "published": "Fri, 25 Dec 2026 00:07:33 +0000",
+      "stale": false
+    },
+    {
+      "original": "View video",
+      "translated": "View video",
+      "link": "https://www.trumpstruth.org/statuses/44075",
+      "published": "Thu, 24 Dec 2026 12:04:17 +0000",
+      "stale": false
+    },
+    {
       "original": "View image",
-      "translated": "查看图像",
+      "translated": "View image",
       "link": "https://www.trumpstruth.org/statuses/44074",
       "published": "Thu, 24 Dec 2026 01:19:09 +0000",
       "stale": false
     },
     {
       "original": "Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP View image",
-      "translated": "感谢您购买波音产品——一家伟大的美国公司！唐纳德·J·特朗普总统 查看图片",
+      "translated": "Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP View image",
       "link": "https://www.trumpstruth.org/statuses/44073",
       "published": "Wed, 23 Dec 2026 23:48:48 +0000",
       "stale": false
     },
     {
       "original": "The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hikes! We should have the lowest Interest Rates anywhere in the World, and we would quickly reduce our Debt and Costs. President DONALD J. TRUMP",
-      "translated": "我们面临的最大问题不是中国，而是美联储及其荒谬的加息！我们的利率应该比世界上任何地方都低，这样我们就能迅速减少债务和成本。唐纳德·J·特朗普总统",
+      "translated": "The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hikes! We should have the lowest Interest Rates anywhere in the World, and we would quickly reduce our Debt and Costs. President DONALD J. TRUMP",
       "link": "https://www.trumpstruth.org/statuses/44072",
       "published": "Wed, 23 Dec 2026 23:35:59 +0000",
-      "stale": false
-    },
-    {
-      "original": "The Christmas Ceasefire between Russia and Ukraine (which both sides agreed to upon my request!) is in effect NOW, and will continue through December 26th. This will be the FIRST Christmas Ceasefire, and the longest Holiday Pause in fighting, since this terrible War began nearly 5 years ago. Today marks an important step forward toward PEACE, and a wonderful Christmas gift for millions of families in Russia and Ukraine. Many families will also be celebrating Christmas together again with their loved ones who returned home last week in the largest prisoner exchange of the War. I expect both sides to fully honor their commitments, and hope that we can build on this progress with the upcoming New Year’s and Orthodox Christmas Ceasefires and, ultimately, bring this terrible War to an END. MERRY CHRISTMAS TO ALL! President DONALD J. TRUMP",
-      "translated": "俄罗斯和乌克兰之间的圣诞停火（双方应我的要求同意！）现已生效，并将持续至12月26日。这将是自这场可怕的战争近5年前爆发以来的第一次圣诞停火，也是最长的节假日停战。今天标志着迈向和平的重要一步，也是送给俄罗斯和乌克兰数百万家庭的美好圣诞礼物。许多家庭也将",
-      "link": "https://www.trumpstruth.org/statuses/44071",
-      "published": "Wed, 23 Dec 2026 23:33:26 +0000",
-      "stale": false
-    },
-    {
-      "original": "President Donald J. Trump signs the Farm, Food, and National Security Act of 2026: https://www. youtube.com/watch?v=OM8uxnfCqw o",
-      "translated": "唐纳德·J·特朗普总统签署《2026年农业、粮食和国家安全法案》：https://www. youtube.com/watch?v=OM8uxnfCqw o",
-      "link": "https://www.trumpstruth.org/statuses/44070",
-      "published": "Wed, 23 Dec 2026 22:27:07 +0000",
       "stale": false
     }
   ],
