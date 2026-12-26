@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-25 10:51",
-  "updated_at_iso": "2026-12-25T10:51:08+08:00",
+  "updated_at": "2026-12-26 10:41",
+  "updated_at_iso": "2026-12-26T10:41:56+08:00",
   "timezone": "Asia/Shanghai",
   "weather": [
     {
       "name": "南宁",
-      "temperature": 13.5,
-      "feels_like": 10.9,
-      "code": 3,
-      "max": 16.9,
-      "min": 10.3,
-      "rain_probability": 2,
+      "temperature": 10.9,
+      "feels_like": 5.6,
+      "code": 0,
+      "max": 14.4,
+      "min": 7.3,
+      "rain_probability": 0,
       "stale": false
     },
     {
       "name": "桂林",
-      "temperature": 9.2,
-      "feels_like": 4.5,
+      "temperature": 7.7,
+      "feels_like": 1.6,
       "code": 2,
-      "max": 12.2,
-      "min": 6.1,
-      "rain_probability": 67,
+      "max": 10.8,
+      "min": 3.8,
+      "rain_probability": 0,
       "stale": false
     },
     {
       "name": "广州",
-      "temperature": 11.7,
-      "feels_like": 8.3,
-      "code": 3,
-      "max": 15.1,
-      "min": 10.0,
-      "rain_probability": 84,
+      "temperature": 10.1,
+      "feels_like": 4.8,
+      "code": 0,
+      "max": 13.3,
+      "min": 6.6,
+      "rain_probability": 5,
       "stale": false
     },
     {
       "name": "深圳",
-      "temperature": 14.3,
-      "feels_like": 11.4,
+      "temperature": 9.5,
+      "feels_like": 4.5,
       "code": 3,
-      "max": 19.4,
-      "min": 11.5,
-      "rain_probability": 47,
+      "max": 13.5,
+      "min": 7.4,
+      "rain_probability": 21,
       "stale": false
     }
   ],
@@ -70,76 +70,76 @@
   ],
   "news": [
     {
-      "title": "液化天然气运输船“沙马尔号”被击中后 卡塔尔“气炸”了",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754515.shtml",
-      "published": "Fri, 25 Dec 2026 09:05:48 +0800",
+      "title": "厄瓜多尔北部沿海遭强降雨已致8人死亡",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755126.shtml",
+      "published": "Sat, 26 Dec 2026 10:27:00 +0800",
       "stale": false
     },
     {
-      "title": "俄乌节日停火首日互指违规 监督机制与停火安排仍存分歧",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754514.shtml",
-      "published": "Fri, 25 Dec 2026 08:59:00 +0800",
+      "title": "日本扩军备武遭多方批评：军费持续暴涨，政府漠视民生",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755121.shtml",
+      "published": "Sat, 26 Dec 2026 10:16:48 +0800",
       "stale": false
     },
     {
-      "title": "俄罗斯回应日本制裁 宣布禁止16人入境",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754512.shtml",
-      "published": "Fri, 25 Dec 2026 08:33:40 +0800",
+      "title": "普京签署总统令征召28.6万人入伍",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755111.shtml",
+      "published": "Sat, 26 Dec 2026 06:05:00 +0800",
       "stale": false
     },
     {
-      "title": "普京发声：停火已生效，双方总体遵守",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754510.shtml",
-      "published": "Fri, 25 Dec 2026 08:32:58 +0800",
+      "title": "【国际3分钟】名为“安保”，实为扩军：日本新版“安保三文件”扯下了谁的遮羞布？",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10755095.shtml",
+      "published": "Fri, 25 Dec 2026 22:53:49 +0800",
       "stale": false
     },
     {
-      "title": "古巴称准备好应对美国任何可能的军事行动",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754504.shtml",
-      "published": "Fri, 25 Dec 2026 08:21:39 +0800",
+      "title": "从旅行计划到合作清单 外媒关键词里的2027：中国经济向新向优 世界共享发展机遇",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10755094.shtml",
+      "published": "Fri, 25 Dec 2026 22:48:52 +0800",
       "stale": false
     },
     {
-      "title": "刚果（金）首都强降雨致至少115人死亡",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754491.shtml",
-      "published": "Fri, 25 Dec 2026 08:03:30 +0800",
+      "title": "多家银行系统遭入侵 柬埔寨国家银行实施临时转账限额",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10755025.shtml",
+      "published": "Fri, 25 Dec 2026 21:24:19 +0800",
       "stale": false
     }
   ],
   "truth_posts": [
     {
-      "original": "I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while at the same time providing additional National Security. Merry Christmas and a Happy New Year to our great U.S. Coal Miners. President DONALD J. TRUMP",
-      "translated": "I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while at the same time providing additional National Security. Merry Christmas and a Happy New Year to our great U.S. Coal Miners. President DONALD J. TRUMP",
-      "link": "https://www.trumpstruth.org/statuses/44076",
-      "published": "Fri, 25 Dec 2026 00:07:33 +0000",
-      "stale": false
-    },
-    {
-      "original": "View video",
-      "translated": "View video",
-      "link": "https://www.trumpstruth.org/statuses/44075",
-      "published": "Thu, 24 Dec 2026 12:04:17 +0000",
+      "original": "New Yorkers cannot settle for a subway that’s dirty, unsafe and frightening — not to mention expensive: https:// nypost.com/2026/12/23/lifestyl e/new-yorkers-cannot-settle-for-a-subway-thats-dirty-unsafe-and-frightening-not-to-mention-expensive/",
+      "translated": "纽约人不能忍受地铁又脏又不安全又吓人，更不用说还很贵了：https:// nypost.com/2026/12/23/lifestyl e/new-yorkers-cannot-settle-for-a-subway-thats-dirty-unsafe-and-frightening-not-to-mention-expensive/",
+      "link": "https://www.trumpstruth.org/statuses/44086",
+      "published": "Sat, 26 Dec 2026 01:53:30 +0000",
       "stale": false
     },
     {
       "original": "View image",
-      "translated": "View image",
-      "link": "https://www.trumpstruth.org/statuses/44074",
-      "published": "Thu, 24 Dec 2026 01:19:09 +0000",
+      "translated": "查看图像",
+      "link": "https://www.trumpstruth.org/statuses/44085",
+      "published": "Sat, 26 Dec 2026 00:45:08 +0000",
       "stale": false
     },
     {
-      "original": "Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP View image",
-      "translated": "Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP View image",
-      "link": "https://www.trumpstruth.org/statuses/44073",
-      "published": "Wed, 23 Dec 2026 23:48:48 +0000",
+      "original": "RT @ realDonaldTrump MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its History, especially with regard to Murder, where it’s at its Lowest Level since 1900 or, 126 years. In Blue States, like the subways of New York City, the crime infested streets of Chicago, and the out of control illegal immigrants in L.A., it is a problem that is getting worse, not better, but one that I can easily solve, quickly and effectively — a matter of weeks or months — The same as I have done in Washington, D.C., Memphis, Tennessee, and New Orleans, Louisiana. In D.C., Crime is down 90%, and only getting better. People can’t believe the change. Once closed and failed restaurants are now BOOMING, and the simple task of getting a restaurant reservation is not so easy any longer. That’s the way we want our Country to be — SAFE, SOUND, and SECURE! Our people are demanding that the “sickos” and barbarians be removed and, where appropriate, brought back to where they came from. They poured in during the last Administration’s Open Border fiasco, but now, they’re leaving, or being deported, in Record Numbers! We have no choice. The World is laughing at our Country no longer! It’s America — The Standard of the World, and our Nation must be SECURE, PROSPEROUS, and GREAT. Yes, like numerous other Presidents and Political Parties, we had an “off” Election, not nearly as bad as some but, remember, I wasn’t on the Ballot and, if I was, we would have won, just like we did with the House and Senate ALL THREE TIMES when I was on the Ballot. It is my Honor to be your President at this unprecedented time in American History — Prosperity Numbers are the Highest Ever, there are more people working today than at any time in America’s past, Wealth per person is the Highest and Best, and Poverty is at the Lowest Level, EVER RECORDED! America is Great Again but, we are in rarefied territory, and it will soon be GREATER THAN EVER BEFORE. MERRY CHRISTMAS! President DONALD J. TRUMP Reposted Donald J. Trump MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its History, especially with regard to Murder, where it’s at its Lowest Level since 1900 or, 126 years. In Blue States, like the subways of New York City, the crime infested streets of Chicago, and the out of control illegal immigrants in L.A., it is a problem that is getting worse, not better, but one that I can easily solve, quickly and effectively — a matter of weeks or months — The same as I have done in Washington, D.C., Memphis, Tennessee, and New Orleans, Louisiana. In D.C., Crime is down 90%, and only getting better. People can’t believe the change. Once closed and failed restaurants are now BOOMING, and the simple task of getting a restaurant reservation is not so easy any longer. That’s the way we want our Country to be — SAFE, SOUND, and SECURE! Our people are demanding that the “sickos” and barbarians be removed and, where appropriate, brought back to where they came from. They poured in during the last Administration’s Open Border fiasco, but now, they’re leaving, or being deported, in Record Numbers! We have no choice. The World is laughing at our Country no longer! It’s America — The Standard of the World, and our Nation must be SECURE, PROSPEROUS, and GREAT. Yes, like numerous other Presidents and Political Parties, we had an “off” Election, not nearly as bad as some but, remember, I wasn’t on the Ballot and, if I was, we would have won, just like we did with the House and Senate ALL THREE TIMES when I was on the Ballot. It is my Honor to be your President at this unprecedented time in American History — Prosperity Numbers are the Highest Ever, there are more people working today than at any time in America’s past, Wealth per person is the Highest and Best, and Poverty is at the Lowest Level, EVER RECORDED! America is Great Again but, we are in rarefied territory, and it will soon be GREATER THAN EVER BEFORE. MERRY CHRISTMAS! President DONALD J. TRUMP",
+      "translated": "转发 @ realDonaldTrump 祝大家圣诞快乐，但那些抢劫、谋杀和杀害无辜者的人除外，他们这样做完全没有理由，只是因为他们的脑袋在某种程度上出了问题，混乱不堪，病态不堪。我国的犯罪统计数据创历史最佳，特别是在谋杀方面，谋杀率处于1900年以来的最低水平，也就是126年来的最低水平。在民主党执政的州，比如纽约市的地铁、芝加哥犯罪猖獗的街道，以及……",
+      "link": "https://www.trumpstruth.org/statuses/44083",
+      "published": "Fri, 25 Dec 2026 18:29:26 +0000",
       "stale": false
     },
     {
-      "original": "The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hikes! We should have the lowest Interest Rates anywhere in the World, and we would quickly reduce our Debt and Costs. President DONALD J. TRUMP",
-      "translated": "The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hikes! We should have the lowest Interest Rates anywhere in the World, and we would quickly reduce our Debt and Costs. President DONALD J. TRUMP",
-      "link": "https://www.trumpstruth.org/statuses/44072",
-      "published": "Wed, 23 Dec 2026 23:35:59 +0000",
+      "original": "RT @ realDonaldTrump MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD J. TRUMP Reposted Donald J. Trump MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD J. TRUMP",
+      "translated": "转发 @ realDonaldTrump 祝大家圣诞快乐！祝大家度过美好的一天——这将是美国令人惊叹的一年！唐纳德·J·特朗普总统转发了唐纳德·J·特朗普的帖子：祝大家圣诞快乐！祝大家度过美好的一天——这将是美国不平凡的一年！唐纳德·J·特朗普总统",
+      "link": "https://www.trumpstruth.org/statuses/44082",
+      "published": "Fri, 25 Dec 2026 18:29:24 +0000",
+      "stale": false
+    },
+    {
+      "original": "View video",
+      "translated": "查看视频",
+      "link": "https://www.trumpstruth.org/statuses/44084",
+      "published": "Fri, 25 Dec 2026 18:28:57 +0000",
       "stale": false
     }
   ],
