@@ -1,45 +1,45 @@
 {
-  "updated_at": "2026-12-27 10:07",
-  "updated_at_iso": "2026-12-27T10:07:56+08:00",
+  "updated_at": "2026-12-28 10:32",
+  "updated_at_iso": "2026-12-28T10:32:14+08:00",
   "timezone": "Asia/Shanghai",
   "weather": [
     {
       "name": "南宁",
-      "temperature": 9.9,
-      "feels_like": 6.7,
+      "temperature": 11.8,
+      "feels_like": 9.4,
       "code": 0,
-      "max": 15.0,
-      "min": 5.8,
+      "max": 16.9,
+      "min": 5.2,
       "rain_probability": 0,
       "stale": false
     },
     {
       "name": "桂林",
-      "temperature": 7.0,
-      "feels_like": 2.0,
-      "code": 0,
-      "max": 13.7,
-      "min": 2.2,
+      "temperature": 9.4,
+      "feels_like": 6.8,
+      "code": 1,
+      "max": 15.9,
+      "min": 0.4,
       "rain_probability": 0,
       "stale": false
     },
     {
       "name": "广州",
-      "temperature": 8.0,
-      "feels_like": 3.3,
-      "code": 0,
-      "max": 13.4,
+      "temperature": 10.6,
+      "feels_like": 7.5,
+      "code": 3,
+      "max": 15.5,
       "min": 4.4,
       "rain_probability": 0,
       "stale": false
     },
     {
       "name": "深圳",
-      "temperature": 8.7,
-      "feels_like": 3.8,
-      "code": 0,
-      "max": 14.1,
-      "min": 5.2,
+      "temperature": 12.3,
+      "feels_like": 9.4,
+      "code": 3,
+      "max": 16.9,
+      "min": 7.4,
       "rain_probability": 0,
       "stale": false
     }
@@ -48,98 +48,98 @@
     {
       "name": "WTI 原油",
       "symbol": "CL=F",
-      "price": 80.63,
-      "current_price": 80.63,
+      "price": 80.51,
+      "current_price": 80.51,
       "previous_close": 80.93,
-      "change": -0.30000000000001137,
-      "change_pct": -0.37069072037564726,
-      "market_time": "12-25 02:44",
+      "change": -0.4200000000000017,
+      "change_pct": -0.5189670085258886,
+      "market_time": "12-28 10:22",
       "stale": false
     },
     {
       "name": "Brent 原油",
       "symbol": "BZ=F",
-      "price": 87.94,
-      "current_price": 87.94,
+      "price": 87.73,
+      "current_price": 87.73,
       "previous_close": 88.22,
-      "change": -0.28000000000000114,
-      "change_pct": -0.31738834731353566,
-      "market_time": "12-25 02:43",
+      "change": -0.4899999999999949,
+      "change_pct": -0.5554296077986793,
+      "market_time": "12-28 10:22",
       "stale": false
     }
   ],
   "news": [
     {
-      "title": "古巴国家主席：古巴不会投降 也不会措手不及",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755461.shtml",
-      "published": "Sun, 27 Dec 2026 09:29:07 +0800",
+      "title": "与高市早苗会谈20分钟 日本文部科学大臣宣布已递交辞呈",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755800.shtml",
+      "published": "Mon, 28 Dec 2026 10:11:21 +0800",
       "stale": false
     },
     {
-      "title": "以军称打死黎真主党武装总参谋长",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755434.shtml",
-      "published": "Sun, 27 Dec 2026 06:36:47 +0800",
+      "title": "塞尔维亚“学生再次获胜”公民团体宣布萨伊契奇赢得总统选举 武契奇祝贺",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755784.shtml",
+      "published": "Mon, 28 Dec 2026 10:07:45 +0800",
       "stale": false
     },
     {
-      "title": "巴西南部一养老院火灾致14人死亡",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755429.shtml",
-      "published": "Sun, 27 Dec 2026 06:03:21 +0800",
+      "title": "日本“海外拜鬼”露出认知战獠牙",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755769.shtml",
+      "published": "Mon, 28 Dec 2026 09:58:52 +0800",
       "stale": false
     },
     {
-      "title": "哈萨克斯坦推进高等教育国际化 中国留学生占比持续上升",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755428.shtml",
-      "published": "Sun, 27 Dec 2026 06:01:32 +0800",
+      "title": "化学教授萨伊契奇宣布赢得塞尔维亚总统选举，武契奇祝贺",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755750.shtml",
+      "published": "Mon, 28 Dec 2026 09:07:29 +0800",
       "stale": false
     },
     {
-      "title": "日本舆论反对防卫预算增加 担忧影响经济民生",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755411.shtml",
-      "published": "Sat, 26 Dec 2026 21:51:32 +0800",
+      "title": "格陵兰岛自治政府总理：曾四次拒绝与特朗普通话，欧洲同僚惊讶得“差点从椅子上掉下来”",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755747.shtml",
+      "published": "Mon, 28 Dec 2026 08:49:24 +0800",
       "stale": false
     },
     {
-      "title": "世界发展越快，越需长远眼光",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755410.shtml",
-      "published": "Sat, 26 Dec 2026 21:43:17 +0800",
+      "title": "特朗普：古巴拥有并正在生产导弹和无人机",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755730.shtml",
+      "published": "Mon, 28 Dec 2026 07:45:52 +0800",
       "stale": false
     }
   ],
   "truth_posts": [
     {
-      "original": "New Yorkers cannot settle for a subway that’s dirty, unsafe and frightening — not to mention expensive: https:// nypost.com/2026/12/23/lifestyl e/new-yorkers-cannot-settle-for-a-subway-thats-dirty-unsafe-and-frightening-not-to-mention-expensive/",
-      "translated": "纽约人不能忍受肮脏、不安全、令人害怕的地铁——更不用说昂贵的地铁了：https:// nypost.com/2026/12/23/lifestyl e/new-yorkers-cannot-settle-for-a-subway-thats-dirty-unsafe-and-frightening-not-to-mention-expensive/",
-      "link": "https://www.trumpstruth.org/statuses/44086",
-      "published": "Sat, 26 Dec 2026 01:53:30 +0000",
+      "original": "The Kennedy Center Honors is now airing on CBS. Watch it, it’s really a great Show! President DONALD J. TRUMP",
+      "translated": "肯尼迪中心荣誉奖颁奖典礼正在CBS电视台播出。快来看，这真是一场精彩的演出！唐纳德·J·特朗普总统",
+      "link": "https://www.trumpstruth.org/statuses/44094",
+      "published": "Mon, 28 Dec 2026 02:05:35 +0000",
+      "stale": false
+    },
+    {
+      "original": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remember, many years ago, who called out the problems of allowing China to dominate World Trade. I was the lone voice into the wind, and now I am the lone voice of reason in the exact opposite direction. Importantly, the Export Controls Modernization Act of 2026 hurts the Farmers of the United States more than any other Legislation ever put forth. These are Farm purchases, the magnitude of which, would have transformed the Heartland. China was preparing to double its purchase of Agriculture, including Soybeans, Wheat, Corn, Pork, and everything else, with the Biggest Ag Order, by far, in American History — Now, all of that is DEAD — And this, in order to show false bravado, and how “tough” certain Senators are. We already have Legislation that gives us the powers necessary to do what has to be done to protect Chips, etc. Remember, almost all Chips are made in China (Taiwan!), but I’m the one solving that problem because the Biggest Chipmakers are now building massive Factories and Chipmaking Plants in the United States, and were getting ready to announce even more. We would have had, in the not too distant future, more than 50% of the Chips being made throughout the World, right here in the U.S.A. where, currently, we have almost none. These Factories, because of TARIFFS, are currently under construction, and will soon be completed. They are the Biggest, of any kind, in the World! That’s better than any unnecessary Legislation — Legislation that we, largely, already have. Our Farmers will be hurt, our Prescription Drug Manufacturers will be hurt, and everyone else that I can think of, including the American Taxpayer, will be hurt. One week ago, we had the Best Relationship with China in our History. Now, because of this hostile and insulting Legislation, that is all washed away! Farmers, and everyone else, will be forced to pay a very Big Price. At a minimum, China will end up making their own Chips, and not at all be reliant, as it is now, on the U.S.A. They will greatly accelerate their Chipmaking process which, until this ridiculous Bill was passed, they had no intention of doing, and that will be the least harm that we’re talking about. I won’t go into the details of the far more dangerous “harms” that are likely to happen. That’s the way it is, but somehow, I’ll find a way for America to get through it — I always do! Therefore, I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security. Thank you for your attention to this matter. President DONALD J. TRUMP",
+      "translated": "我不会签署《2026年出口管制现代化法案》，因为该法案没有必要，而且会严重损害我们与中国的关系。没有人比唐纳德·J·特朗普总统对中国采取更强硬的立场。如果你们还记得的话，多年前是我指出了允许中国主导世界贸易的问题。我曾是逆风而行的孤单声音，而现在我是朝着截然相反的方向发出的唯一理智声音。",
+      "link": "https://www.trumpstruth.org/statuses/44092",
+      "published": "Sun, 27 Dec 2026 21:26:13 +0000",
+      "stale": false
+    },
+    {
+      "original": "Interest Expense is our Number One cost, higher than the Military, or anything else! With Switzerland at ZERO, only because we buy so much from them, and other countries near ZERO, the United States has to seriously look at its going forward Cost Structure. We should pay the lowest Interest Rates in the World because almost all of these countries that are paying a lower Interest Rate than us, are being substantially subsidized by the United States, and they are far less credit worthy. The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy. When they destroy our Wealth, and refuse to allow the Great Economic Engine, that over the last two years has been built, to not do the job for which it was intended, very bad things happen, and happen FAST. The United States of America should have THE LOWEST INTEREST RATE IN THE WORLD! President DONALD J. TRUMP View image",
+      "translated": "利息支出是我们最大的成本，高于军费或任何其他支出！瑞士的利率为零，仅仅是因为我们从他们那里购买了大量商品，而其他国家的利率也接近于零，因此美国必须认真审视其未来的成本结构。我们应该支付世界上最低的利率，因为几乎所有支付利率低于我们的国家都得到了美国的巨额补贴。",
+      "link": "https://www.trumpstruth.org/statuses/44093",
+      "published": "Sun, 27 Dec 2026 21:25:58 +0000",
       "stale": false
     },
     {
       "original": "View image",
       "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/44085",
-      "published": "Sat, 26 Dec 2026 00:45:08 +0000",
+      "link": "https://www.trumpstruth.org/statuses/44090",
+      "published": "Sun, 27 Dec 2026 19:47:55 +0000",
       "stale": false
     },
     {
-      "original": "RT @ realDonaldTrump MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its History, especially with regard to Murder, where it’s at its Lowest Level since 1900 or, 126 years. In Blue States, like the subways of New York City, the crime infested streets of Chicago, and the out of control illegal immigrants in L.A., it is a problem that is getting worse, not better, but one that I can easily solve, quickly and effectively — a matter of weeks or months — The same as I have done in Washington, D.C., Memphis, Tennessee, and New Orleans, Louisiana. In D.C., Crime is down 90%, and only getting better. People can’t believe the change. Once closed and failed restaurants are now BOOMING, and the simple task of getting a restaurant reservation is not so easy any longer. That’s the way we want our Country to be — SAFE, SOUND, and SECURE! Our people are demanding that the “sickos” and barbarians be removed and, where appropriate, brought back to where they came from. They poured in during the last Administration’s Open Border fiasco, but now, they’re leaving, or being deported, in Record Numbers! We have no choice. The World is laughing at our Country no longer! It’s America — The Standard of the World, and our Nation must be SECURE, PROSPEROUS, and GREAT. Yes, like numerous other Presidents and Political Parties, we had an “off” Election, not nearly as bad as some but, remember, I wasn’t on the Ballot and, if I was, we would have won, just like we did with the House and Senate ALL THREE TIMES when I was on the Ballot. It is my Honor to be your President at this unprecedented time in American History — Prosperity Numbers are the Highest Ever, there are more people working today than at any time in America’s past, Wealth per person is the Highest and Best, and Poverty is at the Lowest Level, EVER RECORDED! America is Great Again but, we are in rarefied territory, and it will soon be GREATER THAN EVER BEFORE. MERRY CHRISTMAS! President DONALD J. TRUMP Reposted Donald J. Trump MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its History, especially with regard to Murder, where it’s at its Lowest Level since 1900 or, 126 years. In Blue States, like the subways of New York City, the crime infested streets of Chicago, and the out of control illegal immigrants in L.A., it is a problem that is getting worse, not better, but one that I can easily solve, quickly and effectively — a matter of weeks or months — The same as I have done in Washington, D.C., Memphis, Tennessee, and New Orleans, Louisiana. In D.C., Crime is down 90%, and only getting better. People can’t believe the change. Once closed and failed restaurants are now BOOMING, and the simple task of getting a restaurant reservation is not so easy any longer. That’s the way we want our Country to be — SAFE, SOUND, and SECURE! Our people are demanding that the “sickos” and barbarians be removed and, where appropriate, brought back to where they came from. They poured in during the last Administration’s Open Border fiasco, but now, they’re leaving, or being deported, in Record Numbers! We have no choice. The World is laughing at our Country no longer! It’s America — The Standard of the World, and our Nation must be SECURE, PROSPEROUS, and GREAT. Yes, like numerous other Presidents and Political Parties, we had an “off” Election, not nearly as bad as some but, remember, I wasn’t on the Ballot and, if I was, we would have won, just like we did with the House and Senate ALL THREE TIMES when I was on the Ballot. It is my Honor to be your President at this unprecedented time in American History — Prosperity Numbers are the Highest Ever, there are more people working today than at any time in America’s past, Wealth per person is the Highest and Best, and Poverty is at the Lowest Level, EVER RECORDED! America is Great Again but, we are in rarefied territory, and it will soon be GREATER THAN EVER BEFORE. MERRY CHRISTMAS! President DONALD J. TRUMP",
-      "translated": "转发 @ realDonaldTrump 祝大家圣诞快乐，但那些抢劫、谋杀和杀害无辜者的人除外，他们这样做完全没有理由，只是因为他们的脑袋在某种程度上出了问题，混乱不堪，病态十足。我国的犯罪统计数据创下历史最佳，特别是在谋杀方面，谋杀率处于1900年以来的最低水平，也就是126年来的最低水平。在民主党执政的州，比如纽约市的地铁、芝加哥犯罪猖獗的街道，以及……",
-      "link": "https://www.trumpstruth.org/statuses/44083",
-      "published": "Fri, 25 Dec 2026 18:29:26 +0000",
-      "stale": false
-    },
-    {
-      "original": "RT @ realDonaldTrump MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD J. TRUMP Reposted Donald J. Trump MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD J. TRUMP",
-      "translated": "转发 @ realDonaldTrump 祝大家圣诞快乐！祝大家度过美好的一天——这将是美国令人惊叹的一年！唐纳德·J·特朗普总统转发了唐纳德·J·特朗普的帖子：祝大家圣诞快乐！祝大家度过美好的一天——这将是美国令人难以置信的一年！唐纳德·J·特朗普总统",
-      "link": "https://www.trumpstruth.org/statuses/44082",
-      "published": "Fri, 25 Dec 2026 18:29:24 +0000",
-      "stale": false
-    },
-    {
-      "original": "View video",
-      "translated": "查看视频",
-      "link": "https://www.trumpstruth.org/statuses/44084",
-      "published": "Fri, 25 Dec 2026 18:28:57 +0000",
+      "original": "View image",
+      "translated": "查看图像",
+      "link": "https://www.trumpstruth.org/statuses/44091",
+      "published": "Sun, 27 Dec 2026 19:47:49 +0000",
       "stale": false
     }
   ],
