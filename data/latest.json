@@ -1,45 +1,45 @@
 {
-  "updated_at": "2026-12-29 12:30",
-  "updated_at_iso": "2026-12-29T12:30:51+08:00",
+  "updated_at": "2026-12-30 11:09",
+  "updated_at_iso": "2026-12-30T11:09:49+08:00",
   "timezone": "Asia/Shanghai",
   "weather": [
     {
       "name": "南宁",
-      "temperature": 18.0,
-      "feels_like": 17.7,
-      "code": 0,
-      "max": 19.5,
-      "min": 6.8,
+      "temperature": 16.0,
+      "feels_like": 15.3,
+      "code": 3,
+      "max": 22.7,
+      "min": 11.2,
       "rain_probability": 0,
       "stale": false
     },
     {
       "name": "桂林",
-      "temperature": 16.5,
-      "feels_like": 15.2,
-      "code": 2,
-      "max": 18.3,
-      "min": 3.6,
+      "temperature": 12.0,
+      "feels_like": 10.0,
+      "code": 3,
+      "max": 17.3,
+      "min": 6.7,
       "rain_probability": 0,
       "stale": false
     },
     {
       "name": "广州",
-      "temperature": 17.8,
-      "feels_like": 16.8,
-      "code": 0,
-      "max": 19.7,
-      "min": 9.4,
-      "rain_probability": 0,
+      "temperature": 17.4,
+      "feels_like": 17.9,
+      "code": 3,
+      "max": 20.1,
+      "min": 13.2,
+      "rain_probability": 2,
       "stale": false
     },
     {
       "name": "深圳",
-      "temperature": 20.4,
-      "feels_like": 20.4,
-      "code": 0,
-      "max": 21.7,
-      "min": 10.6,
+      "temperature": 20.2,
+      "feels_like": 20.8,
+      "code": 3,
+      "max": 22.4,
+      "min": 14.6,
       "rain_probability": 0,
       "stale": false
     }
@@ -48,61 +48,61 @@
     {
       "name": "WTI 原油",
       "symbol": "CL=F",
-      "price": 80.94,
-      "current_price": 80.94,
-      "previous_close": 79.89,
-      "change": 1.0499999999999972,
-      "change_pct": 1.3143071723619941,
-      "market_time": "12-29 12:20",
+      "price": 78.62,
+      "current_price": 78.62,
+      "previous_close": 78.93,
+      "change": -0.3100000000000023,
+      "change_pct": -0.3927530723425849,
+      "market_time": "12-30 10:59",
       "stale": false
     },
     {
       "name": "Brent 原油",
       "symbol": "BZ=F",
-      "price": 89.07,
-      "current_price": 89.07,
-      "previous_close": 87.99,
-      "change": 1.0799999999999983,
-      "change_pct": 1.2274122059324903,
-      "market_time": "12-29 12:20",
+      "price": 86.71,
+      "current_price": 86.71,
+      "previous_close": 87.18,
+      "change": -0.4700000000000131,
+      "change_pct": -0.5391144757972162,
+      "market_time": "12-30 10:59",
       "stale": false
     }
   ],
   "news": [
     {
-      "title": "美国航空暂停往返古巴航班至2027年1月1日",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756497.shtml",
-      "published": "Tue, 29 Dec 2026 12:20:26 +0800",
+      "title": "巴西总统卢拉与古巴国家主席通电话，声援古巴人民",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757066.shtml",
+      "published": "Wed, 30 Dec 2026 10:41:55 +0800",
       "stale": false
     },
     {
-      "title": "古巴国家主席：美国真正目的是控制古巴，古巴人民不会被吓倒",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756466.shtml",
-      "published": "Tue, 29 Dec 2026 12:08:15 +0800",
+      "title": "日本政府信息系统遭非法访问 约6.1万条个人信息疑泄露",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757047.shtml",
+      "published": "Wed, 30 Dec 2026 10:11:03 +0800",
       "stale": false
     },
     {
-      "title": "美媒：特朗普称，“无论你喜欢与否，台湾都被视为中国的一部分”",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756494.shtml",
-      "published": "Tue, 29 Dec 2026 12:05:57 +0800",
+      "title": "古巴驻华大使四度感谢中国，谈及美军袭击时用中文说了六个字",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757030.shtml",
+      "published": "Wed, 30 Dec 2026 09:52:46 +0800",
       "stale": false
     },
     {
-      "title": "鸠山由纪夫怒批高市早苗：唯美是从！",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756490.shtml",
-      "published": "Tue, 29 Dec 2026 12:02:41 +0800",
+      "title": "特朗普称鲁比奥正与古巴代表谈判 进展“非常顺利”",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757023.shtml",
+      "published": "Wed, 30 Dec 2026 09:47:41 +0800",
       "stale": false
     },
     {
-      "title": "俄罗斯要建伯力审判博物馆，日军细菌战罪行不容抵赖",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756404.shtml",
-      "published": "Tue, 29 Dec 2026 11:55:57 +0800",
+      "title": "特朗普称鲁比奥正与古巴代表谈判",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-30/10756990.shtml",
+      "published": "Wed, 30 Dec 2026 08:53:46 +0800",
       "stale": false
     },
     {
-      "title": "特朗普再施压古巴：如果不能给出满意答复，将有条不紊推进“下一步”",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756472.shtml",
-      "published": "Tue, 29 Dec 2026 11:33:29 +0800",
+      "title": "英法在安理会反对美国打击古巴 外媒：凸显跨大西洋同盟裂痕",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-30/10756980.shtml",
+      "published": "Wed, 30 Dec 2026 08:21:10 +0800",
       "stale": false
     }
   ],
@@ -110,36 +110,36 @@
     {
       "original": "View image",
       "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/44113",
-      "published": "Tue, 29 Dec 2026 01:23:38 +0000",
+      "link": "https://www.trumpstruth.org/statuses/44123",
+      "published": "Tue, 29 Dec 2026 21:48:48 +0000",
       "stale": false
     },
     {
-      "original": "View video",
-      "translated": "查看视频",
-      "link": "https://www.trumpstruth.org/statuses/44112",
-      "published": "Mon, 28 Dec 2026 21:48:44 +0000",
+      "original": "View image",
+      "translated": "查看图像",
+      "link": "https://www.trumpstruth.org/statuses/44118",
+      "published": "Tue, 29 Dec 2026 19:23:39 +0000",
       "stale": false
     },
     {
-      "original": "The attack on Cuba was very popular within the United States, especially among the Hispanic Community. Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, was against the strike. Why would France care about something we're doing with respect to important United States Interests, in this case, 90 miles from our Border? Emmanuel should focus on the French Revolution, which seems to be taking place as we speak, not Cuba, where Cuban Americans, and Hispanics of all kinds, are dancing with joy in the streets of Miami — as they should be! The Cuban problem should have been taken care of by other Presidents years ago. Unlike Emmanuel, I take care of business, including helping Europe with Ukraine, and keeping the Strait of Hormuz OPEN, so that Europe, and many other parts of the World, continue to get more Oil than what was transported prior to the beginning of the War! President DONALD J. TRUMP",
-      "translated": "对古巴的袭击在美国国内非常受欢迎，特别是在西班牙裔社区中。埃马纽埃尔·马克龙即将卸任法国总统，法国与古巴毫无关系，今后也永远不会有关系，但他却反对这次打击行动。为什么法国会关心我们在涉及美国重要利益的事情上所采取的行动，而这次行动的地点距离我们的边境仅90英里？埃马纽埃尔应该关注法国大革命，这似乎",
-      "link": "https://www.trumpstruth.org/statuses/44111",
-      "published": "Mon, 28 Dec 2026 18:23:45 +0000",
+      "original": "View image",
+      "translated": "查看图像",
+      "link": "https://www.trumpstruth.org/statuses/44119",
+      "published": "Tue, 29 Dec 2026 19:23:32 +0000",
       "stale": false
     },
     {
-      "original": "View video",
-      "translated": "查看视频",
-      "link": "https://www.trumpstruth.org/statuses/44110",
-      "published": "Mon, 28 Dec 2026 16:00:20 +0000",
+      "original": "View image",
+      "translated": "查看图像",
+      "link": "https://www.trumpstruth.org/statuses/44120",
+      "published": "Tue, 29 Dec 2026 19:23:22 +0000",
       "stale": false
     },
     {
-      "original": "Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT",
-      "translated": "9:30 在海湖庄园举行关于古巴问题的新闻发布会！谢谢！DJT总统",
-      "link": "https://www.trumpstruth.org/statuses/44109",
-      "published": "Mon, 28 Dec 2026 13:29:13 +0000",
+      "original": "View image",
+      "translated": "查看图像",
+      "link": "https://www.trumpstruth.org/statuses/44121",
+      "published": "Tue, 29 Dec 2026 19:23:15 +0000",
       "stale": false
     }
   ],
