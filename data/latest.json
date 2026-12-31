@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-30 11:09",
-  "updated_at_iso": "2026-12-30T11:09:49+08:00",
+  "updated_at": "2026-12-31 11:15",
+  "updated_at_iso": "2026-12-31T11:15:53+08:00",
   "timezone": "Asia/Shanghai",
   "weather": [
     {
       "name": "南宁",
-      "temperature": 16.0,
-      "feels_like": 15.3,
+      "temperature": 18.3,
+      "feels_like": 19.1,
       "code": 3,
-      "max": 22.7,
-      "min": 11.2,
-      "rain_probability": 0,
+      "max": 20.7,
+      "min": 12.1,
+      "rain_probability": 59,
       "stale": false
     },
     {
       "name": "桂林",
-      "temperature": 12.0,
-      "feels_like": 10.0,
+      "temperature": 13.2,
+      "feels_like": 10.3,
       "code": 3,
-      "max": 17.3,
-      "min": 6.7,
-      "rain_probability": 0,
+      "max": 15.1,
+      "min": 9.9,
+      "rain_probability": 97,
       "stale": false
     },
     {
       "name": "广州",
-      "temperature": 17.4,
-      "feels_like": 17.9,
-      "code": 3,
-      "max": 20.1,
-      "min": 13.2,
-      "rain_probability": 2,
+      "temperature": 21.5,
+      "feels_like": 23.3,
+      "code": 1,
+      "max": 24.2,
+      "min": 15.2,
+      "rain_probability": 63,
       "stale": false
     },
     {
       "name": "深圳",
-      "temperature": 20.2,
-      "feels_like": 20.8,
-      "code": 3,
-      "max": 22.4,
-      "min": 14.6,
-      "rain_probability": 0,
+      "temperature": 22.0,
+      "feels_like": 25.2,
+      "code": 51,
+      "max": 23.7,
+      "min": 17.0,
+      "rain_probability": 88,
       "stale": false
     }
   ],
@@ -48,98 +48,98 @@
     {
       "name": "WTI 原油",
       "symbol": "CL=F",
-      "price": 78.62,
-      "current_price": 78.62,
+      "price": 78.49,
+      "current_price": 78.49,
       "previous_close": 78.93,
-      "change": -0.3100000000000023,
-      "change_pct": -0.3927530723425849,
-      "market_time": "12-30 10:59",
+      "change": -0.44000000000001194,
+      "change_pct": -0.5574559736475508,
+      "market_time": "12-31 10:04",
       "stale": false
     },
     {
       "name": "Brent 原油",
       "symbol": "BZ=F",
-      "price": 86.71,
-      "current_price": 86.71,
+      "price": 86.5,
+      "current_price": 86.5,
       "previous_close": 87.18,
-      "change": -0.4700000000000131,
-      "change_pct": -0.5391144757972162,
-      "market_time": "12-30 10:59",
+      "change": -0.6800000000000068,
+      "change_pct": -0.7799954117917031,
+      "market_time": "12-31 10:04",
       "stale": false
     }
   ],
   "news": [
     {
-      "title": "巴西总统卢拉与古巴国家主席通电话，声援古巴人民",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757066.shtml",
-      "published": "Wed, 30 Dec 2026 10:41:55 +0800",
+      "title": "深化澜湄环境合作 共绘绿色发展新篇章",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757736.shtml",
+      "published": "Thu, 31 Dec 2026 10:58:36 +0800",
       "stale": false
     },
     {
-      "title": "日本政府信息系统遭非法访问 约6.1万条个人信息疑泄露",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757047.shtml",
-      "published": "Wed, 30 Dec 2026 10:11:03 +0800",
+      "title": "印尼爪哇岛南部海域发生6.0级地震",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757782.shtml",
+      "published": "Thu, 31 Dec 2026 10:51:40 +0800",
       "stale": false
     },
     {
-      "title": "古巴驻华大使四度感谢中国，谈及美军袭击时用中文说了六个字",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757030.shtml",
-      "published": "Wed, 30 Dec 2026 09:52:46 +0800",
+      "title": "2026国际风云十大瞬间：变局、危机、考验、革新与告别",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757737.shtml",
+      "published": "Thu, 31 Dec 2026 10:29:02 +0800",
       "stale": false
     },
     {
-      "title": "特朗普称鲁比奥正与古巴代表谈判 进展“非常顺利”",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757023.shtml",
-      "published": "Wed, 30 Dec 2026 09:47:41 +0800",
+      "title": "国际锐评丨认清日本海外“洗脑”工程的深层图谋",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757723.shtml",
+      "published": "Thu, 31 Dec 2026 10:21:52 +0800",
       "stale": false
     },
     {
-      "title": "特朗普称鲁比奥正与古巴代表谈判",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-30/10756990.shtml",
-      "published": "Wed, 30 Dec 2026 08:53:46 +0800",
+      "title": "叮咚！2027 心愿卡已送达！全球友人都在期待什么？",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757718.shtml",
+      "published": "Thu, 31 Dec 2026 10:13:47 +0800",
       "stale": false
     },
     {
-      "title": "英法在安理会反对美国打击古巴 外媒：凸显跨大西洋同盟裂痕",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-30/10756980.shtml",
-      "published": "Wed, 30 Dec 2026 08:21:10 +0800",
+      "title": "金正恩向普京致贺电说朝鲜将坚定不移支持俄罗斯",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757731.shtml",
+      "published": "Thu, 31 Dec 2026 10:13:09 +0800",
       "stale": false
     }
   ],
   "truth_posts": [
     {
-      "original": "View image",
-      "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/44123",
-      "published": "Tue, 29 Dec 2026 21:48:48 +0000",
+      "original": "RT @ Schoenlaw https://www. facebook.com/share/r/1JN5kSQg1 z/?mibextid=wwXIfr Reposted Schoenlaw https://www. facebook.com/share/r/1JN5kSQg1 z/?mibextid=wwXIfr",
+      "translated": "转发 @ Schoenlaw https://www. facebook.com/share/r/1JN5kSQg1 z/?mibextid=wwXIfr 转载 Schoenlaw https://www. facebook.com/share/r/1JN5kSQg1 z/?mibextid=wwXIfr",
+      "link": "https://www.trumpstruth.org/statuses/44129",
+      "published": "Thu, 31 Dec 2026 02:53:58 +0000",
       "stale": false
     },
     {
       "original": "View image",
       "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/44118",
-      "published": "Tue, 29 Dec 2026 19:23:39 +0000",
+      "link": "https://www.trumpstruth.org/statuses/44128",
+      "published": "Wed, 30 Dec 2026 22:58:40 +0000",
       "stale": false
     },
     {
       "original": "View image",
       "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/44119",
-      "published": "Tue, 29 Dec 2026 19:23:32 +0000",
+      "link": "https://www.trumpstruth.org/statuses/44127",
+      "published": "Wed, 30 Dec 2026 22:58:33 +0000",
       "stale": false
     },
     {
-      "original": "View image",
-      "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/44120",
-      "published": "Tue, 29 Dec 2026 19:23:22 +0000",
+      "original": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just released 1,000 prisoners, and will additionally be doing a prisoner swap of 1,404 prisoners, 702 on each side. I am happy to report that this will all be done, prior to the New Year, so that everyone, who has suffered so much, can be home with their families. It will take place tomorrow. I get the strong feeling that President Putin would like to end the War, and see PEACE! Likewise, the European Leaders would like to see Peace — That is a powerful combination! Thank you for your attention to this matter. President DONALD J. TRUMP",
+      "translated": "我刚才与弗拉基米尔·普京总统就俄乌战争进行了交谈。他刚刚释放了1000名囚犯，还将进行一次涉及1404名囚犯的交换，双方各702人。我很高兴地向大家报告，所有这些工作都将在新年之前完成，这样，所有饱受苦难的人都能回家与家人团聚。此事将于明天进行。我强烈地感觉到，普京总统希望结束",
+      "link": "https://www.trumpstruth.org/statuses/44126",
+      "published": "Wed, 30 Dec 2026 13:49:53 +0000",
       "stale": false
     },
     {
-      "original": "View image",
-      "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/44121",
-      "published": "Tue, 29 Dec 2026 19:23:15 +0000",
+      "original": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117873332616341920 View image Quoted Donald J. Trump View video",
+      "translated": "转发： https://truthsocial.com/users/realDonaldTrump/statuses/117873332616341920 查看图片 引用唐纳德·J·特朗普 查看视频",
+      "link": "https://www.trumpstruth.org/statuses/44124",
+      "published": "Wed, 30 Dec 2026 04:19:11 +0000",
       "stale": false
     }
   ],
