@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-31 11:15",
-  "updated_at_iso": "2026-12-31T11:15:53+08:00",
+  "updated_at": "2027-01-01 11:25",
+  "updated_at_iso": "2027-01-01T11:25:27+08:00",
   "timezone": "Asia/Shanghai",
   "weather": [
     {
       "name": "南宁",
-      "temperature": 18.3,
-      "feels_like": 19.1,
-      "code": 3,
-      "max": 20.7,
-      "min": 12.1,
-      "rain_probability": 59,
+      "temperature": 15.1,
+      "feels_like": 11.5,
+      "code": 2,
+      "max": 18.0,
+      "min": 10.6,
+      "rain_probability": 0,
       "stale": false
     },
     {
       "name": "桂林",
-      "temperature": 13.2,
-      "feels_like": 10.3,
-      "code": 3,
-      "max": 15.1,
-      "min": 9.9,
-      "rain_probability": 97,
+      "temperature": 11.4,
+      "feels_like": 5.7,
+      "code": 1,
+      "max": 13.7,
+      "min": 7.3,
+      "rain_probability": 0,
       "stale": false
     },
     {
       "name": "广州",
-      "temperature": 21.5,
-      "feels_like": 23.3,
+      "temperature": 13.9,
+      "feels_like": 9.8,
       "code": 1,
-      "max": 24.2,
-      "min": 15.2,
-      "rain_probability": 63,
+      "max": 16.6,
+      "min": 12.0,
+      "rain_probability": 0,
       "stale": false
     },
     {
       "name": "深圳",
-      "temperature": 22.0,
-      "feels_like": 25.2,
-      "code": 51,
-      "max": 23.7,
-      "min": 17.0,
-      "rain_probability": 88,
+      "temperature": 14.0,
+      "feels_like": 10.6,
+      "code": 3,
+      "max": 17.1,
+      "min": 13.4,
+      "rain_probability": 3,
       "stale": false
     }
   ],
@@ -48,98 +48,98 @@
     {
       "name": "WTI 原油",
       "symbol": "CL=F",
-      "price": 78.49,
-      "current_price": 78.49,
-      "previous_close": 78.93,
-      "change": -0.44000000000001194,
-      "change_pct": -0.5574559736475508,
-      "market_time": "12-31 10:04",
+      "price": 80.64,
+      "current_price": 80.64,
+      "previous_close": 76.36,
+      "change": 4.280000000000001,
+      "change_pct": 5.605028810895758,
+      "market_time": "01-01 05:59",
       "stale": false
     },
     {
       "name": "Brent 原油",
       "symbol": "BZ=F",
-      "price": 86.5,
-      "current_price": 86.5,
-      "previous_close": 87.18,
-      "change": -0.6800000000000068,
-      "change_pct": -0.7799954117917031,
-      "market_time": "12-31 10:04",
+      "price": 90.26,
+      "current_price": 90.26,
+      "previous_close": 84.32,
+      "change": 5.940000000000012,
+      "change_pct": 7.044592030360546,
+      "market_time": "01-01 05:59",
       "stale": false
     }
   ],
   "news": [
     {
-      "title": "深化澜湄环境合作 共绘绿色发展新篇章",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757736.shtml",
-      "published": "Thu, 31 Dec 2026 10:58:36 +0800",
+      "title": "特朗普任命李·泽尔丁为美国常驻联合国代理代表",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758361.shtml",
+      "published": "Fri, 1 Jan 2027 11:08:33 +0800",
       "stale": false
     },
     {
-      "title": "印尼爪哇岛南部海域发生6.0级地震",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757782.shtml",
-      "published": "Thu, 31 Dec 2026 10:51:40 +0800",
+      "title": "谈及古美对话，古巴国家主席最新发声",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758363.shtml",
+      "published": "Fri, 1 Jan 2027 10:38:23 +0800",
       "stale": false
     },
     {
-      "title": "2026国际风云十大瞬间：变局、危机、考验、革新与告别",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757737.shtml",
-      "published": "Thu, 31 Dec 2026 10:29:02 +0800",
+      "title": "特朗普宣布：任命李·泽尔丁为美国常驻联合国代理代表",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758320.shtml",
+      "published": "Fri, 1 Jan 2027 09:35:25 +0800",
       "stale": false
     },
     {
-      "title": "国际锐评丨认清日本海外“洗脑”工程的深层图谋",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757723.shtml",
-      "published": "Thu, 31 Dec 2026 10:21:52 +0800",
+      "title": "70万个气球、33声钟响、1360公斤心愿彩纸……全球相继迎接2027年",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758304.shtml",
+      "published": "Fri, 1 Jan 2027 08:40:58 +0800",
       "stale": false
     },
     {
-      "title": "叮咚！2027 心愿卡已送达！全球友人都在期待什么？",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757718.shtml",
-      "published": "Thu, 31 Dec 2026 10:13:47 +0800",
+      "title": "2027年度前瞻：聚焦国际时事“五大看点”，世界将向何处去？",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758301.shtml",
+      "published": "Fri, 1 Jan 2027 08:29:21 +0800",
       "stale": false
     },
     {
-      "title": "金正恩向普京致贺电说朝鲜将坚定不移支持俄罗斯",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757731.shtml",
-      "published": "Thu, 31 Dec 2026 10:13:09 +0800",
+      "title": "2026年小船偷渡抵英人数降至六年新低",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758295.shtml",
+      "published": "Fri, 1 Jan 2027 07:55:49 +0800",
       "stale": false
     }
   ],
   "truth_posts": [
     {
-      "original": "RT @ Schoenlaw https://www. facebook.com/share/r/1JN5kSQg1 z/?mibextid=wwXIfr Reposted Schoenlaw https://www. facebook.com/share/r/1JN5kSQg1 z/?mibextid=wwXIfr",
-      "translated": "转发 @ Schoenlaw https://www. facebook.com/share/r/1JN5kSQg1 z/?mibextid=wwXIfr 转载 Schoenlaw https://www. facebook.com/share/r/1JN5kSQg1 z/?mibextid=wwXIfr",
-      "link": "https://www.trumpstruth.org/statuses/44129",
-      "published": "Thu, 31 Dec 2026 02:53:58 +0000",
+      "original": "View video",
+      "translated": "查看视频",
+      "link": "https://www.trumpstruth.org/statuses/44138",
+      "published": "Fri, 01 Jan 2027 02:35:04 +0000",
       "stale": false
     },
     {
-      "original": "View image",
-      "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/44128",
-      "published": "Wed, 30 Dec 2026 22:58:40 +0000",
+      "original": "Today I proudly signed an Order implementing the Communist Control Act, Bipartisan Legislation enacted under President Eisenhower, to prevent extremist or seditious organizations operating inside the United States, including those of foreign origin, from illegally conspiring with the Communist Regime in Cuba or, from illegally seeking to overthrow the U.S. system of Government with Communism. President DONALD J. TRUMP",
+      "translated": "今天，我自豪地签署了一项行政命令，以实施《共产主义管制法》。该法案是艾森豪威尔总统执政期间颁布的一项两党立法，旨在防止在美国境内活动的极端主义或煽动颠覆组织（包括外国组织）与古巴共产主义政权非法勾结，或非法企图以共产主义颠覆美国政府体制。唐纳德·J·特朗普总统",
+      "link": "https://www.trumpstruth.org/statuses/44137",
+      "published": "Thu, 31 Dec 2026 23:47:42 +0000",
       "stale": false
     },
     {
-      "original": "View image",
-      "translated": "查看图像",
-      "link": "https://www.trumpstruth.org/statuses/44127",
-      "published": "Wed, 30 Dec 2026 22:58:33 +0000",
+      "original": "I am pleased to announce that Lee Zeldin, in addition to his role as EPA Administrator, where he is doing a fantastic job, will be the Acting United States Ambassador to the United Nations, effective immediately. He will not only advocate for Peace and Stability across the Globe, but will ensure that America is given credit for bringing PEACE THROUGH STRENGTH! Congratulations on this very important additional role, Lee — As with everything else you have done, you will be an outstanding Highest Level Ambassador! President DONALD J. TRUMP",
+      "translated": "我很高兴地宣布，除了担任环保署署长（他在这方面做得非常出色）之外，李·泽尔丁还将担任美国驻联合国代理大使，即刻生效。他不仅将倡导全球和平与稳定，还将确保美国因“以实力促和平”而赢得赞誉！祝贺你获得这一非常重要的额外职务，李——就像你在其他所有方面一样，",
+      "link": "https://www.trumpstruth.org/statuses/44136",
+      "published": "Thu, 31 Dec 2026 21:05:58 +0000",
       "stale": false
     },
     {
-      "original": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just released 1,000 prisoners, and will additionally be doing a prisoner swap of 1,404 prisoners, 702 on each side. I am happy to report that this will all be done, prior to the New Year, so that everyone, who has suffered so much, can be home with their families. It will take place tomorrow. I get the strong feeling that President Putin would like to end the War, and see PEACE! Likewise, the European Leaders would like to see Peace — That is a powerful combination! Thank you for your attention to this matter. President DONALD J. TRUMP",
-      "translated": "我刚才与弗拉基米尔·普京总统就俄乌战争进行了交谈。他刚刚释放了1000名囚犯，还将进行一次涉及1404名囚犯的交换，双方各702人。我很高兴地向大家报告，所有这些工作都将在新年之前完成，这样，所有饱受苦难的人都能回家与家人团聚。此事将于明天进行。我强烈地感觉到，普京总统希望结束",
-      "link": "https://www.trumpstruth.org/statuses/44126",
-      "published": "Wed, 30 Dec 2026 13:49:53 +0000",
+      "original": "The story about me receiving “graphic war pornography” of people and soldiers being vaporized, as though I enjoy it, is FAKE NEWS! Not only don’t I receive it, if I did, I would be repulsed. These are all made up stories by people that want to remain relevant, but have lost such credibility that they can’t. It’s important for me to respond to these things, even though there should be no reason to do so. In referring to Iran, we’ve lost 18 people over a very long period of time, as opposed to hundreds of thousands of people being lost in other Wars, and I’ve won the Wars in both Venezuela and Iran. See chart attached. Don’t believe these people that have lost their prestige and relevance. They are a waste of time, and grasping at straws. These are made up stories, FICTION, and that’s not what MAGA is all about! President DONALD J. TRUMP View image",
+      "translated": "关于我收到“战争血腥色情图片”，内容是平民和士兵被炸成齑粉，好像我很喜欢看似的，这完全是假新闻！我不仅没有收到过，就算收到了，我也会感到厌恶。这些都是那些想保持影响力的人编造的故事，但他们已经失去了信誉，无法做到这一点。对我来说，对这些事情作出回应很重要，尽管本不应该有任何理由这样做。说到伊朗，我们已经有18人丧生。",
+      "link": "https://www.trumpstruth.org/statuses/44134",
+      "published": "Thu, 31 Dec 2026 19:19:24 +0000",
       "stale": false
     },
     {
-      "original": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117873332616341920 View image Quoted Donald J. Trump View video",
-      "translated": "转发： https://truthsocial.com/users/realDonaldTrump/statuses/117873332616341920 查看图片 引用唐纳德·J·特朗普 查看视频",
-      "link": "https://www.trumpstruth.org/statuses/44124",
-      "published": "Wed, 30 Dec 2026 04:19:11 +0000",
+      "original": "The United States is winning like never before! President DONALD J. TRUMP View image",
+      "translated": "美国正在取得前所未有的胜利！唐纳德·J·特朗普总统查看图片",
+      "link": "https://www.trumpstruth.org/statuses/44135",
+      "published": "Thu, 31 Dec 2026 19:19:09 +0000",
       "stale": false
     }
   ],
