@@ -1,46 +1,46 @@
 {
-  "updated_at": "2027-01-01 11:25",
-  "updated_at_iso": "2027-01-01T11:25:27+08:00",
+  "updated_at": "2027-01-02 10:59",
+  "updated_at_iso": "2027-01-02T10:59:56+08:00",
   "timezone": "Asia/Shanghai",
   "weather": [
     {
       "name": "南宁",
-      "temperature": 15.1,
-      "feels_like": 11.5,
-      "code": 2,
-      "max": 18.0,
-      "min": 10.6,
+      "temperature": 12.5,
+      "feels_like": 9.7,
+      "code": 3,
+      "max": 14.5,
+      "min": 11.6,
       "rain_probability": 0,
       "stale": false
     },
     {
       "name": "桂林",
-      "temperature": 11.4,
-      "feels_like": 5.7,
-      "code": 1,
-      "max": 13.7,
-      "min": 7.3,
+      "temperature": 9.3,
+      "feels_like": 5.1,
+      "code": 3,
+      "max": 14.7,
+      "min": 6.6,
       "rain_probability": 0,
       "stale": false
     },
     {
       "name": "广州",
-      "temperature": 13.9,
-      "feels_like": 9.8,
-      "code": 1,
-      "max": 16.6,
-      "min": 12.0,
-      "rain_probability": 0,
+      "temperature": 12.3,
+      "feels_like": 8.6,
+      "code": 3,
+      "max": 15.3,
+      "min": 10.4,
+      "rain_probability": 10,
       "stale": false
     },
     {
       "name": "深圳",
-      "temperature": 14.0,
-      "feels_like": 10.6,
+      "temperature": 13.3,
+      "feels_like": 10.4,
       "code": 3,
-      "max": 17.1,
-      "min": 13.4,
-      "rain_probability": 3,
+      "max": 16.9,
+      "min": 11.3,
+      "rain_probability": 0,
       "stale": false
     }
   ],
@@ -70,76 +70,76 @@
   ],
   "news": [
     {
-      "title": "特朗普任命李·泽尔丁为美国常驻联合国代理代表",
-      "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758361.shtml",
-      "published": "Fri, 1 Jan 2027 11:08:33 +0800",
+      "title": "伊朗媒体称发布红色网络警报应对可能发生的网络安全事件",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758879.shtml",
+      "published": "Sat, 2 Jan 2027 10:52:17 +0800",
       "stale": false
     },
     {
-      "title": "谈及古美对话，古巴国家主席最新发声",
-      "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758363.shtml",
-      "published": "Fri, 1 Jan 2027 10:38:23 +0800",
+      "title": "特朗普：美国和以色列对伊朗发动的军事行动“远未结束”",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758874.shtml",
+      "published": "Sat, 2 Jan 2027 10:28:25 +0800",
       "stale": false
     },
     {
-      "title": "特朗普宣布：任命李·泽尔丁为美国常驻联合国代理代表",
-      "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758320.shtml",
-      "published": "Fri, 1 Jan 2027 09:35:25 +0800",
+      "title": "特朗普：对伊朗的打击“十分成功”，将召开新闻发布会",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758872.shtml",
+      "published": "Sat, 2 Jan 2027 10:21:55 +0800",
       "stale": false
     },
     {
-      "title": "70万个气球、33声钟响、1360公斤心愿彩纸……全球相继迎接2027年",
-      "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758304.shtml",
-      "published": "Fri, 1 Jan 2027 08:40:58 +0800",
+      "title": "以官员称以方正在评估伊朗最高领袖是否在袭击中死亡",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758870.shtml",
+      "published": "Sat, 2 Jan 2027 10:16:51 +0800",
       "stale": false
     },
     {
-      "title": "2027年度前瞻：聚焦国际时事“五大看点”，世界将向何处去？",
-      "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758301.shtml",
-      "published": "Fri, 1 Jan 2027 08:29:21 +0800",
+      "title": "伊朗媒体：伊斯兰革命领袖高级顾问赛义德·贾利利在美以袭击中死亡",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758867.shtml",
+      "published": "Sat, 2 Jan 2027 10:12:34 +0800",
       "stale": false
     },
     {
-      "title": "2026年小船偷渡抵英人数降至六年新低",
-      "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758295.shtml",
-      "published": "Fri, 1 Jan 2027 07:55:49 +0800",
+      "title": "伊朗前最高国家安全委员会秘书赛义德·贾利利在美以空袭中死亡",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758861.shtml",
+      "published": "Sat, 2 Jan 2027 10:04:46 +0800",
       "stale": false
     }
   ],
   "truth_posts": [
     {
+      "original": "There will be a News Conference tomorrow morning at 9 A.M., at Mar-a-Lago, where Chairman of the Joint Chiefs of Staff, General Caine, Secretary of War, Pete Hegseth, Director of the CIA, John Ratcliffe, and Director of National Intelligence, Jay Clayton, will discuss and document the so far very successful attack on the World's State Sponsor of Terror, the Islamic Republic of Iran. I will likewise attend. Thank you for your attention to this matter! President DONALD J. TRUMP",
+      "translated": "明天上午9点，联合参谋部主席凯恩将军、国防部长皮特·赫格塞斯、中央情报局局长约翰·拉特克利夫和国家情报局局长杰伊·克莱顿将在海湖庄园举行新闻发布会，讨论并记录迄今为止对全球恐怖主义国家赞助者——伊朗伊斯兰共和国——的非常成功的打击行动。我也会出席。感谢大家对该事项的关注。",
+      "link": "https://www.trumpstruth.org/statuses/44143",
+      "published": "Sat, 02 Jan 2027 01:23:54 +0000",
+      "stale": false
+    },
+    {
+      "original": "A STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICA This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era. This should have been done long ago by previous Presidents, but none had the courage or will to do so! The longterm and continuous attacks by Iran on America, and other Nations, have been going on for 47 years. Thousands of American Soldiers have been killed during this period of time, not to mention the vast numbers of Soldiers, and others, who have been decimated by Iran's favorite weapon, the Roadside Bomb (IED). Because of Iran and its leadership, especially General Qasem Soleimani, thousands of people are without legs, arms, and suffered wounds so grave that their lives have been destroyed by the angry, and completely violent, actions of Iran. Most importantly, Iran was weeks away from having a Nuclear Weapon until our Great B-2 Bombers attacked them, in Operation Midnight Hammer, in June 21/22, 2025. Additionally, and very importantly, we terminated Barack Hussein Obama's JCPOA or, as it is termed by some, The United States Nuclear Surrender to Iran Act.\" Iran's increasingly brazen conduct in recent months includes — A vast lethal plotting and assassination campaign targeting the President, his Cabinet, U.S. Lawmakers, their families, and our Military personnel, a rapid development of chemical weapons, including plans to disperse aerosolized fentanyl over large population centers, ever escalating attacks on Global Shipping and World Commerce, including the mining and closure of the Hormuz Strait, in order to create a World Oil and Energy Shortage, a renewed drive for a Nuclear Weapon, planned terrorist attacks utilizing jihadist cells across the West, seeking longer range missiles that can strike Western Capitals, developing attack drones that can be smuggled to terrorists all across the Globe and, most recently, 75,000 Iranian protestors have been killed, with many more being viciously and unjustly imprisoned. I urge Congress and the World to review specific Intelligence, which I have recently declassified. In doing so, it will be clear to all that I had an absolute duty to act. The IRGC is the Global Fountainhead of Islamic Terror, and it is their strong desire to kill us all. This \"cancer\" must be eradicated. It has been a scourge on the World for far too long, starting with the storming of the U.S. Embassy and taking our Diplomats hostage in 1979, the bombing of our Great Marines (killing 241) in 1983, and the bombing of the USS Cole in 2000, killing 17 Americans. These religious fanatics have sown chaos, death, and destruction across the entire Middle East ever since, and are committed to becoming even more dangerous. Most importantly, the World's largest State Sponsor of Terrorism can NEVER have a Nuclear Weapon. Diplomacy was given a chance, MANY TIMES over. The \"Supreme Leader\" and IRGC squandered the many attempts at negotiating a fair and equitable agreement, in addition to breaking numerous commitments along the way. PLEASE LET THIS STATEMENT SERVE TO REPRESENT THE FACT THAT IF IRAN, IN ANY WAY, SHAPE, OR FORM, ATTACKS REGIONAL ENERGY, THEIR ENERGY, AND OTHER ELEMENTS OF THE IRANIAN INFASTRUCTURE AND ECONOMY, WILL BE SIMULTANEOUSLY OBLITERATED! After decades of Iranian murder, terror, and extortion, the long wait is over. Most importantly, IRAN WILL NEVER HAVE A NUCLEAR WEAPON! President DONALD J. TRUMP",
+      "translated": "美利坚合众国总统唐纳德·J·特朗普的声明今晚，美国对伊朗伊斯兰共和国发动了导弹、空中和无人机袭击，此类袭击在现代军事史上极为罕见。前几任总统早就应该这么做，但他们都没有勇气或意愿这样做！伊朗对美国和其他国家的长期持续性攻击一直在进行。",
+      "link": "https://www.trumpstruth.org/statuses/44142",
+      "published": "Fri, 01 Jan 2027 23:17:08 +0000",
+      "stale": false
+    },
+    {
+      "original": "“Great job President Trump! Someday they’ll be writing about this in the History Books. Right now, the Radical Left refuses to talk about it! There is only one Donald J. Trump!” Irving Q. Schwartz View image",
+      "translated": "“干得漂亮，特朗普总统！总有一天，他们会在历史书上写下这件事。现在，激进左派拒绝谈论此事！只有一个唐纳德·J·特朗普！” Irving Q. Schwartz 查看图片",
+      "link": "https://www.trumpstruth.org/statuses/44141",
+      "published": "Fri, 01 Jan 2027 20:33:57 +0000",
+      "stale": false
+    },
+    {
       "original": "View video",
       "translated": "查看视频",
-      "link": "https://www.trumpstruth.org/statuses/44138",
-      "published": "Fri, 01 Jan 2027 02:35:04 +0000",
+      "link": "https://www.trumpstruth.org/statuses/44140",
+      "published": "Fri, 01 Jan 2027 18:32:40 +0000",
       "stale": false
     },
     {
-      "original": "Today I proudly signed an Order implementing the Communist Control Act, Bipartisan Legislation enacted under President Eisenhower, to prevent extremist or seditious organizations operating inside the United States, including those of foreign origin, from illegally conspiring with the Communist Regime in Cuba or, from illegally seeking to overthrow the U.S. system of Government with Communism. President DONALD J. TRUMP",
-      "translated": "今天，我自豪地签署了一项行政命令，以实施《共产主义管制法》。该法案是艾森豪威尔总统执政期间颁布的一项两党立法，旨在防止在美国境内活动的极端主义或煽动颠覆组织（包括外国组织）与古巴共产主义政权非法勾结，或非法企图以共产主义颠覆美国政府体制。唐纳德·J·特朗普总统",
-      "link": "https://www.trumpstruth.org/statuses/44137",
-      "published": "Thu, 31 Dec 2026 23:47:42 +0000",
-      "stale": false
-    },
-    {
-      "original": "I am pleased to announce that Lee Zeldin, in addition to his role as EPA Administrator, where he is doing a fantastic job, will be the Acting United States Ambassador to the United Nations, effective immediately. He will not only advocate for Peace and Stability across the Globe, but will ensure that America is given credit for bringing PEACE THROUGH STRENGTH! Congratulations on this very important additional role, Lee — As with everything else you have done, you will be an outstanding Highest Level Ambassador! President DONALD J. TRUMP",
-      "translated": "我很高兴地宣布，除了担任环保署署长（他在这方面做得非常出色）之外，李·泽尔丁还将担任美国驻联合国代理大使，即刻生效。他不仅将倡导全球和平与稳定，还将确保美国因“以实力促和平”而赢得赞誉！祝贺你获得这一非常重要的额外职务，李——就像你在其他所有方面一样，",
-      "link": "https://www.trumpstruth.org/statuses/44136",
-      "published": "Thu, 31 Dec 2026 21:05:58 +0000",
-      "stale": false
-    },
-    {
-      "original": "The story about me receiving “graphic war pornography” of people and soldiers being vaporized, as though I enjoy it, is FAKE NEWS! Not only don’t I receive it, if I did, I would be repulsed. These are all made up stories by people that want to remain relevant, but have lost such credibility that they can’t. It’s important for me to respond to these things, even though there should be no reason to do so. In referring to Iran, we’ve lost 18 people over a very long period of time, as opposed to hundreds of thousands of people being lost in other Wars, and I’ve won the Wars in both Venezuela and Iran. See chart attached. Don’t believe these people that have lost their prestige and relevance. They are a waste of time, and grasping at straws. These are made up stories, FICTION, and that’s not what MAGA is all about! President DONALD J. TRUMP View image",
-      "translated": "关于我收到“战争血腥色情图片”，内容是平民和士兵被炸成齑粉，好像我很喜欢看似的，这完全是假新闻！我不仅没有收到过，就算收到了，我也会感到厌恶。这些都是那些想保持影响力的人编造的故事，但他们已经失去了信誉，无法做到这一点。对我来说，对这些事情作出回应很重要，尽管本不应该有任何理由这样做。说到伊朗，我们已经有18人丧生。",
-      "link": "https://www.trumpstruth.org/statuses/44134",
-      "published": "Thu, 31 Dec 2026 19:19:24 +0000",
-      "stale": false
-    },
-    {
-      "original": "The United States is winning like never before! President DONALD J. TRUMP View image",
-      "translated": "美国正在取得前所未有的胜利！唐纳德·J·特朗普总统查看图片",
-      "link": "https://www.trumpstruth.org/statuses/44135",
-      "published": "Thu, 31 Dec 2026 19:19:09 +0000",
+      "original": "HAPPY NEW YEAR, EVERYONE! The potential is GREAT, maybe GREATER THAN EVER BEFORE! Our Country is perfectly set to “rock and roll!” We have never been in a stronger financial position, with thousands of businesses, factories, and plants opening up all throughout the Country. If Republicans and Democrats can unify, Records will be broken. If not, lots of time will be wasted, but the World will go on. It is my Great Honor to be your President at such an important time in History. Hopefully, the next two years will turn out to be very, very special! President DONALD J. TRUMP",
+      "translated": "大家新年快乐！潜力巨大，也许比以往任何时候都大！我们的国家已做好充分准备，即将“摇滚起来！” 我们的财务状况从未如此稳健，全国各地有数以千计的企业、工厂和厂房开业。如果共和党和民主党能够团结一致，将打破多项纪录。如果不能，我们将浪费大量时间，但世界仍将继续运转。我非常荣幸能在这样一个时刻担任你们的总统。",
+      "link": "https://www.trumpstruth.org/statuses/44139",
+      "published": "Fri, 01 Jan 2027 14:26:05 +0000",
       "stale": false
     }
   ],
